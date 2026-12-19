@@ -1,0 +1,21 @@
+CBF-957 Parts Portal | R06-1.2
+C9 ACERT · Parts 4936695 v1.1 · Maintenance 4936695 v1.3
+
+Manual and manufacturer review
+All 61 R06-1.1 holds have a record in Review-61. Of these, 3 are direct matches, 22 need installed evidence, 1 needs both a supplier code and evidence, 7 are non-orderable references, and 28 are unresolved. The three direct matches are FIT-P-03, FIT-P-04 and FIT-AL-05.
+Related-checks lists a separate 17 affected positions. Ten require confirmation, seven are blocked. The previous Parker hose options and conflicting air connections remain in the source evidence. No automatic substitutions are made.
+All 758 positions reconcile to 526 direct, 113 manufacturer selections, 77 fit confirmations, 7 reference rows and 35 holds. Supplier selection also requires evidence for the wheel rim and FIT-H-23. A total of 716 positions have a request path. These are catalog rows, not unique stock items.
+The field packet contains 51 positions. The related component packet covers 17 others. Each permits separate observations, photo or document numbers and an evidence disposition. Filling a PDF cannot release a hold or change the database.
+H25–H32 require the physical tag, length, both actual ports and photo ID. Only the stated Aeroquip assembly is offered. The original side discrepancy remains unresolved in the model. H05, H07, H08 and H34 are blocked. The system checks input consistency. A competent reviewer must check the actual installation and suitability for its pressure, temperature and service.
+
+Geometry
+15 model groups, 1,630 named meshes and 1,831,313 triangles. 316 direct links including all 106 hose tags and 27 valve tags, 725 contextual references and 589 without a unique match. Model geometry remains at revision 06.
+
+Checks included with this release
+• Three.js decoding, system groups, manual links, duplicate handling and all 758 catalog positions.
+• In-memory request service and storage tests including concurrency, attachment failures, permissions, restoration and audit. 830 positive catalog cases and 2,125 rejected test submissions. The tests never submit a production request.
+• Additional validation of 61 prior holds, 17 related components, all 227 offered manufacturer options, and incompatible tags, ports, lengths, hub markings, feed stock quantities, gauges and seat angles.
+• Workbook import and export, PDFs, picking sheets, email drafts and SAP CSV with synthetic mappings. Live material numbers, stock data and SAP integration have not been supplied.
+• The browser suite uses Chromium with software WebGL, a synthetic QR camera and isolated account data. A browser simulation cannot verify personal sign-in, physical camera or hardware GPU performance. The offline kit must be refreshed after an update.
+• The private deployment requires a second reviewer to approve a request from the owner. No team sharing or live purchase takes place.
+R07 + R08 test coverage includes quick entry, Excel template import, malformed rows, assembly conflicts, saved kits, repeat verification, favorites and removal recovery.

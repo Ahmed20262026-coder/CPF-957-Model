@@ -1,0 +1,238 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>CBF-957 • Parts Portal</title><style>body{font:16px/1.62 system-ui;color:#192c42;max-width:855px;margin:40px auto;padding:0 22px 48px}header{display:flex;justify-content:space-between;padding-bottom:18px;border-bottom:2px solid #165bda;color:#1859d4;font-weight:700}h1,h2{letter-spacing:-.035em;line-height:1.2}h2{margin-top:36px;color:#124ca6}table{font-size:14px;border-collapse:collapse;width:100%}td,th{padding:9px 12px;text-align:left}th{background:#203b5a;color:white}tr:nth-child(even){background:#f0f5fa}a{color:#155bc2}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5fa}pre{padding:16px}table{display:block;overflow-x:auto}li{margin:7px 0}@media print{header{display:none}body{font-size:11pt}h2{break-after:avoid}tr{break-inside:avoid}}</style><header><span>PARTS PORTAL &nbsp; / &nbsp; CBF-957</span><a href="/">Open explorer</a></header><h1 id="cbf-957-parts-portal-administrator-guide">CBF-957 Parts Portal
+administrator guide</h1>
+<p>Catalog <strong>R06-1.2</strong> · Owner-only production
+deployment</p>
+<h2 id="access-and-release-checks">Access and release checks</h2>
+<p>Only the designated Site owner can use this deployment.
+<strong>Inviting another account does not grant access.</strong> Team
+grants are locked. Existing member and role records may remain in
+backups for historical accountability.</p>
+<ol type="1">
+<li>Keep the original Site private and behind the authenticated Sites
+gateway. Use its site-scoped owner ID for the server binding
+<code>CBF_OWNER_ID</code>. Verify the value independently in the
+deployment record. An email address, the requester field or the first
+visitor cannot establish ownership.</li>
+<li>Verify the D1 binding <code>DB</code>, the private R2 binding
+<code>BUCKET</code> and the migrations in
+<code>drizzle/0000_requests.sql</code> and
+<code>drizzle/0001_sync.sql</code>. Keep the release's protected files
+in private storage and serve them through the owner check. Never expose
+the source folder, development server, bucket or a parallel static copy
+of the protected files.</li>
+<li>Confirm the designated account already exists in the original member
+registry. The owner-repair routine requires a matching account. If it
+repairs the role, it records the transition and moves any other
+administrators to pending. The audit marker
+<code>deployment-owner-repair@cbf-957.invalid</code> identifies that
+deployment action.</li>
+<li>Sign in as the owner and check <strong>Account &amp;
+settings</strong> for the expected account and administrator role. Open
+the catalog, a drawing, a request and the review report. Confirm another
+account cannot retrieve protected assets, requests or attachments. Keep
+access restricted if the owner binding or member record cannot be
+established. Ask the authorized deployment operator to reconcile the
+identity and registry.</li>
+</ol>
+<p>The Worker depends on trusted gateway identity headers. Never accept
+caller-provided identity headers through an independent public endpoint.
+Protect all exported copies under the same access rules as the Site.</p>
+<h2 id="request-lifecycle">Request lifecycle</h2>
+<p><strong>Self-approval is blocked.</strong> The service checks the
+signed-in submitter ID. Editing the requester name cannot change it. The
+owner can submit and mark a new request reviewed. While owner-only
+access is active, no second approver can sign in, so the owner's new
+requests cannot reach Approved. Use an authorized external approval and
+purchasing process. An exported file cannot change portal status.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Submitted</td>
+<td>The server has assigned a request ID. Check codes, quantities,
+locations and any fit evidence.</td>
+</tr>
+<tr class="even">
+<td>Reviewed</td>
+<td>Review is recorded. Approval requires a different authorized
+person.</td>
+</tr>
+<tr class="odd">
+<td>Approved</td>
+<td>Independent approval is recorded. Existing approved records can
+proceed to allocation.</td>
+</tr>
+<tr class="even">
+<td>Allocated</td>
+<td>Allocation is recorded. Record ordering only after an actual
+purchase through the approved process.</td>
+</tr>
+<tr class="odd">
+<td>Ordered</td>
+<td>Order placement is recorded. Confirm issue before marking
+fulfilled.</td>
+</tr>
+<tr class="even">
+<td>Fulfilled</td>
+<td>The workflow is complete.</td>
+</tr>
+<tr class="odd">
+<td>Returned or Rejected</td>
+<td>A reason is required at submission review or approval. Both outcomes
+close the record. Reference its ID in a corrected request.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>History</strong> shows the action, actor, time and review
+note. Supplier selections and fit evidence remain with the submitted
+lines. After an interruption, check <strong>Requests</strong> by work
+order and ID before retrying.</p>
+<h2 id="catalog-and-export-controls">Catalog and export controls</h2>
+<p>The 758 rows comprise 526 manual matches, 113 supplier choices, 77
+fit confirmations, 7 reference links and 35 holds. The last two groups
+are blocked. <strong>Manuals &amp; help</strong> provides the review
+reports and registers. The latest review of 61 outstanding holds is part
+of the original 344. The two printable checklists cover 51 of the 61
+plus 17 related components. They document findings and cannot change
+catalog status.</p>
+<ul>
+<li>Require one exact listed supplier and code for each choice. Rim
+553981000 and gauge FIT-H-23 also require evidence. With the 77 fit
+confirmations, 79 rows need a single line of 4–120 meaningful
+characters.</li>
+<li>Compare every entry to the installed equipment and its photo or
+approval record. Check the structured formats in the field guide and
+<code>src/inspection.ts</code>. Validation checks syntax and selected
+values. It cannot verify a physical marking, document authenticity or
+safe fit.</li>
+<li>Follow each reference link to its own listing. Check applicability
+and the destination's conditions. Never submit a held row using a
+printed reference code.</li>
+<li>Use one line per selected part and one supplier per row. Include
+every relevant location. The server rejects duplicate keys and a listed
+assembly with its component. Quantities must be positive and at most
+1,000,000 per line. Counted units require whole numbers. Measured units
+accept up to three decimal places. A controlled cut length must equal
+its line quantity.</li>
+<li>Preserve historical decisions and manual references. Rebuild the
+client catalog, server validation list, registers, reports and
+checklists together. Retain each prior release for historical requests.
+Recheck older drafts and workbooks against the current rules.</li>
+</ul>
+<p>There is no live inventory, purchasing or SAP connection. <strong>SAP
+CSV</strong> requires a current request at Approved or later, an
+approved mapping and unit for every line, plant and storage location.
+This release contains <strong>zero SAP material mappings</strong>.
+Requisition files also need a delivery date. Work-order files require an
+operation and a stock or non-stock category. Validate any future mapping
+and layout against the organization's importer before use.</p>
+<h2 id="device-and-file-safety">Device and file safety</h2>
+<p>The private order_sync table stores current basket, attachment,
+favorites and personal kit snapshots by account. It is separate from the
+submitted request backup. Use a managed, private browser profile. Cached
+documents, local drafts and selected files may persist after service
+access ends. Before reassigning a device, preserve needed work, select
+<strong>Clear local data</strong>, sign out, remove downloads and clear
+the browser's site storage. Access changes cannot recall existing
+copies.</p>
+<p>The portal accepts one optional PDF, PNG or JPEG up to 2 MiB per
+request. Treat attachments as untrusted files and scan them under your
+organization's file-handling policy. Signature checks alone cannot
+establish safety.</p>
+<h2 id="back-up-the-service">Back up the service</h2>
+<p>Use the recovery schedule approved for the Site. Take a fresh
+snapshot before changing the catalog, schema, protected assets or owner
+configuration.</p>
+<ol type="1">
+<li>Pause writes. Sign in as the owner and use <strong>Account &amp;
+settings → Back up records</strong>. Save
+<code>CBF-957-records.json</code> in encrypted, access-controlled
+storage outside the application tree.</li>
+<li>Check the export time, catalog version, users, access history,
+requests and events. Archive the matching application release, catalog,
+schema and protected asset inventory. Preserve the release's private
+assets separately from request files. Keep the authoritative owner ID in
+a separately controlled deployment record.</li>
+<li><strong>Save each attachment separately.</strong> For every request
+with an attachment, download its original bytes from that request. Store
+them under <code>attachments/</code> as the exact request ID plus
+<code>.bin</code>, for example <code>CBF-20261219-AB12CD34.bin</code>.
+Record the original name, size and SHA-256 digest.</li>
+<li>Check counts and sizes against the JSON. Maintain a separately
+protected digest inventory. The records backup omits attachment bytes,
+private release assets, credentials, runtime configuration and unsent
+local carts.</li>
+</ol>
+<h2 id="rehearse-recovery-offline">Rehearse recovery offline</h2>
+<p>Use Node.js 24 and the matching source tree with <code>api.ts</code>,
+<code>owner.ts</code> and the schema present. Supply
+<code>CBF_OWNER_ID</code> to the recovery process from the independently
+verified Site configuration. The utility checks this ID when the history
+includes a deployment owner repair. Never infer it from a backup being
+validated.</p>
+<p>Use the archived <code>public/catalog.json</code> or
+<code>data/server.json</code> from the matching release. Pass the path
+to the staged attachments directory and a new output directory. Adjust
+the paths below to the private recovery workspace.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">node</span> scripts/restore.mjs CBF-957-records.json public/catalog.json attachments recovery-output</span></code></pre></div>
+<p>The utility accepts R06-1.0, R06-1.1 and R06-1.2 backup formats. It
+checks historical access changes, approval separation, line selections,
+evidence, quantities, kit conflicts and attachment metadata. It
+rehearses inserts in an empty in-memory SQLite database and checks
+counts, foreign keys and integrity. It makes no hosted changes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Output</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>orders.sql</code></td>
+<td>Ordered inserts for an empty, matching schema</td>
+</tr>
+<tr class="even">
+<td><code>R2-manifest.json</code></td>
+<td>Staged filenames, fresh private keys, types, sizes and computed
+SHA-256 digests</td>
+</tr>
+<tr class="odd">
+<td><code>counts.json</code></td>
+<td>Expected nonempty table counts, file count and source export
+time</td>
+</tr>
+</tbody>
+</table>
+<p>Keep each run's three outputs together because keys and concurrency
+tokens change. Compare digests with the protected capture inventory.
+Passing this check cannot prove the provenance of the backup.</p>
+<h2 id="authorized-restoration">Authorized restoration</h2>
+<p>Coordinate the recovery with the Site owner and the authorized
+storage operator. There is no browser restore endpoint.</p>
+<ol type="1">
+<li>Confirm the original Site, owner binding and matching application
+release. A new Site needs a reviewed identity migration because Site IDs
+scope user identities.</li>
+<li>Pause all traffic, preserve a rollback snapshot and prepare a clean
+D1 schema. Check that all four request tables are empty. Keep the Worker
+closed to requests until the records are restored.</li>
+<li>Restore or verify the release's protected assets in private
+<code>BUCKET</code> storage. Upload each staged attachment under its
+exact key from the matching R2 manifest. Check every retrieved file
+against its digest.</li>
+<li>Import <code>orders.sql</code> through the authorized D1 recovery
+channel. Stop on any failure. Do not merge into populated tables or
+replay over a partial import.</li>
+<li>Reconcile counts, event histories, ownership, selected manufacturers
+and fit evidence. Verify owner access, denial to other accounts, manual
+pages and a protected attachment download. Reopen only after resolving
+discrepancies and recording the outcome. Retain the previous protected
+objects until the rollback window closes.</li>
+</ol>
+</html>

@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "B1-10-0050",
+    "verdict": "reference",
+    "reason": "Use the power pack entry for system 100432060. This panel entry is a zero-quantity reference.",
+    "evidence": "Fig. 1-17 marks 0050 REF. Table 1-10 counts zero, while Table 3-1 item 4 counts one per power pack. Table 3-12 lists the system components. Maintenance §4.2.9 describes the 24 V supply.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 39–40, 81, 113–114"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 49"
+      }
+    ],
+    "check": "Check whether the complete electrical system or one of its harnesses is needed. Count the system once.",
+    "relatedId": "B3-1-4",
+    "adjacent": false
+  },
+  {
+    "id": "B1-12-0030",
+    "verdict": "confirm",
+    "reason": "Request bulk EXANE only against an approved cut length and compatible terminals. The complete C48 cable assembly is a separate item.",
+    "evidence": "Table 1-12 lists zero feet. Fig. 1-19, reference drawing 100596674D rev AB, shows 1 + 41 + 3 ft and 45 ft in its list. Both specify two 6 AWG conductors alongside 70 mm² lugs. Table 3-17 pairs those lugs with 70 mm² cable. Table 1-10 item 0020 lists assembly 100596674.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 40, 43–44, 129–130"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 49, 76"
+      }
+    ],
+    "check": "Require the approved C48 drawing revision, conductor and lug compatibility, and positive stock footage. The 24 V supply description and signal harness give no cut length.",
+    "prompt": "Approved C48 revision, lug fit and cut length in ft",
+    "adjacent": false,
+    "proofKind": "bulk"
+  },
+  {
+    "id": "B1-14-0030",
+    "verdict": "reference",
+    "reason": "Order the 2-pin Cat plug kit under the wiring assembly. This lamp entry counts zero.",
+    "evidence": "Fig. 1-21 marks the plug REF. Table 1-14 item 0030 counts zero. Table 1-13 item 0060 lists eight of 501044000. Cat identifies 155-2270 as a kit containing plug 155-2269 and wedge 155-2261.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 42, 45–48"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 76, 78"
+      },
+      {
+        "title": "Cat C9 Industrial Engine Parts Manual SEBP4132-03, PDF 752"
+      },
+      {
+        "title": "Cat Parts, 155-2270 plug connector kit",
+        "url": "https://parts.cat.com/en/catcorp/product/155-2270"
+      }
+    ],
+    "check": "Check harness location and requested kit count. The Deutsch references differ between Tables 1-11 and 1-13. Use the consistent Cat kit code.",
+    "relatedId": "B1-13-0060",
+    "mfr": "CATERPILLAR",
+    "mpn": "155-2270",
+    "adjacent": false
+  },
+  {
+    "id": "B1-17-0060",
+    "verdict": "confirm",
+    "reason": "Confirm the approved footage for the 6 × 4 mm blue air tube. Use Legris 1025U06 04. Parker marks UM6x4-BLU-0100 obsolete.",
+    "evidence": "Table 1-17 specifies 130 ft. Fig. 1-24 and Maintenance Fig. 5-7 reproduce the same 60 ft reference list. Both specify 130 psi. Parker lists 1025U06 04 as blue 6 × 4 mm polyurethane, 12 bar maximum, in 25 m packs.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 52, 55"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 72–73"
+      },
+      {
+        "title": "Parker Legris 1025U06 04, polyurethane tube",
+        "url": "https://ph.parker.com/us/en/product/polyurethane-tubing/1025u06-04"
+      },
+      {
+        "title": "Parker UM6x4-BLU-0100, obsolete",
+        "url": "https://ph.parker.com/us/en/product/polyurethane-tubing-urethane/um6x4-blu-0100"
+      }
+    ],
+    "check": "Verify the actual cut list and 130 psi rating at service temperature. Request feet of stock. Keep coil sizes separate from the required length.",
+    "prompt": "Approved footage and 130 psi service-temperature check",
+    "mfr": "LEGRIS",
+    "mpn": "1025U06 04",
+    "adjacent": false,
+    "proofKind": "bulk"
+  },
+  {
+    "id": "B1-17-0110",
+    "verdict": "hold",
+    "reason": "The 6 mm bulkhead has a thread conflict. Both supplier numbers identify straight adapters and also appear under 0120.",
+    "evidence": "Table 1-17 calls for 1/4 NPTF and names SMC KQE06-02. The SMC metric ordering key and E06-02 bulkhead table specify Rc 1/4. Figs. 1-24–25 and 5-7–8 show 26 bulkheads and 26 separate adapters.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 52–55"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 72–73"
+      },
+      {
+        "title": "SMC KQ fittings, PDF 1 and 19, printed 38 and 56",
+        "url": "https://content2.smcetech.com/pdf/KQ.pdf"
+      },
+      {
+        "title": "Parker Triple-Lok 4-4 FTX-B",
+        "url": "https://ph.parker.com/us/en/product/straight-thread-connectors-triple-lok-37-flare-jic/4-4-ftx-b"
+      },
+      {
+        "title": "Danfoss Aeroquip 2021-4-4B",
+        "url": "https://powersource.danfoss.com/products/hoses-and-fittings/connectors-and-quick-disconnect-couplings/adapters-and-swivel-joints/brass-and-other-adapters/p/2021-4-4B"
+      }
+    ],
+    "check": "Obtain a corrected manufacturer code for the panel bulkhead. Verify 6 mm tube OD, installed port thread, panel mounting and mating 0120 adapter. Rc and NPT threads differ.",
+    "adjacent": false
+  },
+  {
+    "id": "B3-7-1",
+    "verdict": "reference",
+    "reason": "Use the recommended spare for fan 100578102. The radiator assembly counts zero extra fans.",
+    "evidence": "Fig. 3-9 specifies the 800 mm fan on radiator CA353965-OC-F. Table 3-7 item 1 counts zero separately. Table 3-21 item 13 lists one spare with the same internal number and full Multi-Wing model. Maintenance describes the guard.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 96–99, 132"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 90, 138"
+      },
+      {
+        "title": "Multi-Wing Optimiser, impeller configuration",
+        "url": "https://www.multi-wing.com/optimiser"
+      }
+    ],
+    "check": "Match the full fan code, pitch, airflow direction, hub and bolt pattern. The recommended spare count is separate from the installed fan.",
+    "relatedId": "B3-21-13",
+    "adjacent": false
+  },
+  {
+    "id": "B3-9-1-A",
+    "verdict": "hold",
+    "reason": "Cat 256-9754 identifies a crankshaft pulley group. An alternator order needs a different, engine-specific number.",
+    "evidence": "Table 3-9 and Maintenance Figs. 4-8 and 8-3 repeat 256-9754. Cat SEBP4132-03 PDF 374 lists a 230 mm pulley group containing two-groove pulley 230-2550 and spacer 256-9756. Maintenance §4.2.9 describes a 24 V system and 90 A alternator. The C9 alternator listings have no 24 V 90 A match.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 102–103"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 38, 49, 117"
+      },
+      {
+        "title": "Cat C9 Industrial Engine Parts Manual SEBP4132-03, PDF 374, 598–627"
+      },
+      {
+        "title": "Cat C9 Typical Electrical Schematics, PDF 7–8"
+      },
+      {
+        "title": "Cat Parts, 230-2550 two-groove crankshaft pulley",
+        "url": "https://parts.cat.com/en/catcorp/product/230-2550"
+      },
+      {
+        "title": "Cat Parts, 256-9756 crankshaft pulley spacer",
+        "url": "https://parts.cat.com/en/catcorp/product/256-9756"
+      }
+    ],
+    "check": "Obtain the alternator plate, engine serial and arrangement. Confirm the charging group with Cat, including output, mount and drive. The typical schematic cannot identify the installed alternator.",
+    "adjacent": false
+  },
+  {
+    "id": "B3-18-3",
+    "verdict": "reference",
+    "reason": "Order the 2-pin Cat plug kit under the wiring assembly. This lamp entry counts zero.",
+    "evidence": "Fig. 1-21 marks the plug REF. Table 3-18 item 3 counts zero. Table 3-16 item 17 lists two of 501044000. Cat identifies 155-2270 as a kit containing plug 155-2269 and wedge 155-2261.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual 1.1, PDF 42, 46–48, 126–127, 130"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual 1.3, PDF 76, 78"
+      },
+      {
+        "title": "Cat C9 Industrial Engine Parts Manual SEBP4132-03, PDF 752"
+      },
+      {
+        "title": "Cat Parts, 155-2270 plug connector kit",
+        "url": "https://parts.cat.com/en/catcorp/product/155-2270"
+      }
+    ],
+    "check": "Check harness location and requested kit count. The Deutsch references differ between Tables 1-11 and 1-13. Use the consistent Cat kit code.",
+    "relatedId": "B3-16-17",
+    "mfr": "CATERPILLAR",
+    "mpn": "155-2270",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-71-1000",
+    "verdict": "reference",
+    "reason": "The original arm is superseded. Use the documented successor row.",
+    "evidence": "Parts PDF p. 71, item 1000, BPW 05.082.13.75.0. The first item 1000 names 05.082.13.75.1 as its replacement. The next row supplies that arm with bush 1005.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 71"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 393"
+      }
+    ],
+    "check": "Record the installed marking and thickness on the successor request. The spring header says 57 mm and the item row says 58 mm.",
+    "relatedId": "BBPW-71-1000-2",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-74-10",
+    "verdict": "hold",
+    "reason": "The printed beam reference cannot identify the replacement beam by itself.",
+    "evidence": "Parts PDF p. 74, item 10, BPW 11.11.111110. BPW vendor pp. 292 and 294 and BPW HKN 2017 pp. 7 and 9 require the actual axle type and BPW number. The complete axle is a different unit.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 74"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 396 and pp. 292, 294"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31021701e, p. 7",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Spare_parts_information-HKN_31021701e_01.pdf#page=7"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31021701e, p. 9",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Spare_parts_information-HKN_31021701e_01.pdf#page=9"
+      }
+    ],
+    "check": "Photograph the axle plate or record the stamped axle-stub number. Obtain the beam-specific order code from BPW.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-74-227",
+    "verdict": "hold",
+    "reason": "The nipple shape and part number differ between bearing arrangements.",
+    "evidence": "Parts PDF p. 74, item 227, BPW 02.6802.14.50. The equipment sheet calls for AM8 × 1. HKN 2020 p. 15 separates 02.6802.14.50 from 02.6850.17.00. BPW 2025 p. 21 lists both codes as BM8 × 1 in different kits.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 74"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 396 and p. 300"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 15",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=15"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 21",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=21"
+      }
+    ],
+    "check": "Record the bearing box number, nipple angle, thread and bolt arrangement. Ask BPW to specify the loose fitting for that housing.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-75-350",
+    "verdict": "reference",
+    "reason": "BPW supplies these linings only in kit 349.",
+    "evidence": "Parts PDF p. 75, item 350, BPW 03.092.27.95.0. The loose-lining entry directs requests to 09.801.07.45.0. BPW 2025 p. 8 confirms eight 18 mm SN 4220 linings per kit.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 75"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 397 and p. 326"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 8",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=8"
+      }
+    ],
+    "check": "Check the brake code and lining thickness. Count kits of eight and request rivets separately if needed.",
+    "relatedId": "BBPW-75-349",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-75-363",
+    "verdict": "hold",
+    "reason": "The same spring code has conflicting wire diameters and lengths.",
+    "evidence": "Parts PDF p. 75, item 363, BPW 05.397.58.03.0. The equipment list gives 34.5/5.5 × 274 mm. BPW 2025 p. 6 gives 34/5 × 274 for SN 4220. HKN 2020 p. 41 gives 34/5 × 268. The 34.5/5.5 entry on BPW 2025 p. 9 covers SN 4212.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 75"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 397 and p. 326"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 6",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=6"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 9",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=9"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 41",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=41"
+      }
+    ],
+    "check": "Provide the brake ID, coil diameter, wire size and free length to BPW for a confirmed spring drawing. Check whether a complete kit already covers it.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-75-380",
+    "verdict": "reference",
+    "reason": "The old 284 mm drum has a named successor.",
+    "evidence": "Parts PDF p. 75, item 380, BPW 03.106.77.76.0. The first item 380 directs users to 03.109.77.32.0. The second item 380 and BPW vendor p. 331 identify the 279 mm ECO Drum.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 75"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 397 and p. 331"
+      }
+    ],
+    "check": "Confirm the axle plate, existing drum code and width before using the successor. Verify the dust-cover mounting style.",
+    "relatedId": "BBPW-75-380-2",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-75-419",
+    "verdict": "confirm",
+    "reason": "The exact BPW kit covers one axle side without nut or hubcap. Its current contents exclude two items in the equipment list.",
+    "evidence": "Parts PDF p. 75, item 419, BPW 09.801.06.89.0. BPW vendor p. 352, HKN 2020 p. 69 and BPW 2025 p. 51 agree on 420, 423, 430, 431 and 441–445 for this ECO kit. The equipment sheet also lists 428 and 440.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 75"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 397 and p. 352"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 51",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=51"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 69",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=69"
+      }
+    ],
+    "check": "Verify a 10–12 t ECO wheel end and accept the BPW packing list. Do not rely on dirt seal 428 or washer 440 being included. Count one kit per affected side.",
+    "prompt": "Hub type, axle side and kit contents confirmed",
+    "adjacent": false,
+    "name": "ECO bearing kit · one wheel end, without nut or hubcap",
+    "proofKind": "record"
+  },
+  {
+    "id": "BBPW-75-422",
+    "verdict": "hold",
+    "reason": "The published seal widths disagree for the same number.",
+    "evidence": "Parts PDF p. 75, item 422, BPW 02.5664.58.00. The model sheet gives 135/156.7 × 12 mm. BPW 2025 p. 51 gives 135/156.7 × 10.5 mm. HKN 2020 p. 69 gives 157-135-8.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 75"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 397 and p. 352"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 51",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=51"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 69",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=69"
+      }
+    ],
+    "check": "Record seal markings, seat diameter, installed width and hub number. Obtain the BPW seal drawing before requesting a loose seal.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-75-423",
+    "verdict": "hold",
+    "reason": "The 12.5 mm equipment entry conflicts with the ECO hub table.",
+    "evidence": "Parts PDF p. 75, item 423, BPW 02.5683.63.00. HKN 2020 p. 69 and BPW 2025 p. 51 give 151/160 × 12 mm for ECO. BPW 2025 p. 55 gives 12.5 mm on an ECOPlus page. Item 423 excludes ECO Seal.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 75"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 397 and pp. 352, 354"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 51",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=51"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 55",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=55"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 69",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=69"
+      }
+    ],
+    "check": "Identify hub generation and seal system. Send the seated ring dimensions and marking to BPW for written fit confirmation.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-76-440",
+    "verdict": "confirm",
+    "reason": "The current ECO catalog corroborates the original 8 mm washer.",
+    "evidence": "Parts PDF p. 76, item 440, BPW 03.370.26.24.0. Parts and BPW 2025 p. 51 both list 03.370.26.24.0 at 71/108 × 8 mm for the 10–12 t ECO application. BPW vendor p. 352 and HKN 2020 p. 69 show 9.5 mm.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 76"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 398 and p. 352"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 51",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=51"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 69",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=69"
+      }
+    ],
+    "check": "Confirm the ECO hub number and 8 mm washer specification. If the fitted washer is 9.5 mm, stop and request BPW verification.",
+    "prompt": "ECO hub ID and 8 mm washer specification",
+    "adjacent": false,
+    "name": "ECO thrust washer · 71 × 108 × 8 mm",
+    "marking": "8 mm",
+    "proofKind": "record"
+  },
+  {
+    "id": "BBPW-76-460",
+    "verdict": "confirm",
+    "reason": "This order code fits the older M135 × 2 hub only.",
+    "evidence": "Parts PDF p. 76, item 460, BPW 03.212.25.08.0. The equipment description says M136 × 2.5 but the dimension says M135 × 2. BPW vendor p. 352, HKN 2020 p. 69 and BPW 2025 p. 51 assign 03.212.25.08.0 to M135 × 2. The M136 × 2.5 cap is 03.212.25.33.0.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 76"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 398 and pp. 352, 358"
+      },
+      {
+        "title": "BPW Repair Kits 31112501e, p. 51",
+        "url": "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-Repair_kits_Spare_parts-Repsatz_31112501e.pdf#page=51"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 69",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=69"
+      }
+    ],
+    "check": "Verify the hub marking and measured thread. Block this cap for replacement hub 03.272.43.20.0 or any M136 × 2.5 hub.",
+    "prompt": "Installed hub number and verified M135 × 2 thread",
+    "adjacent": false,
+    "name": "BPW hubcap · M135 × 2 only",
+    "marking": "M135x2",
+    "proofKind": "record"
+  },
+  {
+    "id": "BBPW-76-501",
+    "verdict": "hold",
+    "reason": "BPW requires a left upper/lower pair. No verified pair order code is listed.",
+    "evidence": "Parts PDF p. 76, item 501, BPW 03.010.99.63.0. BPW vendor pp. 335–336 identify the left halves as 03.010.99.63.0 and 03.010.99.64.0. HKN 2020 p. 50 confirms pair-only supply. Item 500 includes both sides and hardware.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 76"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 398 and pp. 335–336"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 50",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=50"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 51",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=51"
+      }
+    ],
+    "check": "Identify the left side, 150 mm beam, 25° brake position and attachment style. Obtain a BPW quote for one complete left pair. Do not order the halves individually.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-76-502",
+    "verdict": "hold",
+    "reason": "BPW requires a left upper/lower pair. No verified pair order code is listed.",
+    "evidence": "Parts PDF p. 76, item 502, BPW 03.010.99.64.0. BPW vendor pp. 335–336 identify the left halves as 03.010.99.63.0 and 03.010.99.64.0. HKN 2020 p. 50 confirms pair-only supply. Item 500 includes both sides and hardware.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 76"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 398 and pp. 335–336"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 50",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=50"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 51",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=51"
+      }
+    ],
+    "check": "Identify the left side, 150 mm beam, 25° brake position and attachment style. Obtain a BPW quote for one complete left pair. Do not order the halves individually.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-76-503",
+    "verdict": "hold",
+    "reason": "BPW requires a right upper/lower pair. No verified pair order code is listed.",
+    "evidence": "Parts PDF p. 76, item 503, BPW 03.010.99.61.0. BPW vendor pp. 335–336 identify the right halves as 03.010.99.61.0 and 03.010.99.62.0. HKN 2020 p. 50 confirms pair-only supply. Item 500 includes both sides and hardware.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 76"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 398 and pp. 335–336"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 50",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=50"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 51",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=51"
+      }
+    ],
+    "check": "Identify the right side, 150 mm beam, 25° brake position and attachment style. Obtain a BPW quote for one complete right pair. Do not order the halves individually.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-76-504",
+    "verdict": "hold",
+    "reason": "BPW requires a right upper/lower pair. No verified pair order code is listed.",
+    "evidence": "Parts PDF p. 76, item 504, BPW 03.010.99.62.0. BPW vendor pp. 335–336 identify the right halves as 03.010.99.61.0 and 03.010.99.62.0. HKN 2020 p. 50 confirms pair-only supply. Item 500 includes both sides and hardware.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 76"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 398 and pp. 335–336"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 50",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=50"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 51",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=51"
+      }
+    ],
+    "check": "Identify the right side, 150 mm beam, 25° brake position and attachment style. Obtain a BPW quote for one complete right pair. Do not order the halves individually.",
+    "adjacent": false
+  },
+  {
+    "id": "BBPW-76-510",
+    "verdict": "confirm",
+    "reason": "Both later BPW drum catalogs corroborate the M10 × 15 locking screw.",
+    "evidence": "Parts PDF p. 76, item 510, BPW 02.5071.22.00. The equipment row, HKN 2017 p. 51 and HKN 2020 p. 51 specify 02.5071.22.00 at M10 × 15. The older BPW vendor p. 336 gives 18 mm. The HKN tables identify different cover attachments.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, ch. 2, PDF p. 76"
+      },
+      {
+        "title": "BPW vendor manual 4863878, PDF p. 398 and p. 336"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31021701e, p. 51",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Spare_parts_information-HKN_31021701e_01.pdf#page=51"
+      },
+      {
+        "title": "BPW HKN Original Spare Parts 31022001e, p. 51",
+        "url": "https://www.bpw.de/uploads/tx_szdownloadcenter/Drum_Brakes_HKN_Original_spareparts_BPW_EN_31022001e.pdf#page=51"
+      }
+    ],
+    "check": "Verify a 15 mm locking screw and the cover attachment. Exclude 18 mm, collar and spring-retained variants unless BPW verifies the exact code. Omit when included in set 500.",
+    "prompt": "Cover attachment and fitted M10 × 15 screw",
+    "adjacent": false,
+    "name": "Cover locking screw · M10 × 15",
+    "marking": "M10x15",
+    "proofKind": "record"
+  },
+  {
+    "id": "CP-HOSE-01",
+    "verdict": "hold",
+    "reason": "No microbore series, bore size or individual Parker assembly number is specified. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "Four 18 in, 450 bar microbore assemblies with straight 1/4 in female JIC ends. The drawing excludes item 1 from both sketches. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      }
+    ],
+    "check": "Obtain the approved complete microbore assembly designation and pressure rating.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-02",
+    "verdict": "hold",
+    "reason": "The hose series and length do not specify both connection sizes or an individual assembly code. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "The straight sketch and item 2 specify Parker 225-4, 32 in, steel JIC on both ends. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      }
+    ],
+    "check": "Verify both end designations and obtain an approved complete assembly number.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-03",
+    "verdict": "hold",
+    "reason": "No exact elbow drop, thread pair or complete assembly reference is supplied. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "Item 3 and the elbow sketch specify Parker 225-4, 34 in, one straight and one 90° end. Parker 4400 distinguishes elbow configurations. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      }
+    ],
+    "check": "Obtain both end codes including elbow drop and the complete hose assembly number.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-04",
+    "verdict": "hold",
+    "reason": "The hose series and length do not specify both connection sizes or an individual assembly code. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "The straight sketch and item 4 specify Parker 225-4, 36 in, steel JIC on both ends. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      }
+    ],
+    "check": "Verify both end designations and obtain an approved complete assembly number.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-05",
+    "verdict": "hold",
+    "reason": "No exact elbow drop, thread pair or complete assembly reference is supplied. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "Item 5 and the elbow sketch specify Parker 225-4, 38 in, one straight and one 90° end. Parker 4400 distinguishes elbow configurations. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      }
+    ],
+    "check": "Obtain both end codes including elbow drop and the complete hose assembly number.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-06",
+    "verdict": "hold",
+    "reason": "The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "Item 6 shows 381-4, 38 in, “BPE STL JIC” with a straight sketch. Parker lists 381-4 as an obsolete 1/4 in hose for 43-series fittings. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      }
+    ],
+    "check": "Obtain approved replacement hose and fitting specifications and the complete assembly reference.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-07",
+    "verdict": "hold",
+    "reason": "The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "Item 7 shows 381-4, 36 in, “BPE STL JIC” with a straight sketch. Parker lists 381-4 as an obsolete 1/4 in hose for 43-series fittings. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      }
+    ],
+    "check": "Obtain approved replacement hose and fitting specifications and the complete assembly reference.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-08",
+    "verdict": "hold",
+    "reason": "The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "Item 8 shows 381-4, 34 in, “BPE STL JIC” with a straight sketch. Parker lists 381-4 as an obsolete 1/4 in hose for 43-series fittings. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      }
+    ],
+    "check": "Obtain approved replacement hose and fitting specifications and the complete assembly reference.",
+    "adjacent": false
+  },
+  {
+    "id": "CP-HOSE-09",
+    "verdict": "hold",
+    "reason": "The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.",
+    "evidence": "Item 9 shows 381-4, 32 in, “BPE STL JIC” with a straight sketch. Parker lists 381-4 as an obsolete 1/4 in hose for 43-series fittings. Table 3-15 gives one code for the set. Maintenance identifies controls without individual hose numbers.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-15 item 11 and Fig. 3-24, PDF pp. 123–124"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-14 and 8-16 and Tables 4-1 and 8-4, PDF pp. 43–44, 128–129"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      }
+    ],
+    "check": "Obtain approved replacement hose and fitting specifications and the complete assembly reference.",
+    "adjacent": false
+  },
+  {
+    "id": "H07",
+    "verdict": "hold",
+    "reason": "H07 is scheduled at 456 in. Both supplier references repeat H05 at 480 in. Neither supports the specified length.",
+    "evidence": "Fig. 1-13 shows a 24 in discrepancy on this 1-1/4 in line. Parker 4400 US identifies overall length in inches. Maintenance provides no corrected length. Standard -20 steel 37° ratings also fall below 3,000 psi. The listed 1EA20FJ20 is outside the current GH506-20 catalog families 1W and 4S.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Figs. 1-11 and 1-13, PDF pp. 30, 32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Table 4-1 and Figs. 4-24 and 5-1, PDF pp. 44, 57, 61"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 66, 342–343",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "check": "Obtain an approved H07 drawing or corrected assembly code matching the measured installed length and ends. Require a documented 3,000 psi rating including both JIC connections.",
+    "adjacent": false
+  },
+  {
+    "id": "H08",
+    "verdict": "hold",
+    "reason": "H08 is scheduled at 456 in. Both supplier references repeat H06 at 480 in. Neither supports the specified length.",
+    "evidence": "Fig. 1-13 shows a 24 in discrepancy on this 1-1/4 in line. Parker 4400 US identifies overall length in inches. Maintenance provides no corrected length.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Figs. 1-11 and 1-13, PDF pp. 30, 32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Table 4-1 and Figs. 4-24 and 5-1, PDF pp. 44, 57, 61"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      }
+    ],
+    "check": "Obtain an approved H08 drawing or corrected assembly code matching the measured installed length and ends.",
+    "adjacent": false
+  },
+  {
+    "id": "H25",
+    "verdict": "confirm",
+    "reason": "Use only the complete 120 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H25, 1/2 in, 2,600 psi, 120 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 040 A2 to the upper cylinder connection on the control-valve side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H25 at both ends, 120 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H25",
+    "hoseInches": 120,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-120 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H26",
+    "verdict": "confirm",
+    "reason": "Use only the complete 120 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H26, 1/2 in, 2,600 psi, 120 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 040 B2 to the lower cylinder connection on the control-valve side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H26 at both ends, 120 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H26",
+    "hoseInches": 120,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-120 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H27",
+    "verdict": "confirm",
+    "reason": "Use only the complete 36 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H27, 1/2 in, 2,600 psi, 36 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 040 A1 to the upper cylinder connection on the opposite side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H27 at both ends, 36 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H27",
+    "hoseInches": 36,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-36 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H28",
+    "verdict": "confirm",
+    "reason": "Use only the complete 36 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H28, 1/2 in, 2,600 psi, 36 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 040 B1 to the lower cylinder connection on the opposite side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H28 at both ends, 36 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H28",
+    "hoseInches": 36,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-36 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H29",
+    "verdict": "confirm",
+    "reason": "Use only the complete 120 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H29, 1/2 in, 2,600 psi, 120 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 050 A2 to the upper cylinder connection on the control-valve side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H29 at both ends, 120 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H29",
+    "hoseInches": 120,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-120 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H30",
+    "verdict": "confirm",
+    "reason": "Use only the complete 120 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H30, 1/2 in, 2,600 psi, 120 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 050 B2 to the lower cylinder connection on the control-valve side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H30 at both ends, 120 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H30",
+    "hoseInches": 120,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-120 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H31",
+    "verdict": "confirm",
+    "reason": "Use only the complete 36 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H31, 1/2 in, 2,600 psi, 36 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 050 A1 to the upper cylinder connection on the opposite side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H31 at both ends, 36 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H31",
+    "hoseInches": 36,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-36 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H32",
+    "verdict": "confirm",
+    "reason": "Use only the complete 36 in Aeroquip assembly after matching the physical tag, length and both ports. The model reverses the drawn sides. Parker US lists 381-8 as obsolete.",
+    "evidence": "Fig. 1-13 gives H32, 1/2 in, 2,600 psi, 36 in. Tracing Fig. 1-12 against Fig. 4-25 gives valve 050 B1 to the lower cylinder connection on the opposite side as drawn. Maintenance omits H tags. Danfoss lists GH793-8 with 1A ends, straight 1AA8FJ8 female JIC 3/4-16, and 4,000 psi for standard -8 steel 37° connections.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 1-8, Figs. 1-12 and 1-13, PDF pp. 29, 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      }
+    ],
+    "check": "Independently verify H32 at both ends, 36 in overall and two straight -8 female JIC ends. Record actual valve and cylinder ports. Stop for a missing tag, different length, uncertain routing or mismatched connections.",
+    "prompt": "Installed tag, measured overall length, valve port and cylinder port",
+    "requiredTag": "H32",
+    "hoseInches": 36,
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-36 C/W BOE 1AA8FJ8",
+    "adjacent": false,
+    "proofKind": "hose"
+  },
+  {
+    "id": "H34",
+    "verdict": "hold",
+    "reason": "H34 is scheduled at 324 in. Both supplier references repeat H24 at 504 in. Neither supports the specified length.",
+    "evidence": "Fig. 1-13 shows a 180 in discrepancy on this 3/4 in line. Parker 4400 US identifies overall length in inches. Maintenance provides no corrected length.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Figs. 1-12 and 1-13, PDF pp. 31–32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7–8 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      }
+    ],
+    "check": "Obtain an approved H34 drawing or corrected assembly code matching the measured installed length and ends.",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-AL-05",
+    "verdict": "release",
+    "reason": "Parker 218P-12 is a 3/4 in brass male pipe hex plug. The receiver specification resolves the transposed “NTP” in item 5.",
+    "evidence": "Parts PDF 105 item 1 and Maintenance PDF 133 item 1 specify four 3/4 NPT openings on receiver 557932000. Parts PDF 106 shows item 5 in the receiver. Parker 3501E J7 and J10 identify a 3/4 in dryseal pipe plug, 1-1/16 in hex, with the listed 1,000 psi maximum.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 5 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "CBF-957 Parts Manual v1.1, Table 3-10, PDF 105, items 1 and 4"
+      },
+      {
+        "title": "Parker 3501E, J7 and J10, PDF 307, 310",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=310"
+      },
+      {
+        "title": "Parker 218P-12, technical specifications",
+        "url": "https://ph.parker.com/us/en/product/brass-pipe-fittings/218p-12"
+      }
+    ],
+    "check": "Use item 5 only at the 3/4 in receiver opening. The 1/2 in plug is item 6.",
+    "name": "3/4 in brass hex-head pipe plug for NPT receiver",
+    "mfr": "Parker",
+    "mpn": "218P-12",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-AL-10",
+    "verdict": "confirm",
+    "reason": "Parker 149F-4-4 has a 45° SAE seat. The scheduled AL4 hose code indicates 37° JIC. Request only for a documented 45° or certified dual-seat installation. Stop if the mate is 37° only or unknown.",
+    "evidence": "Parts PDF 106 pairs item 10 at the receiver tee with AL4 (R225-0606-040404B-146). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 10 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "check": "Record the fitted AL4 female end code and engineering reference approving a 45° or dual seat at item 10. Thread size alone cannot establish fit. No change to the scheduled hose is authorized.",
+    "name": "1/4 in SAE 45° flare × 1/4 in male pipe 90° elbow",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "prompt": "AL4 item 10 · 45° or dual-seat end code and approval reference",
+    "adjacent": false,
+    "proofKind": "flare"
+  },
+  {
+    "id": "FIT-AL-11",
+    "verdict": "confirm",
+    "reason": "Parker 149F-4-4 has a 45° SAE seat. The scheduled AL5 hose code indicates 37° JIC. Request only for a documented 45° or certified dual-seat installation. Stop if the mate is 37° only or unknown.",
+    "evidence": "Parts PDF 106 pairs item 11 at the receiver tee with AL5 (R225-0606-040404B-168). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 11 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "check": "Record the fitted AL5 female end code and engineering reference approving a 45° or dual seat at item 11. Thread size alone cannot establish fit. No change to the scheduled hose is authorized.",
+    "name": "1/4 in SAE 45° flare × 1/4 in male pipe 90° elbow",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "prompt": "AL5 item 11 · 45° or dual-seat end code and approval reference",
+    "adjacent": false,
+    "proofKind": "flare"
+  },
+  {
+    "id": "FIT-AL-12",
+    "verdict": "confirm",
+    "reason": "Parker lists 3/4 X 1/2 FF-B in brass at 3,500 psi. The drawing omits the material. Use this reference only when the installed record confirms brass and the complete suffix.",
+    "evidence": "Parts PDF 106 lists 3/4 x 1/2FF at 3,500 psi. Parker 4300 E12 shows 5,500 psi for -S, 6,600 for -SS and 3,500 for -B. Parker confirms the brass -B version has 3/4-14 and 1/2-14 male NPT/NPTF ends. The rating alone cannot establish the original material.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 12 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 4300, E12, PDF 228, FF pipe nipple",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=228"
+      },
+      {
+        "title": "Parker 3/4 X 1/2 FF-B, technical specifications",
+        "url": "https://ph.parker.com/us/en/product/pipe-fittings-and-port-adapters/3-4-x-1-2-ff-b"
+      }
+    ],
+    "check": "Provide the full installed code or an approved drawing identifying brass FF-B at item 12. Escalate any different or undocumented material.",
+    "name": "3/4 × 1/2 in brass male pipe nipple · FF-B only",
+    "mfr": "Parker",
+    "mpn": "3/4 X 1/2 FF-B",
+    "prompt": "Item 12 brass FF-B marking or approved drawing reference",
+    "adjacent": false,
+    "proofKind": "record"
+  },
+  {
+    "id": "FIT-AL-13",
+    "verdict": "hold",
+    "reason": "The drawing gives 125 psi for item 13 on the inlet to the 150 psi receiver. No supplied correction establishes a suitable check valve.",
+    "evidence": "Parts PDF 106 identifies brass swing check 4708K53 between items 14 and 12 and sets relief at 150 psi. Maintenance PDF 132 specifies 150 psi storage. The McMaster listing identifies a Class 125 bronze body. Pressure class alone cannot establish compressed-air suitability or resolve the material difference.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 13 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "McMaster-Carr 4708K53, public listing title and summary only",
+        "url": "https://www.mcmaster.com/product/4708K53/"
+      }
+    ],
+    "check": "Obtain engineering approval for the exact valve code, material, service pressure and temperature in compressed air. Require the supplier’s pressure and temperature data before revising the catalog.",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-AL-22",
+    "verdict": "confirm",
+    "reason": "Parker 48F-4-2 has a 45° SAE seat. The scheduled AL4 hose code indicates 37° JIC. Request only for a documented 45° or certified dual-seat installation. Stop if the mate is 37° only or unknown.",
+    "evidence": "Parts PDF 106 pairs item 22 at the compressor unloader with AL4 (R225-0606-040404B-146). Parker 3501E lists the 1/4 in flare and 1/8 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 22 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H9, PDF 274, 277",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=277"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "check": "Record the fitted AL4 female end code and engineering reference approving a 45° or dual seat at item 22. Thread size alone cannot establish fit. No change to the scheduled hose is authorized.",
+    "name": "1/4 in SAE 45° flare × 1/8 in male pipe straight adapter",
+    "mfr": "Parker",
+    "mpn": "48F-4-2",
+    "prompt": "AL4 item 22 · 45° or dual-seat end code and approval reference",
+    "adjacent": false,
+    "proofKind": "flare"
+  },
+  {
+    "id": "FIT-AL-23",
+    "verdict": "confirm",
+    "reason": "Parker 48F-4-4 has a 45° SAE seat. The scheduled AL5 hose code indicates 37° JIC. Request only for a documented 45° or certified dual-seat installation. Stop if the mate is 37° only or unknown.",
+    "evidence": "Parts PDF 106 pairs item 23 at the tee 24 with AL5 (R225-0606-040404B-168). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 23 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H9, PDF 274, 277",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=277"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "check": "Record the fitted AL5 female end code and engineering reference approving a 45° or dual seat at item 23. Thread size alone cannot establish fit. No change to the scheduled hose is authorized.",
+    "name": "1/4 in SAE 45° flare × 1/4 in male pipe straight adapter",
+    "mfr": "Parker",
+    "mpn": "48F-4-4",
+    "prompt": "AL5 item 23 · 45° or dual-seat end code and approval reference",
+    "adjacent": false,
+    "proofKind": "flare"
+  },
+  {
+    "id": "FIT-AL-25",
+    "verdict": "confirm",
+    "reason": "Parker 149F-4-4 has a 45° SAE seat. The scheduled AL7 hose code indicates 37° JIC. Request only for a documented 45° or certified dual-seat installation. Stop if the mate is 37° only or unknown.",
+    "evidence": "Parts PDF 106 pairs item 25 at the tee 24 with AL7 (R225-0606-040404B-234). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction. AL7 terminates at 4-4 DTX-B, a 37° gauge elbow at item 26. Check each end separately.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 25 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      },
+      {
+        "title": "Parker 4300 B29, DTX 37° elbow, PDF 81",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=81"
+      }
+    ],
+    "check": "Record the fitted AL7 female end code and engineering reference approving a 45° or dual seat at item 25. Thread size alone cannot establish fit. No change to the scheduled hose is authorized.",
+    "name": "1/4 in SAE 45° flare × 1/4 in male pipe 90° elbow",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "prompt": "AL7 item 25 · 45° or dual-seat end code and approval reference",
+    "adjacent": false,
+    "proofKind": "flare"
+  },
+  {
+    "id": "FIT-AL-27",
+    "verdict": "confirm",
+    "reason": "Parker 149F-4-4 has a 45° SAE seat. The scheduled AL6 hose code indicates 37° JIC. Request only for a documented 45° or certified dual-seat installation. Stop if the mate is 37° only or unknown.",
+    "evidence": "Parts PDF 106 pairs item 27 at the solenoid outlet with AL6 (R225-0606-040404B-60). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 27 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "check": "Record the fitted AL6 female end code and engineering reference approving a 45° or dual seat at item 27. Thread size alone cannot establish fit. No change to the scheduled hose is authorized.",
+    "name": "1/4 in SAE 45° flare × 1/4 in male pipe 90° elbow",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "prompt": "AL6 item 27 · 45° or dual-seat end code and approval reference",
+    "adjacent": false,
+    "proofKind": "flare"
+  },
+  {
+    "id": "FIT-AL-28",
+    "verdict": "confirm",
+    "reason": "Parker 149F-4-2 has a 45° SAE seat. The scheduled AL6 hose code indicates 37° JIC. Request only for a documented 45° or certified dual-seat installation. Stop if the mate is 37° only or unknown.",
+    "evidence": "Parts PDF 106 pairs item 28 at the intake shutoff with AL6 (R225-0606-040404B-60). Parker 3501E lists the 1/4 in flare and 1/8 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 28 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "check": "Record the fitted AL6 female end code and engineering reference approving a 45° or dual seat at item 28. Thread size alone cannot establish fit. No change to the scheduled hose is authorized.",
+    "name": "1/4 in SAE 45° flare × 1/8 in male pipe 90° elbow",
+    "mfr": "Parker",
+    "mpn": "149F-4-2",
+    "prompt": "AL6 item 28 · 45° or dual-seat end code and approval reference",
+    "adjacent": false,
+    "proofKind": "flare"
+  },
+  {
+    "id": "FIT-H-23",
+    "verdict": "choice",
+    "name": "Hydraulic gauge · 0–3000 psi, 2.5 in, 1/4 NPT lower mount",
+    "mfr": "WIKA",
+    "mpn": "",
+    "options": [
+      {
+        "mfr": "WIKA",
+        "mpn": "9768610"
+      },
+      {
+        "mfr": "WIKA",
+        "mpn": "9833485"
+      }
+    ],
+    "reason": "Two WIKA standard gauges fit the specified range, dial and connection. The manual leaves the case fill unspecified.",
+    "evidence": "Fig. 1-12 shows gauge 23 on bushing 6. Fig. 1-13 specifies a 1/2 × 1/4 NPT bushing, 1800 psi service and a 2.5 in lower-mount 23X.53 gauge. WIKA's 1/4 NPT quick-order table lists 9768610 dry and 9833485 filled in the lower-mount columns.",
+    "sources": [
+      {
+        "title": "Parts v1.1 · Figs. 1-12 and 1-13, PDF pp. 31–32, items 5, 6 and 23"
+      },
+      {
+        "title": "Maintenance v1.3 · Figs. 4-25 and 5-2, PDF pp. 58, 62"
+      },
+      {
+        "title": "WIKA 23X.53 · Sept 2025, pp. 1, 4–5, 2.5 in quick-order guide",
+        "url": "https://www.wika.com/media/Data-sheets/Pressure/Pressure-gauges/ds_23x.53_en_us.pdf#page=5"
+      }
+    ],
+    "check": "Match the installed article and fill to 9768610 (232.53 dry) or 9833485 (233.53 liquid-filled). Verify 1/4 NPT lower mount, 2.5 in and 0–3000 psi. Stop if the marking is missing or differs.",
+    "prompt": "Installed WIKA article number and case fill",
+    "adjacent": false,
+    "proofKind": "gauge"
+  },
+  {
+    "id": "FIT-P-02",
+    "verdict": "hold",
+    "reason": "The small end is printed as 1/8 in. The specified Parker part and the adjoining connections point to 1/4 in. The drawing conflict requires confirmation.",
+    "evidence": "Item 2 appears twice around the P28 ball and check valve pair. Both valves are 3/8 in. Items 1 and 4 at the outer ends have 1/4 in connections. Parker 3/8 X 1/4 FF-B ends in 1/4-18, while the separate 3/8 X 1/8 FF-B ends in 1/8-27.",
+    "sources": [
+      {
+        "title": "Parts v1.1 · Figs. 1-14 to 1-16 and Table 1-9, PDF pp. 34–37, item 2"
+      },
+      {
+        "title": "Maintenance v1.3 · Fig. 5-3 and §8.6.4, PDF pp. 64, 132"
+      },
+      {
+        "title": "Parker · 3/8 X 1/4 FF-B",
+        "url": "https://ph.parker.com/us/en/product/pipe-fittings-and-port-adapters/3-8-x-1-4-ff-b"
+      },
+      {
+        "title": "Parker · 3/8 X 1/8 FF-B, comparison only",
+        "url": "https://ph.parker.com/us/en/product/pipe-fittings-and-port-adapters/3-8-x-1-8-ff-b"
+      }
+    ],
+    "check": "Record both P28 reducer markings and mating sizes, distinguishing 1/8-27 from 1/4-18 NPT. Obtain the controlled drawing correction and approved part number for each position.",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-P-03",
+    "verdict": "release",
+    "name": "Straight brass nipple · 3/8 in MNPT × 3/8 in MNPT",
+    "mfr": "Parker",
+    "mpn": "3/8 FF-B",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/8 FF-B"
+      }
+    ],
+    "reason": "Both specified ends and both adjacent valves are 3/8 in. Parker confirms an equal straight nipple. The word “reducing” is inconsistent with the dimensions.",
+    "evidence": "Fig. 1-15 places item 3 between two 3/8 in valves. Parker confirms 3/8 FF-B has two 3/8-18 male NPT/NPTF ends. Table 1-19 calls the second printed code, 2083-6-6B, a 3/8 in hex brass nipple. Only the independently verified Parker code is released.",
+    "sources": [
+      {
+        "title": "Parts v1.1 · Table 1-9 items 020/030, Figs. 1-15 to 1-16 item 3 and Table 1-19 item 0040, PDF pp. 35–37, 59"
+      },
+      {
+        "title": "Maintenance v1.3 · Fig. 5-3 and §8.6.4, PDF pp. 64, 132"
+      },
+      {
+        "title": "Parker · 3/8 FF-B",
+        "url": "https://ph.parker.com/us/en/product/pipe-fittings-and-port-adapters/3-8-ff-b"
+      }
+    ],
+    "check": "Use the individual Parker number for the equal nipple between the P28 valves. Distinguish it from the two adjacent reducers, item 2.",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-P-04",
+    "verdict": "release",
+    "name": "90° brass elbow · 1/4 in MNPT × 1/4 in FNPT",
+    "mfr": "Parker",
+    "mpn": "1/4 CD-B",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4 CD-B"
+      }
+    ],
+    "reason": "Parker confirms a 1/4 in male × 1/4 in female elbow for the printed part number, resolving the malformed “A/4” female dimension.",
+    "evidence": "Fig. 1-30 item 10 repeats the exact pair 1/4 CD-B and 2089-4-4B with a legible 1/4 in male × female 90° specification. Parker confirms the brass 1/4-18 NPT/NPTF elbow. Only the independently verified Parker code is released.",
+    "sources": [
+      {
+        "title": "Parts v1.1 · Figs. 1-15 to 1-16 items 4 and 5 and Fig. 1-30 item 10, PDF pp. 36–37, 62"
+      },
+      {
+        "title": "Maintenance v1.3 · Fig. 5-3 and §8.6.4, PDF pp. 64, 132"
+      },
+      {
+        "title": "Parker · 1/4 CD-B",
+        "url": "https://ph.parker.com/us/en/product/pipe-fittings-and-port-adapters/1-4-cd-b"
+      }
+    ],
+    "check": "Use the individual Parker elbow number. Verify the 1/4 in male end at bulkhead 5. Keep the mating reducer, item 2, on its separate hold.",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-FL-12",
+    "verdict": "hold",
+    "reason": "The stainless fuel pickup is a fabrication detail. No separate purchase code, explicit quantity or approved joint specification is given.",
+    "evidence": "The drawing shows one 770 mm, 1/2 in schedule 10 stainless suction pipe and calls for welding to item 1. Parker identifies item 1, 3/4 X 1/2 PTR-B, as a brass bushing. The dissimilar-material joint requires engineering review. The bushing code covers only the bushing.",
+    "sources": [
+      {
+        "title": "Parts v1.1 · Fig. 3-6, PDF p. 90, note 12 and item 1"
+      },
+      {
+        "title": "Maintenance v1.3 · Table 8-5 item 24, PDF pp. 137–138"
+      },
+      {
+        "title": "Parker · 3/4 X 1/2 PTR-B, item 1 only",
+        "url": "https://ph.parker.com/us/en/product/pipe-fittings-and-port-adapters/3-4-x-1-2-ptr-b"
+      }
+    ],
+    "check": "Identify the installed tank and pickup revision. Obtain the approved assembly code or fabrication drawing covering material grades, joint method, 770 mm length, clearance and quantity.",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-LL-01",
+    "verdict": "hold",
+    "reason": "The stated 5/8 in male ORB and the printed Parker code do not identify a consistent oil-pan port. The actual C9 drain arrangement is required.",
+    "evidence": "Parker 6-1/2 F5OG-S has a 9/16-18 male ORB and 1/2-14 female NPT at 5000 psi. The manual prints F50G-S and 5/8 in. Caterpillar lists several drain groups. One uses plug 118-3619, a 3/4-16 thread. That example does not establish the fitted sump.",
+    "sources": [
+      {
+        "title": "Parts v1.1 · Fig. 3-4, PDF p. 86, items 1 and 2"
+      },
+      {
+        "title": "Caterpillar C9 SEBP4132-03 · print pp. 77–82, vendor manual 01 PDF pp. 192–197"
+      },
+      {
+        "title": "Parker · 6-1/2 F5OG-S, comparison only",
+        "url": "https://ph.parker.com/us/en/product/pipe-fittings-and-port-adapters/6-1-2-f5og-s"
+      },
+      {
+        "title": "Caterpillar · 118-3619 drain plug, one configuration",
+        "url": "https://parts.cat.com/en/catcorp/118-3619"
+      }
+    ],
+    "check": "Record the engine serial, sump or drain group and adapter marking. Verify the actual ORB diameter, pitch and sealing face plus the 1/2 NPT elbow. Obtain the approved adapter code.",
+    "adjacent": false
+  },
+  {
+    "id": "FIT-LL-10",
+    "verdict": "hold",
+    "reason": "WIKA 213.53 is a liquid-filled gauge family. Two dial sizes support the specified center-back connection. The illustration also appears to show a bottom stem.",
+    "evidence": "Fig. 3-4 specifies 0–100 psi, 1/4 MNPT CBM. WIKA offers 2 in and 2.5 in center-back variants. Table 1-9 item 050 specifies a 2.5 in bottom-mount gauge for the separate air circuit. It cannot establish the oil gauge size or mount.",
+    "sources": [
+      {
+        "title": "Parts v1.1 · Fig. 3-4, PDF p. 86, items 9 and 10, and Table 1-9 item 050, p. 35"
+      },
+      {
+        "title": "Maintenance v1.3 · Table 8-2 and Table 8-5 item 27, PDF pp. 119–120, 138"
+      },
+      {
+        "title": "WIKA 21X.53 · June 2015, pp. 1–2, pressure connections and dimensions",
+        "url": "https://www.wika.com/media/Data-sheets/Pressure/Pressure-gauges/ds_pm_21x.53_en_us.pdf"
+      }
+    ],
+    "check": "Record the installed WIKA article, dial diameter and rear or bottom stem location. Confirm 1/4 MNPT, liquid fill and 0–100 psi oil service. Obtain a matched order code.",
+    "adjacent": false
+  }
+]

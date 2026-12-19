@@ -1,0 +1,1601 @@
+[
+  {
+    "id": "BBPW-69-1200",
+    "decision": "release",
+    "reason": "One complete 36 K bag assembly includes items 1205–1240. Two assemblies per axle, four on the trailer.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1200, BPW 05.429.43.41.0, 2 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-69-1205",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1205, BPW 05.429.41.01.0, 2 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-69-1210",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1210, BPW 05.139.39.53.0, 2 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-69-1215",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1215, BPW 03.179.03.08.0, 2 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-69-1220",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1220, BPW AS0087C, 2 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-69-1222",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1222, BPW 03.340.12.24.0, 2 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-69-1224",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1224, BPW 02.5070.95.00, 4 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-69-1240",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 69, item 1240, BPW 02.5273.33.80, 4 per axle. Vendor §10.5, PDF p. 391.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show air suspension and four air bags. §6.2 refers component identification to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-AXLE",
+    "decision": "confirm",
+    "reason": "One HZM 12010-16 ECO axle under tandem 100600042. Match the plate to 30.41.744.186 and identify front or rear position.",
+    "parts": "Parts ch. 2, PDF p. 71, unnumbered axle row, BPW 30.41.744.186, 1 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "prompt": "Axle plate type, BPW code and position"
+  },
+  {
+    "id": "BBPW-71-1000",
+    "decision": "hold",
+    "reason": "Superseded by 05.082.13.75.1. Use the second item 1000 entry after checking the arm.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1000, BPW 05.082.13.75.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "relatedId": "BBPW-71-1000-2"
+  },
+  {
+    "id": "BBPW-71-1000-2",
+    "decision": "confirm",
+    "reason": "BPW replaces 05.082.13.75.0 with this arm including bush 1005. The row states 58 mm and the header states 57 mm. Match by arm code.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1000, BPW 05.082.13.75.1, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "prompt": "Installed arm code and thickness"
+  },
+  {
+    "id": "BBPW-71-1005",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1005, BPW 02.0316.90.00, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1012",
+    "decision": "release",
+    "reason": "One locking plate assembly includes plugs 1015. Count assemblies.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1012, BPW 05.348.30.05.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1015",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1015, BPW 03.379.00.27.0, 4 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1035",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1035, BPW 03.145.10.40.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1041",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1041, BPW 05.281.37.19.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1050",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1050, BPW 03.138.44.15.4, 4 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1055",
+    "decision": "release",
+    "reason": "BPW lists 8 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1055, BPW 02.5401.25.07, 8 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1150",
+    "decision": "release",
+    "reason": "One rigid hanger pivot kit includes 1005, 1154, 1163, 1168, 1525 and 1535. Count kits.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1150, BPW 09.801.07.02.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-71-1152",
+    "decision": "release",
+    "reason": "One rigid spring bolt assembly includes 1154, 1163, 1168 and 1525.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1152, BPW 05.857.00.24.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1154",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1154, BPW 03.341.05.03.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1163",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1163, BPW 03.320.32.38.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1168",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1168, BPW 03.260.15.01.0, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-71-1300",
+    "decision": "confirm",
+    "reason": "Read 02.3722.14.00 directly on the fitted damper. Both item 1300 variants are 326 mm minimum. Request two matching units per axle, each including 1303 and 1304.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1300, BPW 02.3722.14.00, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "prompt": "Damper marking and axle position",
+    "change": {
+      "name": "Shock absorber · 02.3722.14.00 · minimum 326 mm"
+    }
+  },
+  {
+    "id": "BBPW-71-1300-2",
+    "decision": "confirm",
+    "reason": "Read 02.3722.83.00 directly on the fitted damper. Both item 1300 variants are 326 mm minimum. Request two matching units per axle, each including 1303 and 1304.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1300, BPW 02.3722.83.00, 2 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "prompt": "Damper marking and axle position",
+    "change": {
+      "name": "Shock absorber · 02.3722.83.00 · minimum 326 mm"
+    }
+  },
+  {
+    "id": "BBPW-71-1303",
+    "decision": "confirm",
+    "reason": "BOGE dampers only. Match the installed damper before requesting this component separately.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1303, BPW 02.0316.21.00, 4 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "prompt": "BOGE damper marking"
+  },
+  {
+    "id": "BBPW-71-1304",
+    "decision": "confirm",
+    "reason": "BOGE dampers only. Match the installed damper before requesting this component separately.",
+    "parts": "Parts ch. 2, PDF p. 71, item 1304, BPW 02.2805.01.00, 4 per axle. Vendor §10.5, PDF p. 393.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ],
+    "prompt": "BOGE damper marking"
+  },
+  {
+    "id": "BBPW-72-1315",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 72, item 1315, BPW 03.340.14.12.0, 2 per axle. Vendor §10.5, PDF p. 394.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-72-1317",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 72, item 1317, BPW 03.200.75.62.0, 2 per axle. Vendor §10.5, PDF p. 394.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-72-1330",
+    "decision": "release",
+    "reason": "BPW lists 12 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 72, item 1330, BPW 02.5220.74.12, 12 per axle. Vendor §10.5, PDF p. 394.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-72-1510",
+    "decision": "release",
+    "reason": "One rigid hanger bracket, ST 268, includes item 1535.",
+    "parts": "Parts ch. 2, PDF p. 72, item 1510, BPW 05.375.68.89.0, 2 per axle. Vendor §10.5, PDF p. 394.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-72-1525",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 72, item 1525, BPW 03.164.35.01.0, 4 per axle. Vendor §10.5, PDF p. 394.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-72-1535",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZMSLO 12010-16 E36K ECO axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 72, item 1535, BPW 03.113.01.46.0, 4 per axle. Vendor §10.5, PDF p. 394.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-10",
+    "decision": "hold",
+    "reason": "11.11.111110 is a beam reference placeholder. BPW pp. 292 and 294 require the axle type and BPW number from the plate or axle stub. Obtain the replacement beam code from BPW.",
+    "parts": "Parts ch. 2, PDF p. 74, item 10, BPW 11.11.111110, 1 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-23",
+    "decision": "release",
+    "reason": "BPW lists 1 piece per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 23, BPW 03.281.42.03.0, 1 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-28",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 28, BPW 03.285.55.21.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-190",
+    "decision": "confirm",
+    "reason": "Match the welded front bracket position and pushrod arrangement. The BPW sheet specifies the special front version and 110 mm rod.",
+    "parts": "Parts ch. 2, PDF p. 74, item 190, BPW 03.182.15.35.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Axle position, bracket and pushrod type"
+  },
+  {
+    "id": "BBPW-74-209",
+    "decision": "confirm",
+    "reason": "Order one complete low-maintenance kit per axle for camshaft suffix 3 or 4. BPW p. 300 indexes the same kit as 208. The equipment list includes 245 and 289. Avoid separate component orders.",
+    "parts": "Parts ch. 2, PDF p. 74, item 209, BPW 09.801.06.09.1, 1 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Axle number and both camshaft markings ending in 3 or 4",
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-74-210",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 210, BPW 03.112.44.34.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-214",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 214, BPW 02.6802.03.50, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-215",
+    "decision": "release",
+    "reason": "BPW lists 6 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 215, BPW 02.3505.20.00, 6 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-220",
+    "decision": "confirm",
+    "reason": "BPW p. 300 calls this 221. Match housing 03.229.02.19.0 with grease port by marking and port, with camshaft suffix 3 or 4. Omit if requesting kit 209.",
+    "parts": "Parts ch. 2, PDF p. 74, item 220, BPW 03.229.02.19.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft code, housing code and grease port"
+  },
+  {
+    "id": "BBPW-74-221",
+    "decision": "confirm",
+    "reason": "BPW p. 300 calls this 220. Match housing 03.229.02.18.0 without grease port by marking and port, with camshaft suffix 3 or 4. Omit if requesting kit 209.",
+    "parts": "Parts ch. 2, PDF p. 74, item 221, BPW 03.229.02.18.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft code, housing code and grease port"
+  },
+  {
+    "id": "BBPW-74-225",
+    "decision": "confirm",
+    "reason": "Bearing Ø42/60 × 38 for a camshaft code ending in 3 or 4. Check the shaft marking and size. Omit when covered by kit 209. BPW pp. 300–302.",
+    "parts": "Parts ch. 2, PDF p. 74, item 225, BPW 03.113.14.04.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft marking ending in 3 or 4 and part size"
+  },
+  {
+    "id": "BBPW-74-227",
+    "decision": "hold",
+    "reason": "The axle sheet lists 02.6802.14.50 AM8 × 1. BPW p. 300 Fig. 4 lists 02.6850.17.00 BM8 × 1 for the four-bolt bearing. Obtain BPW confirmation of the fitting.",
+    "parts": "Parts ch. 2, PDF p. 74, item 227, BPW 02.6802.14.50, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-230",
+    "decision": "release",
+    "reason": "One screw assembly includes spring washer 231 and nut 232.",
+    "parts": "Parts ch. 2, PDF p. 74, item 230, BPW 05.865.00.02.0, 8 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-231",
+    "decision": "release",
+    "reason": "BPW lists 8 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 231, BPW 02.5403.08.92, 8 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-232",
+    "decision": "release",
+    "reason": "BPW lists 8 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 232, BPW 02.5202.12.82, 8 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-240",
+    "decision": "confirm",
+    "reason": "Match the left brake camshaft and A = 522.5 mm on the affected axle. The opposite hand has its own supplier number.",
+    "parts": "Parts ch. 2, PDF p. 74, item 240, BPW 05.097.05.23.4, 1 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Axle position, left camshaft marking and length"
+  },
+  {
+    "id": "BBPW-74-241",
+    "decision": "confirm",
+    "reason": "Match the right brake camshaft and A = 522.5 mm on the affected axle. The opposite hand has its own supplier number.",
+    "parts": "Parts ch. 2, PDF p. 74, item 241, BPW 05.097.05.24.4, 1 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Axle position, right camshaft marking and length"
+  },
+  {
+    "id": "BBPW-74-245",
+    "decision": "confirm",
+    "reason": "One kit per axle side for camshaft suffix 3 or 4. Includes items 250–262, 268, 270 and 274. Already included in item 209. BPW p. 302.",
+    "parts": "Parts ch. 2, PDF p. 74, item 245, BPW 09.801.00.43.1, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft code ending in 3 or 4 and side",
+    "change": {
+      "uom": "KIT",
+      "name": "Brake camshaft assembly kit · one axle side"
+    }
+  },
+  {
+    "id": "BBPW-74-250",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 250, BPW 02.5676.01.00, 4 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-252",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 252, BPW 03.310.12.24.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-255",
+    "decision": "confirm",
+    "reason": "Black O-ring Ø37 × 2.6 for a camshaft code ending in 3 or 4. Check the shaft marking and size. Omit when covered by kit 209 or 245. BPW pp. 300–302.",
+    "parts": "Parts ch. 2, PDF p. 74, item 255, BPW 02.5677.37.42, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft marking ending in 3 or 4 and part size"
+  },
+  {
+    "id": "BBPW-74-256",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 256, BPW 02.5679.23.00, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-258",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 258, BPW 03.120.42.02.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-260",
+    "decision": "confirm",
+    "reason": "Bush Ø37.4/45 × 21.3 for a camshaft code ending in 3 or 4. Check the shaft marking and size. Omit when covered by kit 209 or 245. BPW pp. 300–302.",
+    "parts": "Parts ch. 2, PDF p. 74, item 260, BPW 03.113.03.06.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft marking ending in 3 or 4 and part size"
+  },
+  {
+    "id": "BBPW-74-262",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 262, BPW 03.320.11.16.1, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-268",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 268, BPW 03.260.14.08.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-270",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 74, item 270, BPW 03.120.43.14.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-74-271",
+    "decision": "confirm",
+    "reason": "Seal Ø42 × 15 for a camshaft code ending in 3 or 4. Check the shaft marking and size. Omit when covered by kit 209. BPW pp. 300–302.",
+    "parts": "Parts ch. 2, PDF p. 74, item 271, BPW 03.120.42.09.0, 2 per axle. Vendor §10.5, PDF p. 396.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft marking ending in 3 or 4 and part size"
+  },
+  {
+    "id": "BBPW-75-272",
+    "decision": "confirm",
+    "reason": "Seal Ø45 × 13.5 for a camshaft code ending in 3 or 4. Check the shaft marking and size. Omit when covered by kit 209. BPW pp. 300–302.",
+    "parts": "Parts ch. 2, PDF p. 75, item 272, BPW 03.120.42.08.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Camshaft marking ending in 3 or 4 and part size"
+  },
+  {
+    "id": "BBPW-75-274",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 274, BPW 03.350.30.02.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-280",
+    "decision": "confirm",
+    "reason": "One GSK slack adjuster includes 215 and 284. Match the installed lever setting to a listed length.",
+    "parts": "Parts ch. 2, PDF p. 75, item 280, BPW 05.174.65.41.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "GSK marking and lever length in mm"
+  },
+  {
+    "id": "BBPW-75-284",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 284, BPW 02.6850.01.02, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-295",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 295, BPW 03.397.26.06.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-325",
+    "decision": "release",
+    "reason": "BPW lists 8 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 325, BPW 03.188.02.02.0, 8 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-327",
+    "decision": "confirm",
+    "reason": "Order the complete SN 4220 split-roller kit only. Excludes shoes. Already included in kit 328. BPW p. 326 verifies the kit code. Loose spring 363 has conflicting dimensions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 327, BPW 09.801.06.79.0, 1 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Axle plate, SN 4220 split-roller brake and fitted spring size",
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-75-328",
+    "decision": "confirm",
+    "reason": "Order the complete SN 4220 split-roller kit only. Includes kit 327 and lined shoes 330. Do not add either separately. BPW p. 326 verifies the kit code. Loose spring 363 has conflicting dimensions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 328, BPW 09.801.07.49.0, 1 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Axle plate, SN 4220 split-roller brake and fitted spring size",
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-75-330",
+    "decision": "release",
+    "reason": "One lined brake shoe assembly includes 335, 350 and 357. Four assemblies per axle.",
+    "parts": "Parts ch. 2, PDF p. 75, item 330, BPW 05.091.47.04.1, 4 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-335",
+    "decision": "release",
+    "reason": "One unlined shoe assembly includes roller parts 345–348. Lining is supplied through kit 349.",
+    "parts": "Parts ch. 2, PDF p. 75, item 335, BPW 05.091.47.09.0, 4 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-344",
+    "decision": "release",
+    "reason": "One kit for one axle side includes 345–348. BPW vendor p. 326.",
+    "parts": "Parts ch. 2, PDF p. 75, item 344, BPW 09.801.02.91.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-75-345",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 345, BPW 05.331.44.02.0, 4 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-346",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 346, BPW 03.084.75.24.0, 4 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-348",
+    "decision": "release",
+    "reason": "BPW lists 8 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 348, BPW 03.310.70.15.0, 8 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-349",
+    "decision": "release",
+    "reason": "One kit supplies eight 18 mm linings. Rivets 357 are listed separately. BPW vendor p. 326.",
+    "parts": "Parts ch. 2, PDF p. 75, item 349, BPW 09.801.07.45.0, 1 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-75-350",
+    "decision": "hold",
+    "reason": "Loose linings are unavailable. Request kit 349, BPW 09.801.07.45.0, containing eight 18 mm linings. BPW vendor p. 326.",
+    "parts": "Parts ch. 2, PDF p. 75, item 350, BPW 03.092.27.95.0, 8 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "relatedId": "BBPW-75-349"
+  },
+  {
+    "id": "BBPW-75-357",
+    "decision": "release",
+    "reason": "BPW lists 80 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 357, BPW 02.5805.80.35, 80 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-363",
+    "decision": "hold",
+    "reason": "The same code carries different dimensions in the axle sheet (34.5/5.5 × 274) and BPW vendor p. 326 (34/5 × 268). Obtain the BPW drawing for the fitted axle.",
+    "parts": "Parts ch. 2, PDF p. 75, item 363, BPW 05.397.58.03.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-367",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 367, BPW 03.397.33.06.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-368",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 368, BPW 03.397.33.07.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-380",
+    "decision": "hold",
+    "reason": "The 284 mm drum is superseded by 03.109.77.32.0. Use the second item 380 entry after checking fit.",
+    "parts": "Parts ch. 2, PDF p. 75, item 380, BPW 03.106.77.76.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "relatedId": "BBPW-75-380-2"
+  },
+  {
+    "id": "BBPW-75-380-2",
+    "decision": "confirm",
+    "reason": "The listed ECO Drum replaces 03.106.77.76.0. Its width is 279 mm versus 284 mm originally. Verify the drum and axle match. BPW vendor p. 331.",
+    "parts": "Parts ch. 2, PDF p. 75, item 380, BPW 03.109.77.32.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "Axle plate and installed drum code or width"
+  },
+  {
+    "id": "BBPW-75-418",
+    "decision": "confirm",
+    "reason": "One complete kit per side, with axle nut and M136 × 2.5 cap 03.212.25.33.0. Confirm thread and seal type. Do not add 420 or loose seals. BPW p. 352.",
+    "parts": "Parts ch. 2, PDF p. 75, item 418, BPW 09.801.07.21.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ],
+    "prompt": "Axle side, seal type and M136 × 2.5 cap marking",
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-75-419",
+    "decision": "hold",
+    "reason": "BPW p. 352 omits parts 428 and 440 from the scope listed for this one-side kit without cap or nut. Confirm the packing list with BPW before requesting.",
+    "parts": "Parts ch. 2, PDF p. 75, item 419, BPW 09.801.06.89.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ],
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-75-420",
+    "decision": "confirm",
+    "reason": "Order a complete thrust washer including 421, 422 and 424. Check the installed assembly and omit if covered by a hub kit. Loose seal 422 is disputed. BPW p. 352.",
+    "parts": "Parts ch. 2, PDF p. 75, item 420, BPW 05.370.07.65.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ],
+    "prompt": "Fitted thrust washer assembly number and hub type"
+  },
+  {
+    "id": "BBPW-75-421",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 421, BPW 03.370.07.62.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-422",
+    "decision": "hold",
+    "reason": "The same code carries different dimensions in the axle sheet (135/156.7 × 12) and BPW vendor p. 352 (157-135-8). Obtain the BPW drawing for the fitted axle.",
+    "parts": "Parts ch. 2, PDF p. 75, item 422, BPW 02.5664.58.00, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-423",
+    "decision": "hold",
+    "reason": "For a hub without ECO Seal, the equipment list specifies 12.5 mm and BPW p. 352 specifies 12 mm. Page 354 covers ECOPlus. Confirm the ECO ring with BPW.",
+    "parts": "Parts ch. 2, PDF p. 75, item 423, BPW 02.5683.63.00, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-424",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 424, BPW 02.5678.00.00, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-75-428",
+    "decision": "confirm",
+    "reason": "The axle sheet explicitly excludes ECO Seal installations. Identify the installed hub seal first.",
+    "parts": "Parts ch. 2, PDF p. 75, item 428, BPW 03.120.48.13.0, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ],
+    "prompt": "Hub seal marking excluding ECO Seal"
+  },
+  {
+    "id": "BBPW-75-430",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 75, item 430, BPW 02.6410.23.00, 2 per axle. Vendor §10.5, PDF p. 397.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-431",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 431, BPW 03.010.93.34.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-434",
+    "decision": "confirm",
+    "reason": "One complete M136 × 2.5 hub kit for each affected side includes hub 03.272.43.20.0, cap and exciter ring. Omit separate hub, bearing and ring orders. BPW p. 358.",
+    "parts": "Parts ch. 2, PDF p. 76, item 434, BPW 09.801.06.72.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ],
+    "prompt": "Axle side, hub marking and M136 × 2.5 cap fit",
+    "change": {
+      "uom": "KIT"
+    }
+  },
+  {
+    "id": "BBPW-76-435",
+    "decision": "confirm",
+    "reason": "BPW replaces hub 03.272.48.78.0 (M135 × 2) with 03.272.43.20.0. Match the M136 × 2.5 cap before requesting the replacement. BPW vendor p. 358.",
+    "parts": "Parts ch. 2, PDF p. 76, item 435, BPW 03.272.48.78.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ],
+    "prompt": "Replacement hub fit and matching cap code",
+    "change": {
+      "mpn": "03.272.43.20.0",
+      "name": "Replacement hub · M136 × 2.5"
+    }
+  },
+  {
+    "id": "BBPW-76-437",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 437, BPW 02.5606.60.90, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-438",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 438, BPW 02.5606.22.90, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-440",
+    "decision": "hold",
+    "reason": "The same code carries different dimensions in the axle sheet (8 mm) and BPW vendor p. 352 (9.5 mm). Obtain the BPW drawing for the fitted axle.",
+    "parts": "Parts ch. 2, PDF p. 76, item 440, BPW 03.370.26.24.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-441",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 441, BPW 02.6410.22.00, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-445",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 445, BPW 03.320.64.01.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-446",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 446, BPW 03.266.47.03.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-447",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 447, BPW 03.084.71.17.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-448",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 448, BPW 03.188.04.08.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-460",
+    "decision": "hold",
+    "reason": "The item text and dimension conflict. BPW p. 352 assigns 03.212.25.08.0 to M135 × 2 and 03.212.25.33.0 to M136 × 2.5. Resolve the listed cap before ordering.",
+    "parts": "Parts ch. 2, PDF p. 76, item 460, BPW 03.212.25.08.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-472",
+    "decision": "release",
+    "reason": "BPW lists 20 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 472, BPW 03.296.23.17.0, 20 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-500",
+    "decision": "confirm",
+    "reason": "One complete axle set includes 501–504, 510 and 520. BPW p. 336 writes the same code as 99.00.000.0.98. Check the 150 mm square beam, 25° brake and bolt fit.",
+    "parts": "Parts ch. 2, PDF p. 76, item 500, BPW 99.00.000.098, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "prompt": "SN 4220, beam size, brake angle and attachment style",
+    "change": {
+      "uom": "SET"
+    }
+  },
+  {
+    "id": "BBPW-76-501",
+    "decision": "hold",
+    "reason": "The listed quantity counts one left cover. BPW supplies upper and lower covers as sets. Obtain a side-set code or request item 500 only if a complete axle set is needed.",
+    "parts": "Parts ch. 2, PDF p. 76, item 501, BPW 03.010.99.63.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "change": {
+      "uom": ""
+    }
+  },
+  {
+    "id": "BBPW-76-502",
+    "decision": "hold",
+    "reason": "The listed quantity counts one left cover. BPW supplies upper and lower covers as sets. Obtain a side-set code or request item 500 only if a complete axle set is needed.",
+    "parts": "Parts ch. 2, PDF p. 76, item 502, BPW 03.010.99.64.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "change": {
+      "uom": ""
+    }
+  },
+  {
+    "id": "BBPW-76-503",
+    "decision": "hold",
+    "reason": "The listed quantity counts one right cover. BPW supplies upper and lower covers as sets. Obtain a side-set code or request item 500 only if a complete axle set is needed.",
+    "parts": "Parts ch. 2, PDF p. 76, item 503, BPW 03.010.99.61.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "change": {
+      "uom": ""
+    }
+  },
+  {
+    "id": "BBPW-76-504",
+    "decision": "hold",
+    "reason": "The listed quantity counts one right cover. BPW supplies upper and lower covers as sets. Obtain a side-set code or request item 500 only if a complete axle set is needed.",
+    "parts": "Parts ch. 2, PDF p. 76, item 504, BPW 03.010.99.62.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ],
+    "change": {
+      "uom": ""
+    }
+  },
+  {
+    "id": "BBPW-76-510",
+    "decision": "hold",
+    "reason": "The same code carries different dimensions in the axle sheet (M10 × 15) and BPW vendor p. 336 (M10 × 18). Obtain the BPW drawing for the fitted axle.",
+    "parts": "Parts ch. 2, PDF p. 76, item 510, BPW 02.5071.22.00, 8 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-520",
+    "decision": "release",
+    "reason": "BPW lists 6 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 520, BPW 03.379.00.23.0, 6 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 and Fig. 4-4 show EBS and four brake cylinders. §6.2 specifies spring brakes and refers parts to BPW.",
+    "mpages": [
+      32,
+      34,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-1024",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 1024, BPW 03.032.19.26.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-1026",
+    "decision": "release",
+    "reason": "BPW lists 1 piece per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 1026, BPW 05.032.11.40.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-1027",
+    "decision": "release",
+    "reason": "BPW lists 1 piece per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 1027, BPW 05.032.11.41.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-1030",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 1030, BPW 03.001.35.10.0, 4 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.2 lists two 12-ton axles with air suspension. §6.2 refers parts to BPW and supplies no axle code.",
+    "mpages": [
+      32,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-474",
+    "decision": "confirm",
+    "reason": "The rear nut uses M22 × 2 per BPW p. 384. Verify the back thread of the stud separately from the M22 × 1.5 wheel nut.",
+    "parts": "Parts ch. 2, PDF p. 76, item 474, BPW 03.260.04.06.0, 20 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ],
+    "prompt": "Stud marking and rear thread pitch"
+  },
+  {
+    "id": "BBPW-76-476",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 476, BPW 03.112.00.42.0, 4 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-479",
+    "decision": "release",
+    "reason": "BPW lists 20 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 479, BPW 03.260.54.12.0, 20 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "§4.1.3 confirms four sets of dual tyres. §6.2 refers parts to BPW. Hub threads and bearing codes are unspecified.",
+    "mpages": [
+      33,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-542",
+    "decision": "confirm",
+    "reason": "BPW p. 370 Fig. A lists the right sensor bracket, L 37.5 and H 14 mm. Identify the side, mounting style and dimensions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 542, BPW 03.189.07.58.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ],
+    "prompt": "Axle position, right mounting style and dimensions"
+  },
+  {
+    "id": "BBPW-76-543",
+    "decision": "confirm",
+    "reason": "BPW p. 370 Fig. A lists the left sensor bracket, L 37.5 and H 14 mm. Identify the side, mounting style and dimensions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 543, BPW 03.189.07.59.0, 1 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ],
+    "prompt": "Axle position, left mounting style and dimensions"
+  },
+  {
+    "id": "BBPW-76-551",
+    "decision": "release",
+    "reason": "BPW lists 4 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 551, BPW 02.5071.23.00, 4 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-560",
+    "decision": "release",
+    "reason": "One 100-tooth exciter ring per wheel end. The EBS configuration and BPW vendor p. 370 agree.",
+    "parts": "Parts ch. 2, PDF p. 76, item 560, BPW 03.310.08.14.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-564",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 564, BPW 02.0326.32.00, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-565",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 565, BPW 02.6005.25.40, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-570",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 570, BPW 02.3317.05.00, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-571",
+    "decision": "release",
+    "reason": "BPW lists 2 pieces per HZM 12010-16 ECO 30.41.744.186 axle. Request individual units for the affected positions.",
+    "parts": "Parts ch. 2, PDF p. 76, item 571, BPW 02.0316.59.00, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ]
+  },
+  {
+    "id": "BBPW-76-585",
+    "decision": "confirm",
+    "reason": "BPW p. 370 restricts this part to the conventional ABS sensor plug. Protected connections use different hardware. Inspect the connector after drum changes.",
+    "parts": "Parts ch. 2, PDF p. 76, item 585, BPW 03.189.07.35.0, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ],
+    "prompt": "Conventional ABS plug identification and drum type"
+  },
+  {
+    "id": "BBPW-76-586",
+    "decision": "confirm",
+    "reason": "BPW p. 370 restricts this part to the conventional ABS sensor plug. Protected connections use different hardware. Inspect the connector after drum changes.",
+    "parts": "Parts ch. 2, PDF p. 76, item 586, BPW 02.1421.11.00, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ],
+    "prompt": "Conventional ABS plug identification and drum type"
+  },
+  {
+    "id": "BBPW-76-587",
+    "decision": "confirm",
+    "reason": "BPW p. 370 restricts this part to the conventional ABS sensor plug. Protected connections use different hardware. Inspect the connector after drum changes.",
+    "parts": "Parts ch. 2, PDF p. 76, item 587, BPW 02.5414.11.90, 2 per axle. Vendor §10.5, PDF p. 398.",
+    "maintenance": "Figs. 4-5 and 4-6 show the trailer EBS and 100-tooth pole wheels. §6.2 refers component codes to BPW.",
+    "mpages": [
+      35,
+      36,
+      80
+    ],
+    "prompt": "Conventional ABS plug identification and drum type"
+  }
+]

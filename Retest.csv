@@ -1,0 +1,33 @@
+﻿Measure,Tag,Reference component or line,Rev 05 mm,Rev 06 mm,Model criterion mm,Result,Change,X m,Y m,Z m
+Part clearance,AL1,08 Compressor neck,-11.0,5.0001,> 0,Pass,Lower neck beneath the port block,-5.454,0.326,2.633
+Part clearance,AL3,08 7 gallon receiver,-11.0,10.2426,> 0,Pass,"Reposition receiver, check fitting and bands",-5.447,0.68,3.226
+Part clearance,AL3,08 Band clamps,-11.0,36.6156,> 0,Pass,"Reposition receiver, check fitting and bands",-5.447,0.68,3.226
+Part clearance,FL2,08 ADEM ECM,-9.0,13.0,> 0,Pass,Recess inlet socket into the cooling plate,-5.795,0.241,2.689
+Part clearance,FL3,08 Cylinder head,-2.0,16.076,> 0,Pass,Form a return boss pocket at the gasket surface,-5.894,0.176,3.013
+Part clearance,FL3,08 Gasket lands,-9.0,13.9998,> 0,Pass,Form a return boss pocket at the gasket surface,-5.894,0.176,3.013
+Part clearance,H05,06 M4SD-102 vane motor,-0.841,2.1447,> 0,Pass,Adjust housing relief under the port pad,-0.209,0.28,0.703
+Part clearance,H07,06 M4SD-102 vane motor,-0.841,2.1447,> 0,Pass,Adjust housing relief under the port pad,-0.761,-0.28,0.703
+Part clearance,P02,13 Panel legend,-5.341,2.4,> 0,Pass,Align sleeve and label to the valve approach,-1.88,-0.38385,0.37599
+Part clearance,P29,13 Plunger body,-6.0,5.0,> 0,Pass,Recess plunger and provide angled inlet,-4.21,-0.184,2.698
+Part clearance,P30,06 529502000 packing oil vessel,-6.0,4.0622,> 0,Pass,Separate plunger and add vessel port relief,-4.13,-0.091,2.71367
+Part clearance,P30,13 Plunger body,-3.0,28.0,> 0,Pass,Separate plunger and add vessel port relief,-4.21,-0.184,2.721
+Part clearance,PL3,06 Metering knob,-8.0,3.1059,> 0,Pass,Provide bore through adjustment sleeve,-0.68251,-0.49764,0.87611
+Part clearance,PL4,06 Metering knob,-8.0,6.4505,> 0,Pass,Provide bore through adjustment sleeve,-0.13361,0.49383,0.8715
+Part clearance,RL1,08 Hose saddle lining,-0.212,1.4305,> 0,Pass,Align liner to the return path,-6.143,0.78785,2.59299
+Part clearance,RL2,08 Hose saddle lining,-0.477,1.115,> 0,Pass,Align liner to the return path,-5.30178,-0.789,3.70548
+Part clearance,RL4,08 Hose saddle lining,-0.189,1.4305,> 0,Pass,Align liner to the return path,-5.225,-0.789,2.091
+Part clearance,S09,03 Relay cover,-7.8,18.358,> 0,Pass,Seat relay cover on valve crown,5.41,0.09562,1.05226
+Minimum radius,AL6,Outside diameter 12.0 mm,10.977,16.937,>= 12.0,Pass,Smooth local centerline with fixed endpoints,-5.468100000000001,0.0177,3.5538000000000003
+Minimum radius,H05,Outside diameter 44.0 mm,25.515,61.922,>= 44.0,Pass,Smooth local centerline with fixed endpoints,-4.2837,1.5352000000000001,1.4012
+Minimum radius,H06,Outside diameter 42.0 mm,29.273,44.733,>= 42.0,Pass,Smooth local centerline with fixed endpoints,-4.2646999999999995,0.3788,2.2223
+Minimum radius,H07,Outside diameter 44.0 mm,25.515,61.851,>= 44.0,Pass,Smooth local centerline with fixed endpoints,-4.283600000000001,-1.5352000000000001,1.4012
+Minimum radius,H08,Outside diameter 42.0 mm,22.39,44.733,>= 42.0,Pass,Smooth local centerline with fixed endpoints,-4.2646999999999995,-0.3788,2.2223
+Minimum radius,H09,Outside diameter 38.0 mm,29.547,47.395,>= 38.0,Pass,Smooth local centerline with fixed endpoints,-0.38430000000000003,1.4114,2.2257
+Minimum radius,H24,Outside diameter 28.0 mm,26.676,39.889,>= 28.0,Pass,Smooth local centerline with fixed endpoints,-4.1267,0.5606,2.3321
+Minimum radius,RL1,Outside diameter 42.0 mm,35.988,53.041,>= 42.0,Pass,Smooth local centerline with fixed endpoints,-4.9152,0.789,2.5671
+Minimum radius,RL2,Outside diameter 42.0 mm,33.532,59.843,>= 42.0,Pass,Smooth local centerline with fixed endpoints,-5.1724,-0.5674,3.7983000000000002
+Minimum radius,RL4,Outside diameter 42.0 mm,30.127,53.041,>= 42.0,Pass,Smooth local centerline with fixed endpoints,-4.9152,-0.789,2.5671
+Minimum radius,RL5,Outside diameter 42.0 mm,35.618,44.376,>= 42.0,Pass,Smooth local centerline with fixed endpoints,-6.241,0.6858,3.9084
+Pair gap,H08,H16,1.5466,2.8813,>= 2,Pass,Offset the routes locally,-4.21002,-1.538363,1.924626
+Pair gap,H12,H13,1.9168,2.7892,>= 2,Pass,Offset the routes locally,-3.883312,-1.409443,2.152556
+Pair gap,H13,H14,1.0,19.0,>= 2,Pass,Seat hose on pilot takeoff faces,-0.16,-0.5195,2.695

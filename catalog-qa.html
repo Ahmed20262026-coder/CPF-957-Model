@@ -1,0 +1,393 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>CBF-957 • Parts Portal</title><style>body{font:16px/1.62 system-ui;color:#192c42;max-width:855px;margin:40px auto;padding:0 22px 48px}header{display:flex;justify-content:space-between;padding-bottom:18px;border-bottom:2px solid #165bda;color:#1859d4;font-weight:700}h1,h2{letter-spacing:-.035em;line-height:1.2}h2{margin-top:36px;color:#124ca6}table{font-size:14px;border-collapse:collapse;width:100%}td,th{padding:9px 12px;text-align:left}th{background:#203b5a;color:white}tr:nth-child(even){background:#f0f5fa}a{color:#155bc2}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5fa}pre{padding:16px}table{display:block;overflow-x:auto}li{margin:7px 0}@media print{header{display:none}body{font-size:11pt}h2{break-after:avoid}tr{break-inside:avoid}}</style><header><span>PARTS PORTAL &nbsp; / &nbsp; CBF-957</span><a href="/">Open explorer</a></header><h1 id="bom-axle-and-spares--original-extraction">BOM, axle and spares ·
+original extraction</h1>
+<p><strong>Historical checks.</strong> These figures describe the
+initial source data and mapping. See the <a href="/Review-61">R06-1.2
+review of 61 records</a>, <a href="/Related-checks">related checks</a>
+and <a href="/Review.csv">35 current holds</a>. Order eligibility and 3D
+matching are separate checks.</p>
+<h1 id="cbf-957-parts-catalog-checks">CBF-957 parts catalog checks</h1>
+<p>The source is Parts Manual v1.1, InTouch 4936695, 133 PDF pages. Its
+SHA-256 is
+<code>808d2a9aecba7f995376c3271687204b3e3d8cddc077f88e92bb881ae0bd93a7</code>.</p>
+<p>The catalog contains <strong>500 unique source records</strong> and
+302 distinct internal part numbers. 329 records pass the source checks
+and 171 are marked for review. The verified flag concerns identification
+in this manual. It does not verify fit on a particular trailer, in-stock
+status, current supersessions or a 3D mesh match.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Scope</th>
+<th style="text-align: right;">Records</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chapter 1, tables 1-1 to 1-24</td>
+<td style="text-align: right;">178</td>
+</tr>
+<tr class="even">
+<td>Fuel transfer kit 100616933D</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td>BPW supplier lists</td>
+<td style="text-align: right;">130</td>
+</tr>
+<tr class="even">
+<td>Chapter 3, tables 3-1 to 3-18</td>
+<td style="text-align: right;">167</td>
+</tr>
+<tr class="odd">
+<td>Recommended spares, table 3-21</td>
+<td style="text-align: right;">21</td>
+</tr>
+</tbody>
+</table>
+<h2 id="reading-the-records">Reading the records</h2>
+<ul>
+<li>Each row refers to one source occurrence. Quantities apply to the
+listed parent assembly or kit. Spares, parent kits and alternate
+versions must stay separate from installed totals.</li>
+<li>PDF pages are one-based. Drawing links may identify an assembly
+overview. A group is a navigation hint. Both mixer positions can share
+parts assigned to group 04.</li>
+<li>Display names are edited for clarity. The raw field retains source
+wording with line wrapping normalized. Manufacturer dashes become empty
+values. Column overflow on the fan and Denison motor is reconciled with
+the matching spares rows.</li>
+<li>BPW source pages 69, 71, 72, 74, 75 and 76 were transcribed from
+scan images. Their local table labels incorporate the PDF page. Repeated
+numbers have separate row IDs. BPW quantities follow the individual
+list, with EA used for a count. Item 350 is only supplied via kit 349.
+Confirm the axle type and code from its plate.</li>
+<li>The unnumbered axle reference and three unnumbered Caterpillar
+subparts have local labels AXLE and 1-A through 1-C. The latter have no
+printed unit. All 137 manufacturer-only rows retain an empty internal
+part number.</li>
+<li>Zero quantities are preserved and flagged. Cross-check table 1-17
+tubing quantity, connector references and the descriptions of
+alternative suppliers. The manual foreword directs readers to check for
+newer releases.</li>
+<li>Fluid and filter specifications in tables 3-19 and 3-20 have no
+itemized BOM. Hose and fitting schedules are handled separately.
+Embedded drawing repeats are not counted again.</li>
+</ul>
+<h2 id="reproduction">Reproduction</h2>
+<p>Run <code>python extract_parts.py path/to/parts.pdf</code> with
+Python 3.10 or later and PyMuPDF 1.26.6. The script checks source count,
+expected row counts, unique IDs, units, nonnegative quantities,
+reference pages and the valve body and actuator examples.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>PDF pages</th>
+<th style="text-align: right;">Rows</th>
+<th style="text-align: right;">Review</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1-1</td>
+<td>14</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>1-2</td>
+<td>16</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>1-3</td>
+<td>16, 17</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>1-4</td>
+<td>20</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>1-5</td>
+<td>20</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>1-6</td>
+<td>24</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>1-7</td>
+<td>26</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>1-8</td>
+<td>29</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>1-9</td>
+<td>35</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>1-10</td>
+<td>40</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>1-11</td>
+<td>42</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>1-12</td>
+<td>44</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>1-13</td>
+<td>46</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>1-14</td>
+<td>48</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>1-15</td>
+<td>51</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>1-16</td>
+<td>51</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>1-17</td>
+<td>55</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>1-18</td>
+<td>57</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>1-19</td>
+<td>59</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>1-20</td>
+<td>61</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>1-21</td>
+<td>63</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>1-22</td>
+<td>63</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>1-23</td>
+<td>64</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>1-24</td>
+<td>64, 65</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>100616933D</td>
+<td>66</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td>BPW-69</td>
+<td>69</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="odd">
+<td>BPW-71</td>
+<td>71</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">19</td>
+</tr>
+<tr class="even">
+<td>BPW-72</td>
+<td>72</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td>BPW-74</td>
+<td>74</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr class="even">
+<td>BPW-75</td>
+<td>75</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr class="odd">
+<td>BPW-76</td>
+<td>76</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">38</td>
+</tr>
+<tr class="even">
+<td>3-1</td>
+<td>81</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>3-2</td>
+<td>83</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>3-3</td>
+<td>85</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>3-4</td>
+<td>89</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>3-5</td>
+<td>93</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>3-6</td>
+<td>95</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>3-7</td>
+<td>99</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>3-8</td>
+<td>101</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>3-9</td>
+<td>103</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td>3-10</td>
+<td>105</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>3-11</td>
+<td>109</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>3-12</td>
+<td>114</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>3-13</td>
+<td>116</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>3-14</td>
+<td>120, 121</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>3-15</td>
+<td>123</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>3-16</td>
+<td>127</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>3-17</td>
+<td>130</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>3-18</td>
+<td>130</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>3-21</td>
+<td>132, 133</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</html>

@@ -1,0 +1,36 @@
+﻿Record,Description,SLB,OEM,Source PDF page,Status,Notes
+B1-17-0110,6 mm bulkhead fitting,546001000,4-4-FTX-B / 2021-4-4B,55,Hold,The 6 mm bulkhead has a thread conflict. Both supplier numbers identify straight adapters and also appear under 0120.
+BBPW-74-10,Axle beam assembly,,11.11.111110,74,Hold,The printed beam reference cannot identify the replacement beam by itself.
+BBPW-74-227,Grease nipple · AM 8 x 1,,02.6802.14.50,74,Hold,The nipple shape and part number differ between bearing arrangements.
+BBPW-75-363,"Return spring for brake with splitted roller · Ø 34,5 / 5,5 x 274",,05.397.58.03.0,75,Hold,The same spring code has conflicting wire diameters and lengths.
+BBPW-75-422,"Oil seal · Ø 135 / 156,7 x 12",,02.5664.58.00,75,Hold,The published seal widths disagree for the same number.
+BBPW-75-423,"Ring not with ECO Seal · Ø 151 / 160 x 12,5",,02.5683.63.00,75,Hold,The 12.5 mm equipment entry conflicts with the ECO hub table.
+BBPW-76-501,Dust cover left upper,,03.010.99.63.0,76,Hold,BPW requires a left upper/lower pair. No verified pair order code is listed.
+BBPW-76-502,Dust cover left lower,,03.010.99.64.0,76,Hold,BPW requires a left upper/lower pair. No verified pair order code is listed.
+BBPW-76-503,Dust cover right upper,,03.010.99.61.0,76,Hold,BPW requires a right upper/lower pair. No verified pair order code is listed.
+BBPW-76-504,Dust cover right lower,,03.010.99.62.0,76,Hold,BPW requires a right upper/lower pair. No verified pair order code is listed.
+B3-9-1-A,Alternator,,256-9754,103,Hold,"Cat 256-9754 identifies a crankshaft pulley group. An alternator order needs a different, engine-specific number."
+H05,Centrifugal pump 1 drive hose · H05,,,32,Hold,"Assembly rating not demonstrated for the 3,000 psi circuit. Obtain written qualification for both ends and mates."
+H07,Centrifugal pump 2 drive hose · H07,,,32,Hold,H07 is scheduled at 456 in. Both supplier references repeat H05 at 480 in. Neither supports the specified length.
+H08,Centrifugal pump 2 return hose · H08,,,32,Hold,H08 is scheduled at 456 in. Both supplier references repeat H06 at 480 in. Neither supports the specified length.
+H34,Forward valve return hose · H34,,,32,Hold,H34 is scheduled at 324 in. Both supplier references repeat H24 at 504 in. Neither supports the specified length.
+PL1,Packing pilot hose · PL1,,,62,Hold,Parker US lists the 381-4 hose as obsolete. Qualification of the listed alternative for this assembly remains unconfirmed.
+PL2,Packing pilot hose · PL2,,,62,Hold,Parker US lists the 381-4 hose as obsolete. Qualification of the listed alternative for this assembly remains unconfirmed.
+AL4,Unloader pilot hose · AL4,,R225-0606-040404B-146,106,Hold,The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.
+AL5,Solenoid feed hose · AL5,,R225-0606-040404B-168,106,Hold,The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.
+AL6,Intake shutoff pilot hose · AL6,,R225-0606-040404B-60,106,Hold,The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.
+AL7,Air pressure gauge hose · AL7,,R225-0606-040404B-234,106,Hold,The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.
+FIT-P-02,"3/8"" MNPT × 1/8"" MNPT straight reducing nipple",,,37,Hold,The small end is printed as 1/8 in. The specified Parker part and the adjoining connections point to 1/4 in. The drawing conflict requires confirmation.
+FIT-FL-12,"Stainless fuel suction pipe · 1/2 in, schedule 10",,,90,Hold,"The stainless fuel pickup is a fabrication detail. No separate purchase code, explicit quantity or approved joint specification is given."
+FIT-AL-13,"1/2"" swing check valve brass (1/2"" FNPT × 1/2"" FNPT)",,4708K53,106,Hold,The drawing gives 125 psi for item 13 on the inlet to the 150 psi receiver. No supplied correction establishes a suitable check valve.
+FIT-LL-01,"5/8"" MORB × 1/2"" FNPT",,6-1/2 F50G-S,86,Hold,The stated 5/8 in male ORB and the printed Parker code do not identify a consistent oil-pan port. The actual C9 drain arrangement is required.
+FIT-LL-10,"1/4"" MNPT CBM pressure gauge (0-100PSI)",,213.53,86,Hold,WIKA 213.53 is a liquid-filled gauge family. Two dial sizes support the specified center-back connection. The illustration also appears to show a bottom stem.
+CP-HOSE-01,Microbore pressure hose · 18 in,,,124,Hold,"No microbore series, bore size or individual Parker assembly number is specified. B3-15-11 (100356278) is a separate complete 12-hose set."
+CP-HOSE-02,Control panel hose · 225-4 · 32 in,,,124,Hold,The hose series and length do not specify both connection sizes or an individual assembly code. B3-15-11 (100356278) is a separate complete 12-hose set.
+CP-HOSE-03,Control panel hose · 225-4 · 34 in,,,124,Hold,"No exact elbow drop, thread pair or complete assembly reference is supplied. B3-15-11 (100356278) is a separate complete 12-hose set."
+CP-HOSE-04,Control panel hose · 225-4 · 36 in,,,124,Hold,The hose series and length do not specify both connection sizes or an individual assembly code. B3-15-11 (100356278) is a separate complete 12-hose set.
+CP-HOSE-05,Control panel hose · 225-4 · 38 in,,,124,Hold,"No exact elbow drop, thread pair or complete assembly reference is supplied. B3-15-11 (100356278) is a separate complete 12-hose set."
+CP-HOSE-06,Control panel hose · 381-4 · 38 in,,,124,Hold,The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.
+CP-HOSE-07,Control panel hose · 381-4 · 36 in,,,124,Hold,The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.
+CP-HOSE-08,Control panel hose · 381-4 · 34 in,,,124,Hold,The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.
+CP-HOSE-09,Control panel hose · 381-4 · 32 in,,,124,Hold,The obsolete bulk hose designation and ambiguous BPE wording cannot identify a current complete assembly. B3-15-11 (100356278) is a separate complete 12-hose set.

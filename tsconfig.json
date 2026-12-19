@@ -1,0 +1,1 @@
+{"compilerOptions":{"module":"ESNext","moduleResolution":"Bundler","allowImportingTsExtensions":true,"target":"ES2022","noEmit":true,"skipLibCheck":true,"jsx":"react-jsx","esModuleInterop":true,"resolveJsonModule":true,"lib":["ES2023","DOM","DOM.Iterable"]},"include":["src","server.ts","api.ts"]}

@@ -1,0 +1,28 @@
+﻿Viewer ID,GLB object,Modeled branch,Size (in),12N part,Actuator or handle part,Modeled pilot pair,Model X (m),Model Y (m),Model Z (m),Evidence
+V01,06 12N 6in 01,Forward · Tank suction,6,554851000,445585000,P01 / P02,-1.894,-0.0,0.369,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V02,06 12N 6in 02,Forward · Pump suction,6,554851000,445585000,P03 / P04,-0.686,-0.969,0.602,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V03,06 12N 6in 05,Suction crossover,6,554851000,445585000,P05 / P06,-0.41,-0.0,0.546,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V04,06 12N 4in 09,Centre auxiliary discharge,4,528808000,445585000,P07 / P08,-0.653,-0.0,1.355,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V05,06 12N 6in 04,Aft · Pump suction,6,554851000,445585000,P09 / P10,-0.134,0.969,0.602,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V06,06 12N 6in 03,Aft · Tank suction,6,554851000,445585000,P11 / P12,1.074,-0.0,0.369,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V07,06 12N 5in 05,Forward · Discharge crossover branch,5,554850000,445585000,P13 / P14,-0.5,-0.422,1.355,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V08,06 12N 5in 10,Aft · Discharge crossover branch,5,554850000,445585000,P15 / P16,-0.32,0.422,1.355,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V09,06 12N 5in 01,Upper crossover,5,554850000,445585000,P17 / P18,-0.41,0.979,4.458,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V10,06 12N 5in 02,Forward · Return header,5,554850000,445585000,P19 / P20,-1.755,0.979,4.458,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V11,06 12N 5in 03,Forward · Mixing return,5,554850000,445585000,P21 / P22,-1.616,0.691,4.458,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V12,06 12N 5in 08,Aft · Mixing return,5,554850000,445585000,P23 / P24,0.796,0.691,4.458,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+V13,06 12N 5in 07,Aft · Return header,5,554850000,445585000,P25 / P26,0.935,0.979,4.458,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M2-01,06 12N 2in 01,Forward · Tank drain,2,515247000,429842000,,-2.904,-0.21,0.276,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M2-02,06 12N 2in 02,Aft · Tank drain,2,515247000,429842000,,2.084,-0.21,0.276,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-01,06 12N 4in 01,Forward · Discharge service,4,528808000,429843000,,-0.138,-1.031,1.139,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-02,06 12N 4in 02,Forward · Water feed,4,528808000,429843000,,-0.869,1.249,1.514,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-03,06 12N 4in 03,Forward · Washout,4,528808000,429843000,,-2.179,-1.127,0.6,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-04,06 12N 4in 04,Forward · Suction service,4,528808000,429843000,,-0.686,-1.308,0.602,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-05,06 12N 4in 05,Aft · Discharge service,4,528808000,429843000,,-0.682,1.031,1.139,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-06,06 12N 4in 06,Aft · Water feed,4,528808000,429843000,,0.049,1.249,1.514,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-07,06 12N 4in 07,Aft · Washout,4,528808000,429843000,,1.359,-1.127,0.6,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M4-08,06 12N 4in 08,Aft · Suction service,4,528808000,429843000,,-0.134,1.308,0.602,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M5-04,06 12N 5in 04,Forward · Riser,5,554850000,429843000,,-0.708,0.979,3.48,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M5-06,06 12N 5in 06,Forward · Pump discharge,5,554850000,429843000,,-0.5,-0.7,0.941,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M5-09,06 12N 5in 09,Aft · Riser,5,554850000,429843000,,-0.112,0.979,3.48,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.
+M5-11,06 12N 5in 11,Aft · Pump discharge,5,554850000,429843000,,-0.32,0.7,0.941,Parts table 1-6 and maintenance figs. 5-6 and 5-9. Model IDs and coordinates are illustrative.

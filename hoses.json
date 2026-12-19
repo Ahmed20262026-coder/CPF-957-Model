@@ -1,0 +1,7434 @@
+[
+  {
+    "id": "S01",
+    "pn": "",
+    "name": "Brake and suspension air hose · S01",
+    "raw": "S01 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 156 | R206-0606-060606B-156 | FC300-06-156 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S01",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S01 pneumatic hose",
+    "spec": "3/8 in · 156 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-156"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-156 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "pn": "",
+    "name": "Brake and suspension air hose · S02",
+    "raw": "S02 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 156 | R206-0606-060606B-156 | FC300-06-156 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S02",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S02 pneumatic hose",
+    "spec": "3/8 in · 156 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-156"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-156 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "pn": "",
+    "name": "Brake and suspension air hose · S03",
+    "raw": "S03 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 31 | R206-0606-060606B-31 | FC300-06-31 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S03",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S03 pneumatic hose",
+    "spec": "3/8 in · 31 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-31"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-31 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "pn": "",
+    "name": "Brake and suspension air hose · S04",
+    "raw": "S04 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 34 | R206-0606-060606B-34 | FC300-06-34 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S04",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S04 pneumatic hose",
+    "spec": "3/8 in · 34 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-34"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-34 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "pn": "",
+    "name": "Brake and suspension air hose · S05",
+    "raw": "S05 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 456 | R206-0606-060606B-456 | FC300-06-456 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S05",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S05 pneumatic hose",
+    "spec": "3/8 in · 456 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-456"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-456 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "pn": "",
+    "name": "Brake and suspension air hose · S06",
+    "raw": "S06 | 3/4 | 150 | AIR | STR / SAE 45° FLARE | 58 | R206-0606-121212B-58 | FC300-06-58 C/W BOE 401-12B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S06",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "The 3/4 in row pairs Aeroquip FC300-06 with 401-12B ends. Confirm the hose size and end compatibility. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S06 pneumatic hose",
+    "spec": "3/4 in · 58 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-121212B-58"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-58 C/W BOE 401-12B"
+      }
+    ]
+  },
+  {
+    "id": "S07",
+    "pn": "",
+    "name": "Brake and suspension air hose · S07",
+    "raw": "S07 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 34 | R206-0606-060606B-34 | FC300-06-34 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S07",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S07 pneumatic hose",
+    "spec": "3/8 in · 34 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-34"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-34 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S08",
+    "pn": "",
+    "name": "Brake and suspension air hose · S08",
+    "raw": "S08 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 456 | R206-0606-060606B-456 | FC300-06-456 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S08",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S08 pneumatic hose",
+    "spec": "3/8 in · 456 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-456"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-456 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S09",
+    "pn": "",
+    "name": "Brake and suspension air hose · S09",
+    "raw": "S09 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 444 | R206-0606-060606B-444 | FC300-06-444 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S09",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S09 pneumatic hose",
+    "spec": "3/8 in · 444 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-444"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-444 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S10",
+    "pn": "",
+    "name": "Brake and suspension air hose · S10",
+    "raw": "S10 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 36 | R206-0606-060606B-36 | FC300-06-36 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S10",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S10 pneumatic hose",
+    "spec": "3/8 in · 36 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-36 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S11",
+    "pn": "",
+    "name": "Brake and suspension air hose · S11",
+    "raw": "S11 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 64 | R206-0606-060606B-64 | FC300-06-64 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S11",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S11 pneumatic hose",
+    "spec": "3/8 in · 64 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-64"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-64 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S12",
+    "pn": "",
+    "name": "Brake and suspension air hose · S12",
+    "raw": "S12 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 45 | R206-0606-060606B-45 | FC300-06-45 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S12",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S12 pneumatic hose",
+    "spec": "3/8 in · 45 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-45"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-45 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S13",
+    "pn": "",
+    "name": "Brake and suspension air hose · S13",
+    "raw": "S13 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 48 | R206-0606-060606B-48 | FC300-06-48 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S13",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S13 pneumatic hose",
+    "spec": "3/8 in · 48 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-48"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-48 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S14",
+    "pn": "",
+    "name": "Brake and suspension air hose · S14",
+    "raw": "S14 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 36 | R206-0606-060606B-36 | FC300-06-36 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S14",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S14 pneumatic hose",
+    "spec": "3/8 in · 36 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-36 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S15",
+    "pn": "",
+    "name": "Brake and suspension air hose · S15",
+    "raw": "S15 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 76 | R206-0606-060606B-76 | FC300-06-76 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S15",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S15 pneumatic hose",
+    "spec": "3/8 in · 76 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-76"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-76 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S16",
+    "pn": "",
+    "name": "Brake and suspension air hose · S16",
+    "raw": "S16 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 58 | R206-0606-060606B-58 | FC300-06-58 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S16",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S16 pneumatic hose",
+    "spec": "3/8 in · 58 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-58"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-58 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S17",
+    "pn": "",
+    "name": "Brake and suspension air hose · S17",
+    "raw": "S17 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 58 | R206-0606-060606B-58 | FC300-06-58 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S17",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S17 pneumatic hose",
+    "spec": "3/8 in · 58 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-58"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-58 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S18",
+    "pn": "",
+    "name": "Brake and suspension air hose · S18",
+    "raw": "S18 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 45 | R206-0606-060606B-45 | FC300-06-45 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S18",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S18 pneumatic hose",
+    "spec": "3/8 in · 45 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-45"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-45 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S19",
+    "pn": "",
+    "name": "Brake and suspension air hose · S19",
+    "raw": "S19 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 36 | R206-0606-060606B-36 | FC300-06-36 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S19",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S19 pneumatic hose",
+    "spec": "3/8 in · 36 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-36 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S20",
+    "pn": "",
+    "name": "Brake and suspension air hose · S20",
+    "raw": "S20 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 64 | R206-0606-060606B-64 | FC300-06-64 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S20",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S20 pneumatic hose",
+    "spec": "3/8 in · 64 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-64"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-64 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S21",
+    "pn": "",
+    "name": "Brake and suspension air hose · S21",
+    "raw": "S21 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 48 | R206-0606-060606B-48 | FC300-06-48 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S21",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S21 pneumatic hose",
+    "spec": "3/8 in · 48 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-48"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-48 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S22",
+    "pn": "",
+    "name": "Brake and suspension air hose · S22",
+    "raw": "S22 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 36 | R206-0606-060606B-36 | FC300-06-36 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S22",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S22 pneumatic hose",
+    "spec": "3/8 in · 36 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-36 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S23",
+    "pn": "",
+    "name": "Brake and suspension air hose · S23",
+    "raw": "S23 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 38 | R206-0606-060606B-38 | FC300-06-38 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S23",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S23 pneumatic hose",
+    "spec": "3/8 in · 38 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-38"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-38 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "S24",
+    "pn": "",
+    "name": "Brake and suspension air hose · S24",
+    "raw": "S24 | 3/8 | 150 | AIR | STR / SAE 45° FLARE | 58 | R206-0606-060606B-58 | FC300-06-58 C/W BOE 401-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "S24",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "03 S24 pneumatic hose",
+    "spec": "3/8 in · 58 in long · 150 psi · air · Straight SAE 45° flare",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R206-0606-060606B-58"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "FC300-06-58 C/W BOE 401-6B"
+      }
+    ]
+  },
+  {
+    "id": "H01",
+    "pn": "",
+    "name": "Pilot control hose · H01",
+    "raw": "H01 | 1/4 | 3000 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H01",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H01  Pilot control",
+    "spec": "1/4 in · 480 in long · 3000 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-040404-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-4-480 C/W BOE 1AA4FJ4"
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "pn": "",
+    "name": "Pilot control hose · H02",
+    "raw": "H02 | 1/4 | 1800 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H02",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H02  Pilot control",
+    "spec": "1/4 in · 480 in long · 1800 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-040404-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-4-480 C/W BOE 1AA4FJ4"
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "pn": "",
+    "name": "Pilot control hose · H03",
+    "raw": "H03 | 1/4 | 3000 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H03",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H03  Pilot control",
+    "spec": "1/4 in · 480 in long · 3000 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-040404-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-4-480 C/W BOE 1AA4FJ4"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "pn": "",
+    "name": "Pilot control hose · H04",
+    "raw": "H04 | 1/4 | 1800 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H04",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H04  Pilot control",
+    "spec": "1/4 in · 480 in long · 1800 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-040404-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-4-480 C/W BOE 1AA4FJ4"
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "pn": "",
+    "name": "Centrifugal pump 1 drive hose · H05",
+    "raw": "H05 | 1-1/4 | 3000 | HYD. OIL | STR / JIC[F] | 480 | P-731-0606-202020-480 | GH506-20-480 C/W BOE 1EA20FJ20",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H05",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H05  C-pump 1  drive",
+    "spec": "1-1/4 in · 480 in long · 3000 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-731-0606-202020-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH506-20-480 C/W BOE 1EA20FJ20"
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "pn": "",
+    "name": "Centrifugal pump 1 return hose · H06",
+    "raw": "H06 | 1-1/4 | 100 | HYD. OIL | STR / JIC[F] | 480 | R-225-0606-202020-480 | 2651-20-480 C/W BOE 411-20S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H06",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H06  C-pump 1  return",
+    "spec": "1-1/4 in · 480 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-202020-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-20-480 C/W BOE 411-20S"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "pn": "",
+    "name": "Centrifugal pump 2 drive hose · H07",
+    "raw": "H07 | 1-1/4 | 3000 | HYD. OIL | STR / JIC[F] | 456 | P-731-0606-202020-480 | GH506-20-480 C/W BOE 1EA20FJ20",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H07",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "The length column says 456 in. Both supplier codes specify 480 in. Confirm the assembly length. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H07  C-pump 2  drive",
+    "spec": "1-1/4 in · 456 in long · 3000 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-731-0606-202020-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH506-20-480 C/W BOE 1EA20FJ20"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "pn": "",
+    "name": "Centrifugal pump 2 return hose · H08",
+    "raw": "H08 | 1-1/4 | 100 | HYD. OIL | STR / JIC[F] | 456 | R-225-0606-202020-480 | 2651-20-480 C/W BOE 411-20S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H08",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "The length column says 456 in. Both supplier codes specify 480 in. Confirm the assembly length. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H08  C-pump 2  return",
+    "spec": "1-1/4 in · 456 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-202020-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-20-480 C/W BOE 411-20S"
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "pn": "",
+    "name": "Agitator 1 drive hose · H09",
+    "raw": "H09 | 1 | 1800 | HYD. OIL | STR / JIC[F] | 440 | P-381-0606-161616-440 | GH793-16-440 C/W BOE 1AA16FJ16",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H09",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H09  Agitator 1  drive",
+    "spec": "1 in · 440 in long · 1800 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-161616-440"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-16-440 C/W BOE 1AA16FJ16"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "pn": "",
+    "name": "Agitator 1 return hose · H10",
+    "raw": "H10 | 1 | 100 | HYD. OIL | STR / JIC[F] | 456 | R-225-0606-161616-456 | 2651-16-456 C/W BOE 411-16S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H10",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H10  Agitator 1  return",
+    "spec": "1 in · 456 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-161616-456"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-16-456 C/W BOE 411-16S"
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "pn": "",
+    "name": "Agitator 2 drive hose · H11",
+    "raw": "H11 | 1 | 1800 | HYD. OIL | STR / JIC[F] | 648 | P-381-0606-161616-648 | GH793-16-648 C/W BOE 1AA16FJ16",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H11",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H11  Agitator 2  drive",
+    "spec": "1 in · 648 in long · 1800 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-161616-648"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-16-648 C/W BOE 1AA16FJ16"
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "pn": "",
+    "name": "Agitator 2 return hose · H12",
+    "raw": "H12 | 1 | 100 | HYD. OIL | STR / JIC[F] | 684 | R-225-0606-161616-684 | 2651-16-456 C/W BOE 411-16S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H12",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "The schedule and Parker code specify 684 in. The Aeroquip code says 456 in. Confirm length. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H12  Agitator 2  return",
+    "spec": "1 in · 684 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-161616-684"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-16-456 C/W BOE 411-16S"
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "pn": "",
+    "name": "Pilot return hose · H13",
+    "raw": "H13 | 1/2 | 100 | HYD. OIL | STR / JIC[F] | 516 | R-225-0606-080808-516 | 2651-8-516 C/W BOE 411-8S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H13",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H13  Pilot return",
+    "spec": "1/2 in · 516 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-080808-516"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-8-516 C/W BOE 411-8S"
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "pn": "",
+    "name": "Pilot cross-link hose · H14",
+    "raw": "H14 | 1/2 | 100 | HYD. OIL | STR / JIC[F] | 40 | R-225-0606-080808-40 | 2651-8-40 C/W BOE 411-8S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H14",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H14  Pilot cross-link",
+    "spec": "1/2 in · 40 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-080808-40"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-8-40 C/W BOE 411-8S"
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "pn": "",
+    "name": "Centrifugal pump 1 case drain hose · H15",
+    "raw": "H15 | 1/2 | 100 | HYD. OIL | STR / JIC[F] | 504 | R-225-0606-080808-504 | 2651-8-504 C/W BOE 411-8S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H15",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H15  C-pump 1  drain",
+    "spec": "1/2 in · 504 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-080808-504"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-8-504 C/W BOE 411-8S"
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "pn": "",
+    "name": "Centrifugal pump 2 case drain hose · H16",
+    "raw": "H16 | 1/2 | 100 | HYD. OIL | STR / JIC[F] | 480 | R-225-0606-080808-480 | 2651-8-480 C/W BOE 411-8S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H16",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H16  C-pump 2  drain",
+    "spec": "1/2 in · 480 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-080808-480"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-8-480 C/W BOE 411-8S"
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "pn": "",
+    "name": "Agitator 1 case drain hose · H17",
+    "raw": "H17 | 1/2 | 100 | HYD. OIL | STR / JIC[F] | 492 | R-225-0606-080808-492 | 2651-8-492 C/W BOE 411-8S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H17",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H17  Agitator 1  drain",
+    "spec": "1/2 in · 492 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-080808-492"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-8-492 C/W BOE 411-8S"
+      }
+    ]
+  },
+  {
+    "id": "H18",
+    "pn": "",
+    "name": "Agitator 2 case drain hose · H18",
+    "raw": "H18 | 1/2 | 100 | HYD. OIL | STR / JIC[F] | 648 | R-225-0606-080808-648 | 2651-8-648 C/W BOE 411-8S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H18",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H18  Agitator 2  drain",
+    "spec": "1/2 in · 648 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-080808-648"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-8-648 C/W BOE 411-8S"
+      }
+    ]
+  },
+  {
+    "id": "H21",
+    "pn": "",
+    "name": "Stabilizer feed hose · H21",
+    "raw": "H21 | 1/2 | 1800 | HYD. OIL | STR / JIC[F] | 200 | P-381-0606-080808-200 | GH793-8-200 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H21",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H21  Stabilizer feed",
+    "spec": "1/2 in · 200 in long · 1800 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-200"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-200 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H22",
+    "pn": "",
+    "name": "Forward control valve inlet hose · H22",
+    "raw": "H22 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 48 | P-381-0606-080808-48 | GH793-8-48 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H22",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H22  AE inlet",
+    "spec": "1/2 in · 48 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-48"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-48 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H23",
+    "pn": "",
+    "name": "Inter-valve supply hose · H23",
+    "raw": "H23 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 300 | P-381-0606-080808-300 | GH793-8-300 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H23",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H23  AE to AET",
+    "spec": "1/2 in · 300 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-300"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-300 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H24",
+    "pn": "",
+    "name": "Rear valve return hose · H24",
+    "raw": "H24 | 3/4 | 100 | HYD. OIL | STR / JIC[F] | 504 | R-225-0606-121212-504 | 2651-12-504 C/W BOE 411-12S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H24",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H24  AET to reservoir",
+    "spec": "3/4 in · 504 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-121212-504"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-12-504 C/W BOE 411-12S"
+      }
+    ]
+  },
+  {
+    "id": "H25",
+    "pn": "",
+    "name": "Forward stabilizer A hose · H25",
+    "raw": "H25 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 120 | P-381-0606-080808-120 | GH793-8-120 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H25",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the control valve side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H25  Forward far side leg A",
+    "spec": "1/2 in · 120 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-120"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-120 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H26",
+    "pn": "",
+    "name": "Forward stabilizer B hose · H26",
+    "raw": "H26 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 120 | P-381-0606-080808-120 | GH793-8-120 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H26",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the control valve side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H26  Forward far side leg B",
+    "spec": "1/2 in · 120 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-120"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-120 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H27",
+    "pn": "",
+    "name": "Forward stabilizer A hose · H27",
+    "raw": "H27 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 36 | P-381-0606-080808-36 | GH793-8-36 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H27",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the opposite side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H27  Forward control side leg A",
+    "spec": "1/2 in · 36 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-36 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H28",
+    "pn": "",
+    "name": "Forward stabilizer B hose · H28",
+    "raw": "H28 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 36 | P-381-0606-080808-36 | GH793-8-36 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H28",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the opposite side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H28  Forward control side leg B",
+    "spec": "1/2 in · 36 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-36 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H29",
+    "pn": "",
+    "name": "Rear stabilizer A hose · H29",
+    "raw": "H29 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 120 | P-381-0606-080808-120 | GH793-8-120 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H29",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the control valve side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H29  Aft far side leg A",
+    "spec": "1/2 in · 120 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-120"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-120 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H30",
+    "pn": "",
+    "name": "Rear stabilizer B hose · H30",
+    "raw": "H30 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 120 | P-381-0606-080808-120 | GH793-8-120 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H30",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the control valve side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H30  Aft far side leg B",
+    "spec": "1/2 in · 120 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-120"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-120 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H31",
+    "pn": "",
+    "name": "Rear stabilizer A hose · H31",
+    "raw": "H31 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 36 | P-381-0606-080808-36 | GH793-8-36 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H31",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the opposite side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H31  Aft control side leg A",
+    "spec": "1/2 in · 36 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-36 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H32",
+    "pn": "",
+    "name": "Rear stabilizer B hose · H32",
+    "raw": "H32 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 36 | P-381-0606-080808-36 | GH793-8-36 C/W BOE 1AA8FJ8",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H32",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Figure 1-12 assigns this line to the opposite side. R06 models the opposite assignment because the 36 in pairs cannot span the legs. Maintenance Fig. 5-2 has no hose IDs. Verify physical tags and lengths. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H32  Aft control side leg B",
+    "spec": "1/2 in · 36 in long · 2600 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "P-381-0606-080808-36"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "GH793-8-36 C/W BOE 1AA8FJ8"
+      }
+    ]
+  },
+  {
+    "id": "H33",
+    "pn": "",
+    "name": "Hand pump reservoir line hose · H33",
+    "raw": "H33 | 1/2 | 100 | HYD. OIL | STR / JIC[F] | 218 | R-225-0606-080808-218 | 2651-8-218 C/W BOE 411-8S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H33",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H33  Backup tank bypass",
+    "spec": "1/2 in · 218 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-080808-218"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-8-218 C/W BOE 411-8S"
+      }
+    ]
+  },
+  {
+    "id": "H34",
+    "pn": "",
+    "name": "Forward valve return hose · H34",
+    "raw": "H34 | 3/4 | 100 | HYD. OIL | STR / JIC[F] | 324 | R-225-0606-121212-504 | 2651-12-504 C/W BOE 411-12S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "H34",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "The length column says 324 in. Both supplier codes specify 504 in. Confirm the assembly length. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 H34  AE return",
+    "spec": "3/4 in · 324 in long · 100 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R-225-0606-121212-504"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-12-504 C/W BOE 411-12S"
+      }
+    ]
+  },
+  {
+    "id": "P01",
+    "pn": "",
+    "name": "Valve V01 pilot air hose · P1",
+    "raw": "P1 | 1/4 | 150 | AIR | STR / JIC[F] | 147 | R801-0606-040404B-147 | 2556-4-147 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P1",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V01 P01 pilot 147in nominal",
+    "spec": "1/4 in · 147 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-147"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-147 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "pn": "",
+    "name": "Valve V01 pilot air hose · P2",
+    "raw": "P2 | 1/4 | 150 | AIR | STR / JIC[F] | 147 | R801-0606-040404B-147 | 2556-4-147 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P2",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V01 P02 pilot 147in nominal",
+    "spec": "1/4 in · 147 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-147"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-147 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "pn": "",
+    "name": "Valve V02 pilot air hose · P3",
+    "raw": "P3 | 1/4 | 150 | AIR | STR / JIC[F] | 158 | R801-0606-040404B-158 | 2556-4-158 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P3",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V02 P03 pilot 158in nominal",
+    "spec": "1/4 in · 158 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-158"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-158 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "pn": "",
+    "name": "Valve V02 pilot air hose · P4",
+    "raw": "P4 | 1/4 | 150 | AIR | STR / JIC[F] | 158 | R801-0606-040404B-158 | 2556-4-158 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P4",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V02 P04 pilot 158in nominal",
+    "spec": "1/4 in · 158 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-158"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-158 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "pn": "",
+    "name": "Valve V03 pilot air hose · P5",
+    "raw": "P5 | 1/4 | 150 | AIR | STR / JIC[F] | 130 | R801-0606-040404B-130 | 2556-4-130 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P5",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V03 P05 pilot 130in nominal",
+    "spec": "1/4 in · 130 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-130"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-130 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "pn": "",
+    "name": "Valve V03 pilot air hose · P6",
+    "raw": "P6 | 1/4 | 150 | AIR | STR / JIC[F] | 130 | R801-0606-040404B-130 | 2556-4-130 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P6",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V03 P06 pilot 130in nominal",
+    "spec": "1/4 in · 130 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-130"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-130 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "pn": "",
+    "name": "Valve V04 pilot air hose · P7",
+    "raw": "P7 | 1/4 | 150 | AIR | STR / JIC[F] | 112 | R801-0606-040404B-112 | 2556-4-112 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P7",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V04 P07 pilot 112in nominal",
+    "spec": "1/4 in · 112 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-112"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-112 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "pn": "",
+    "name": "Valve V04 pilot air hose · P8",
+    "raw": "P8 | 1/4 | 150 | AIR | STR / JIC[F] | 112 | R801-0606-040404B-112 | 2556-4-112 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P8",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V04 P08 pilot 112in nominal",
+    "spec": "1/4 in · 112 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-112"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-112 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "pn": "",
+    "name": "Valve V05 pilot air hose · P9",
+    "raw": "P9 | 1/4 | 150 | AIR | STR / JIC[F] | 144 | R801-0606-040404B-144 | 2556-4-144 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P9",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V05 P09 pilot 144in nominal",
+    "spec": "1/4 in · 144 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-144"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-144 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "pn": "",
+    "name": "Valve V05 pilot air hose · P10",
+    "raw": "P10 | 1/4 | 150 | AIR | STR / JIC[F] | 144 | R801-0606-040404B-144 | 2556-4-144 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P10",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V05 P10 pilot 144in nominal",
+    "spec": "1/4 in · 144 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-144"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-144 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P11",
+    "pn": "",
+    "name": "Valve V06 pilot air hose · P11",
+    "raw": "P11 | 1/4 | 150 | AIR | STR / JIC[F] | 189 | R801-0606-040404B-189 | 2556-4-189 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P11",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V06 P11 pilot 189in nominal",
+    "spec": "1/4 in · 189 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-189"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-189 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "pn": "",
+    "name": "Valve V06 pilot air hose · P12",
+    "raw": "P12 | 1/4 | 150 | AIR | STR / JIC[F] | 189 | R801-0606-040404B-189 | 2556-4-189 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P12",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V06 P12 pilot 189in nominal",
+    "spec": "1/4 in · 189 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-189"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-189 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P13",
+    "pn": "",
+    "name": "Valve V07 pilot air hose · P13",
+    "raw": "P13 | 1/4 | 150 | AIR | STR / JIC[F] | 130 | R801-0606-040404B-130 | 2556-4-130 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P13",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V07 P13 pilot 130in nominal",
+    "spec": "1/4 in · 130 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-130"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-130 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P14",
+    "pn": "",
+    "name": "Valve V07 pilot air hose · P14",
+    "raw": "P14 | 1/4 | 150 | AIR | STR / JIC[F] | 130 | R801-0606-040404B-130 | 2556-4-130 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P14",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V07 P14 pilot 130in nominal",
+    "spec": "1/4 in · 130 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-130"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-130 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P15",
+    "pn": "",
+    "name": "Valve V08 pilot air hose · P15",
+    "raw": "P15 | 1/4 | 150 | AIR | STR / JIC[F] | 112 | R801-0606-040404B-112 | 2556-4-112 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P15",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V08 P15 pilot 112in nominal",
+    "spec": "1/4 in · 112 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-112"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-112 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P16",
+    "pn": "",
+    "name": "Valve V08 pilot air hose · P16",
+    "raw": "P16 | 1/4 | 150 | AIR | STR / JIC[F] | 112 | R801-0606-040404B-112 | 2556-4-112 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P16",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V08 P16 pilot 112in nominal",
+    "spec": "1/4 in · 112 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-112"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-112 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P17",
+    "pn": "",
+    "name": "Valve V09 pilot air hose · P17",
+    "raw": "P17 | 1/4 | 150 | AIR | STR / JIC[F] | 165 | R801-0606-040404B-165 | 2556-4-165 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P17",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V09 P17 pilot 165in nominal",
+    "spec": "1/4 in · 165 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-165"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-165 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P18",
+    "pn": "",
+    "name": "Valve V09 pilot air hose · P18",
+    "raw": "P18 | 1/4 | 150 | AIR | STR / JIC[F] | 165 | R801-0606-040404B-165 | 2556-4-165 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P18",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V09 P18 pilot 165in nominal",
+    "spec": "1/4 in · 165 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-165"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-165 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P19",
+    "pn": "",
+    "name": "Valve V10 pilot air hose · P19",
+    "raw": "P19 | 1/4 | 150 | AIR | STR / JIC[F] | 192 | R801-0606-040404B-192 | 2556-4-192 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P19",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V10 P19 pilot 192in nominal",
+    "spec": "1/4 in · 192 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-192"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-192 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P20",
+    "pn": "",
+    "name": "Valve V10 pilot air hose · P20",
+    "raw": "P20 | 1/4 | 150 | AIR | STR / JIC[F] | 192 | R801-0606-040404B-192 | 2556-4-192 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P20",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V10 P20 pilot 192in nominal",
+    "spec": "1/4 in · 192 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-192"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-192 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P21",
+    "pn": "",
+    "name": "Valve V11 pilot air hose · P21",
+    "raw": "P21 | 1/4 | 150 | AIR | STR / JIC[F] | 192 | R801-0606-040404B-192 | 2556-4-192 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P21",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V11 P21 pilot 192in nominal",
+    "spec": "1/4 in · 192 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-192"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-192 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P22",
+    "pn": "",
+    "name": "Valve V11 pilot air hose · P22",
+    "raw": "P22 | 1/4 | 150 | AIR | STR / JIC[F] | 192 | R801-0606-040404B-192 | 2556-4-192 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P22",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V11 P22 pilot 192in nominal",
+    "spec": "1/4 in · 192 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-192"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-192 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P23",
+    "pn": "",
+    "name": "Valve V12 pilot air hose · P23",
+    "raw": "P23 | 1/4 | 150 | AIR | STR / JIC[F] | 230 | R801-0606-040404B-230 | 2556-4-230 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P23",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V12 P23 pilot 230in nominal",
+    "spec": "1/4 in · 230 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-230"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-230 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P24",
+    "pn": "",
+    "name": "Valve V12 pilot air hose · P24",
+    "raw": "P24 | 1/4 | 150 | AIR | STR / JIC[F] | 230 | R801-0606-040404B-230 | 2556-4-230 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P24",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V12 P24 pilot 230in nominal",
+    "spec": "1/4 in · 230 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-230"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-230 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P25",
+    "pn": "",
+    "name": "Valve V13 pilot air hose · P25",
+    "raw": "P25 | 1/4 | 150 | AIR | STR / JIC[F] | 230 | R801-0606-040404B-230 | 2556-4-230 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P25",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V13 P25 pilot 230in nominal",
+    "spec": "1/4 in · 230 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-230"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-230 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P26",
+    "pn": "",
+    "name": "Valve V13 pilot air hose · P26",
+    "raw": "P26 | 1/4 | 150 | AIR | STR / JIC[F] | 230 | R801-0606-040404B-230 | 2556-4-230 C/W BOE 4797-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P26",
+    "figure": "1-16",
+    "drawing": 37,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 V13 P26 pilot 230in nominal",
+    "spec": "1/4 in · 230 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-230"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2556-4-230 C/W BOE 4797-4B"
+      }
+    ]
+  },
+  {
+    "id": "P27",
+    "pn": "",
+    "name": "Service air hose · P27",
+    "raw": "P27 | 3/8 | 150 | AIR | STR / JIC[F] | 288 | R801-0606-060606B-288 | 2651-6-288 C/W BOE 411-6B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P27",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 P27 service air 288in nominal",
+    "spec": "3/8 in · 288 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-060606B-288"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-6-288 C/W BOE 411-6B"
+      }
+    ]
+  },
+  {
+    "id": "P28",
+    "pn": "",
+    "name": "Regulator supply hose · P28",
+    "raw": "P28 | 1/4 | 150 | AIR | STR / JIC[F] | 420 | R801-0606-040404B-420 | 2651-4-420 C/W BOE 411-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P28",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 P28 regulator supply 420in nominal",
+    "spec": "1/4 in · 420 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R801-0606-040404B-420"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-4-420 C/W BOE 411-4B"
+      }
+    ]
+  },
+  {
+    "id": "P29",
+    "pn": "",
+    "name": "Plunger inlet hose · P29",
+    "raw": "P29 | 1/4 | 150 | AIR | STR / JIC[F] | 20 | R225-0606-040404B-20 | 2651-4-20 C/W BOE 411-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P29",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 P29 plunger inlet 20in nominal",
+    "spec": "1/4 in · 20 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-20"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-4-20 C/W BOE 411-4B"
+      }
+    ]
+  },
+  {
+    "id": "P30",
+    "pn": "",
+    "name": "Plunger return hose · P30",
+    "raw": "P30 | 1/4 | 150 | AIR | STR / JIC[F] | 12 | R225-0606-040404B-12 | 2651-4-12 C/W BOE 411-4B",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "P30",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "13 P30 plunger return 12in nominal",
+    "spec": "1/4 in · 12 in long · 150 psi · air · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-12"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-4-12 C/W BOE 411-4B"
+      }
+    ]
+  },
+  {
+    "id": "PL1",
+    "pn": "",
+    "name": "Packing pilot hose · PL1",
+    "raw": "PL1 | 1/4 | 3000 | HYD OIL | STR / JIC[F] | 360 | R381-0606-040404B-360 | 2681-4-360 C/W BOE 1SA4FJ4",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "PL1",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 PL1  Packing pilot",
+    "spec": "1/4 in · 360 in long · 3000 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R381-0606-040404B-360"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2681-4-360 C/W BOE 1SA4FJ4"
+      }
+    ]
+  },
+  {
+    "id": "PL2",
+    "pn": "",
+    "name": "Packing pilot hose · PL2",
+    "raw": "PL2 | 1/4 | 3000 | HYD OIL | STR / JIC[F] | 360 | R381-0606-040404B-360 | 2681-4-360 C/W BOE 1SA4FJ4",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "PL2",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "12 PL2  Packing pilot",
+    "spec": "1/4 in · 360 in long · 3000 psi · hydraulic oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R381-0606-040404B-360"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2681-4-360 C/W BOE 1SA4FJ4"
+      }
+    ]
+  },
+  {
+    "id": "PL3",
+    "pn": "",
+    "name": "Pump 1 packing lubrication hose · PL3",
+    "raw": "PL3 | 1/4 | 100 | LUBE OIL | STR / JIC[F] | 276 | R225-0606-040404B-276 | 2651-4-276 C/W BOE 411-4S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "PL3",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "06 PL3 packing feed",
+    "spec": "1/4 in · 276 in long · 100 psi · lubricating oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-276"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-4-276 C/W BOE 411-4S"
+      }
+    ]
+  },
+  {
+    "id": "PL4",
+    "pn": "",
+    "name": "Pump 2 packing lubrication hose · PL4",
+    "raw": "PL4 | 1/4 | 100 | LUBE OIL | STR / JIC[F] | 300 | R225-0606-040404B-300 | 2651-4-300 C/W BOE 411-4S",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "PL4",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "06 PL4 packing feed",
+    "spec": "1/4 in · 300 in long · 100 psi · lubricating oil · Straight JIC female",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-300"
+      },
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2651-4-300 C/W BOE 411-4S"
+      }
+    ]
+  },
+  {
+    "id": "FL1",
+    "pn": "",
+    "name": "Fuel pickup hose · FL1",
+    "raw": "FL1 | PARKER | R221FR-0606-080808B-42 | 1 | 42 | 500",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R221FR-0606-080808B-42",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "FL1",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "08 FL1 fuel pickup",
+    "spec": "42 in long · 500 psi · Fuel",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R221FR-0606-080808B-42"
+      }
+    ]
+  },
+  {
+    "id": "FL2",
+    "pn": "",
+    "name": "Fuel inlet to ECM hose · FL2",
+    "raw": "FL2 | PARKER | R221FR-0606-060606B-102 | 1 | 102 | 500",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R221FR-0606-060606B-102",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "FL2",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "08 FL2 ECM inlet",
+    "spec": "102 in long · 500 psi · Fuel",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R221FR-0606-060606B-102"
+      }
+    ]
+  },
+  {
+    "id": "FL3",
+    "pn": "",
+    "name": "Diesel return hose · FL3",
+    "raw": "FL3 | PARKER | R221FR-0606-060606B-90 | 1 | 90 | 500",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R221FR-0606-060606B-90",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "FL3",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "08 FL3 diesel return",
+    "spec": "90 in long · 500 psi · Fuel",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R221FR-0606-060606B-90"
+      }
+    ]
+  },
+  {
+    "id": "AL1",
+    "pn": "",
+    "name": "Compressor inlet hose · AL1",
+    "raw": "AL1 | PARKER | R225-0606-080808B-24 | 1 | 24",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-080808B-24",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "AL1",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": true,
+    "note": "",
+    "mesh": "08 AL1 compressor inlet",
+    "spec": "24 in long · Pressure not stated in the hose schedule · Power-pack air",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-080808B-24"
+      }
+    ]
+  },
+  {
+    "id": "AL2",
+    "pn": "",
+    "name": "Compressor discharge hose · AL2",
+    "raw": "AL2 | PARKER | R919-0606-080808SS-146 | 1 | 146",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R919-0606-080808SS-146",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "AL2",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": true,
+    "note": "",
+    "mesh": "08 AL2 compressor discharge",
+    "spec": "146 in long · Pressure not stated in the hose schedule · Power-pack air",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R919-0606-080808SS-146"
+      }
+    ]
+  },
+  {
+    "id": "AL3",
+    "pn": "",
+    "name": "Filtered air hose · AL3",
+    "raw": "AL3 | PARKER | R919-0606-080808SS-18 | 1 | 18",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R919-0606-080808SS-18",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "AL3",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": true,
+    "note": "",
+    "mesh": "08 AL3 filtered air",
+    "spec": "18 in long · Pressure not stated in the hose schedule · Power-pack air",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R919-0606-080808SS-18"
+      }
+    ]
+  },
+  {
+    "id": "AL4",
+    "pn": "",
+    "name": "Unloader pilot hose · AL4",
+    "raw": "AL4 | PARKER | R225-0606-040404B-146 | 1 | 146",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-040404B-146",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "AL4",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": true,
+    "note": "",
+    "mesh": "08 AL4 unloader",
+    "spec": "146 in long · Pressure not stated in the hose schedule · Power-pack air",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-146"
+      }
+    ]
+  },
+  {
+    "id": "AL5",
+    "pn": "",
+    "name": "Solenoid feed hose · AL5",
+    "raw": "AL5 | PARKER | R225-0606-040404B-168 | 1 | 168",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-040404B-168",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "AL5",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": true,
+    "note": "",
+    "mesh": "08 AL5 solenoid feed",
+    "spec": "168 in long · Pressure not stated in the hose schedule · Power-pack air",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-168"
+      }
+    ]
+  },
+  {
+    "id": "AL6",
+    "pn": "",
+    "name": "Intake shutoff pilot hose · AL6",
+    "raw": "AL6 | PARKER | R225-0606-040404B-60 | 1 | 60",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-040404B-60",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "AL6",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": true,
+    "note": "",
+    "mesh": "08 AL6 intake shutoff pilot",
+    "spec": "60 in long · Pressure not stated in the hose schedule · Power-pack air",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-60"
+      }
+    ]
+  },
+  {
+    "id": "AL7",
+    "pn": "",
+    "name": "Air pressure gauge hose · AL7",
+    "raw": "AL7 | PARKER | R225-0606-040404B-234 | 1 | 234",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-040404B-234",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "AL7",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": true,
+    "note": "",
+    "mesh": "08 AL7 air pressure gauge",
+    "spec": "234 in long · Pressure not stated in the hose schedule · Power-pack air",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-234"
+      }
+    ]
+  },
+  {
+    "id": "RL1",
+    "pn": "",
+    "name": "Cooler inlet hose · RL1",
+    "raw": "RL1 | PARKER | R225-0606-202020-120 | 1 | 120 | 625",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-202020-120",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "RL1",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "08 RL1 cooler inlet",
+    "spec": "120 in long · 625 psi · Hydraulic return",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-202020-120"
+      }
+    ]
+  },
+  {
+    "id": "RL2",
+    "pn": "",
+    "name": "Cooler outlet hose · RL2",
+    "raw": "RL2 | PARKER | R225-0639-202020-186 | 1 | 186 | 625",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0639-202020-186",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "RL2",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "08 RL2 cooler outlet",
+    "spec": "186 in long · 625 psi · Hydraulic return",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0639-202020-186"
+      }
+    ]
+  },
+  {
+    "id": "RL3",
+    "pn": "",
+    "name": "Relief return hose · RL3",
+    "raw": "RL3 | PARKER | R225-0606-161616-144 | 1 | 144 | 800",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-161616-144",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "RL3",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "08 RL3 relief return",
+    "spec": "144 in long · 800 psi · Hydraulic return",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-161616-144"
+      }
+    ]
+  },
+  {
+    "id": "RL4",
+    "pn": "",
+    "name": "Cooler inlet hose · RL4",
+    "raw": "RL4 | PARKER | R225-0606-202020-108 | 1 | 108 | 625",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-202020-108",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "RL4",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "08 RL4 cooler inlet",
+    "spec": "108 in long · 625 psi · Hydraulic return",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-202020-108"
+      }
+    ]
+  },
+  {
+    "id": "RL5",
+    "pn": "",
+    "name": "Cooler outlet hose · RL5",
+    "raw": "RL5 | PARKER | R225-0639-202020-168 | 1 | 168 | 625",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0639-202020-168",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "RL5",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "08 RL5 cooler outlet",
+    "spec": "168 in long · 625 psi · Hydraulic return",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0639-202020-168"
+      }
+    ]
+  },
+  {
+    "id": "RL6",
+    "pn": "",
+    "name": "Relief return hose · RL6",
+    "raw": "RL6 | PARKER | R225-0606-161616-144 | 1 | 144 | 800",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-161616-144",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "RL6",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "08 RL6 relief return",
+    "spec": "144 in long · 800 psi · Hydraulic return",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-161616-144"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-01",
+    "pn": "",
+    "name": "Adapter M12X1.5 male - 1/4\" NPT female with O-ring and retaining ring, steel",
+    "raw": "ADAPTER M12X1.5 MALE - 1/4\" NPT FEMALE WITH O-RING AND RETAINING RING, STEEL",
+    "qty": 3,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "M12-1/4F8OHG-S",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "1",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER M12X1.5 MALE - 1/4\" NPT FEMALE WITH O-RING AND RETAINING RING, STEEL · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "M12-1/4F8OHG-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-02",
+    "pn": "",
+    "name": "Adapter M16X1.5 male - 3/8\" NPT female with O-ring and retaining ring, steel",
+    "raw": "ADAPTER M16X1.5 MALE - 3/8\" NPT FEMALE WITH O-RING AND RETAINING RING, STEEL",
+    "qty": 9,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "M16-3/8F8OHG-S",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "2",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER M16X1.5 MALE - 3/8\" NPT FEMALE WITH O-RING AND RETAINING RING, STEEL · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "M16-3/8F8OHG-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-03",
+    "pn": "",
+    "name": "Adapter M22X1.5 male - 1/2\" NPT female with O-ring and retaining ring, steel",
+    "raw": "ADAPTER M22X1.5 MALE - 1/2\" NPT FEMALE WITH O-RING AND RETAINING RING, STEEL",
+    "qty": 24,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "M22-1/2F8OHG-S",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "3",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER M22X1.5 MALE - 1/2\" NPT FEMALE WITH O-RING AND RETAINING RING, STEEL · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "M22-1/2F8OHG-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-04",
+    "pn": "",
+    "name": "Adapter 3/8\" NPT male - 1/4\" NPT female, brass",
+    "raw": "ADAPTER 3/8\" NPT MALE - 1/4\" NPT FEMALE, BRASS",
+    "qty": 7,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "4",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "ADAPTER 3/8\" NPT MALE - 1/4\" NPT FEMALE, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/8 x 1/4 PTR-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "209P-6-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-05",
+    "pn": "",
+    "name": "Adapter 1/2\" NPT male - 1/4\" NPT female, brass",
+    "raw": "ADAPTER 1/2\" NPT MALE - 1/4\" NPT FEMALE, BRASS",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "5",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "ADAPTER 1/2\" NPT MALE - 1/4\" NPT FEMALE, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 x 1/4 PTR-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "209P-8-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-06",
+    "pn": "",
+    "name": "Adapter 1/2\" NPT male - 3/8\" NPT female, brass",
+    "raw": "ADAPTER 1/2\" NPT MALE - 3/8\" NPT FEMALE, BRASS",
+    "qty": 5,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "6",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "ADAPTER 1/2\" NPT MALE - 3/8\" NPT FEMALE, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 x 3/8 PTR-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "209P-8-6"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-07",
+    "pn": "",
+    "name": "Adapter 1/2\" NPT male - 1/2\" NPT male, brass",
+    "raw": "ADAPTER 1/2\" NPT MALE - 1/2\" NPT MALE, BRASS",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "7",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "ADAPTER 1/2\" NPT MALE - 1/2\" NPT MALE, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 FF-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "216P-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-08",
+    "pn": "",
+    "name": "Adapter 3/8\" NPT male - 3/8\" SAE 45° male straight, brass",
+    "raw": "ADAPTER 3/8\" NPT MALE - 3/8\" SAE 45° MALE STRAIGHT, BRASS",
+    "qty": 14,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "48F-6-6",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "8",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER 3/8\" NPT MALE - 3/8\" SAE 45° MALE STRAIGHT, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "48F-6-6"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-09",
+    "pn": "",
+    "name": "Adapter 1/2\" NPT male - 3/8\" SAE 45° male straight, brass",
+    "raw": "ADAPTER 1/2\" NPT MALE - 3/8\" SAE 45° MALE STRAIGHT, BRASS",
+    "qty": 7,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "48F-6-8",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "9",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER 1/2\" NPT MALE - 3/8\" SAE 45° MALE STRAIGHT, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "48F-6-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-10",
+    "pn": "",
+    "name": "Adapter 1/2\" NPT male - 3/4\" SAE 45° male straight, brass",
+    "raw": "ADAPTER 1/2\" NPT MALE - 3/4\" SAE 45° MALE STRAIGHT, BRASS",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "48F-12-8",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "10",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER 1/2\" NPT MALE - 3/4\" SAE 45° MALE STRAIGHT, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "48F-12-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-11",
+    "pn": "",
+    "name": "Adapter 1/4\" NPT male - 3/8\" SAE 45° male 90°, brass",
+    "raw": "ADAPTER 1/4\" NPT MALE - 3/8\" SAE 45° MALE 90DEG, BRASS",
+    "qty": 5,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-6-4",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "11",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER 1/4\" NPT MALE - 3/8\" SAE 45° MALE 90DEG, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-6-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-12",
+    "pn": "",
+    "name": "Adapter 3/8\" NPT male - 3/8\" SAE 45° male 90°, brass",
+    "raw": "ADAPTER 3/8\" NPT MALE - 3/8\" SAE 45° MALE 90DEG, BRASS",
+    "qty": 9,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-6-6",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "12",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER 3/8\" NPT MALE - 3/8\" SAE 45° MALE 90DEG, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-6-6"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-13",
+    "pn": "",
+    "name": "Adapter 1/2\" NPT male - 3/8\" SAE 45° male 90°, brass",
+    "raw": "ADAPTER 1/2\" NPT MALE - 3/8\" SAE 45° MALE 90DEG, BRASS",
+    "qty": 5,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-6-8",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "13",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "ADAPTER 1/2\" NPT MALE - 3/8\" SAE 45° MALE 90DEG, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-6-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-14",
+    "pn": "",
+    "name": "Tee run 3/8\" NPT male - 3/8\" NPT female, brass",
+    "raw": "TEE RUN 3/8\" NPT MALE - 3/8\" NPT FEMALE, BRASS",
+    "qty": 9,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "14",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "TEE RUN 3/8\" NPT MALE - 3/8\" NPT FEMALE, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/8 MRO-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2225P-6"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-15",
+    "pn": "",
+    "name": "Tee branch 3/8\" NPT male - 3/8\" SAE 45° male, brass",
+    "raw": "TEE BRANCH 3/8\" NPT MALE - 3/8\" SAE 45° MALE, BRASS",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "145F-6-6",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "15",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "TEE BRANCH 3/8\" NPT MALE - 3/8\" SAE 45° MALE, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "145F-6-6"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-16",
+    "pn": "",
+    "name": "Tee branch 1/2\" NPT male - 3/8\" SAE 45° male, brass",
+    "raw": "TEE BRANCH 1/2\" NPT MALE - 3/8\" SAE 45° MALE, BRASS",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "145F-6-8",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "16",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "TEE BRANCH 1/2\" NPT MALE - 3/8\" SAE 45° MALE, BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "145F-6-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-17",
+    "pn": "",
+    "name": "Plug M16X1.5 with eolastic seal, steel",
+    "raw": "PLUG M16X1.5 WITH EOLASTIC SEAL, STEEL",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "VSTI16x1.5EDA3C",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "17",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "The drawing appears to mark a plug as 77. Confirm the actual position and M16 thread before selecting this plug.",
+    "mesh": "",
+    "spec": "PLUG M16X1.5 WITH EOLASTIC SEAL, STEEL · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "VSTI16x1.5EDA3C"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-18",
+    "pn": "",
+    "name": "Plug M22X1.5 with eolastic seal, steel",
+    "raw": "PLUG M22X1.5 WITH EOLASTIC SEAL, STEEL",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "VSTI22x1.5EDA3C",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "18",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": false,
+    "note": "Confirm the plug positions. The diagram includes a callout that appears as 77 and this schedule ends at 19.",
+    "mesh": "",
+    "spec": "PLUG M22X1.5 WITH EOLASTIC SEAL, STEEL · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "VSTI22x1.5EDA3C"
+      }
+    ]
+  },
+  {
+    "id": "FIT-S-19",
+    "pn": "",
+    "name": "Eolastic seal ring M22 (FOR ISO 9974-1 / DIN 3852-1 port)",
+    "raw": "EOLASTIC SEAL RING M22 (FOR ISO 9974-1 / DIN 3852-1 PORT)",
+    "qty": 8,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "ED22X1.5X",
+    "group": "03",
+    "parent": "100601527",
+    "table": "",
+    "page": 19,
+    "item": "19",
+    "figure": "1-4",
+    "drawing": 18,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "EOLASTIC SEAL RING M22 (FOR ISO 9974-1 / DIN 3852-1 PORT) · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "ED22X1.5X"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-01",
+    "pn": "",
+    "name": "1/2 JIC[M] × 1/2 JIC[M] × 1/2 JIC[F] swivel nut run tee",
+    "raw": "1/2 JIC[M] X 1/2 JIC[M] X 1/2 JIC[F] SWIVEL NUT RUN TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "1",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[M] X 1/2 JIC[M] X 1/2 JIC[F] SWIVEL NUT RUN TEE · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 R6X-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "203102-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-02",
+    "pn": "",
+    "name": "1/2 NPT[M] × 1/2 NPT[F] × 1/2 NPT[F] run tee",
+    "raw": "1/2 NPT[M] X 1/2 NPT[F] X 1/2 NPT[F] RUN TEE",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "2",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 NPT[M] X 1/2 NPT[F] X 1/2 NPT[F] RUN TEE · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 MRO-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2092-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-03",
+    "pn": "",
+    "name": "1/2 JIC[M] × 1/2 NPT[M] × 90° adapter",
+    "raw": "1/2 JIC[M] X 1/2 NPT[M] X 90 DEG APADTER",
+    "qty": 8,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "3",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[M] X 1/2 NPT[M] X 90 DEG APADTER · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 CTX-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2024-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-04",
+    "pn": "",
+    "name": "1/2 × 3/8 NPT nipple",
+    "raw": "1/2 x 3/8 NPT NIPPLE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "4",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 x 3/8 NPT NIPPLE · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 X 3/8 FF-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2083-8-6S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-05",
+    "pn": "",
+    "name": "1/2 NPT female tee",
+    "raw": "1/2 NPT FEMALE TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "5",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 NPT FEMALE TEE · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 MMO-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2090-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-06",
+    "pn": "",
+    "name": "1/2 × 1/4 NPT bushing",
+    "raw": "1/2 X 1/4 NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "6",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 X 1/4 NPT BUSHING · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 X 1/4 PTR-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2081-8-4S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-07",
+    "pn": "",
+    "name": "1/2 NPT nipple",
+    "raw": "1/2 NPT NIPPLE",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "7",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 NPT NIPPLE · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 FF-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2083-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-08",
+    "pn": "",
+    "name": "1 × 1/2 NPT bushing",
+    "raw": "1 X 1/2 NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "8",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1 X 1/2 NPT BUSHING · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1 X 1/2 PTR-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2081-16-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-09",
+    "pn": "",
+    "name": "1/2 NPT[M] × 1/2 NPT[F] × 1/2 NPT[F] branch tee",
+    "raw": "1/2 NPT[M] X 1/2 NPT[F] X 1/2 NPT[F] BRANCH TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "9",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 NPT[M] X 1/2 NPT[F] X 1/2 NPT[F] BRANCH TEE · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 MMS-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2091-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-10",
+    "pn": "",
+    "name": "1/2 JIC[M] × 1/2 NPT[M] straight adapter",
+    "raw": "1/2 JIC[M] X 1/2 NPT[M] STR ADAPTER",
+    "qty": 3,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "10",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[M] X 1/2 NPT[M] STR ADAPTER · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 FTX-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2021-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-11",
+    "pn": "",
+    "name": "1/2 BSPP-ORR[M] × 1/2 JIC[M] straight adapter",
+    "raw": "1/2 BSPP-ORR[M] X 1/2 JIC[M] STR ADAPTER",
+    "qty": 12,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 F40MX-S",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "11",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2 BSPP-ORR[M] X 1/2 JIC[M] STR ADAPTER · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 F40MX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-12",
+    "pn": "",
+    "name": "1/2 JIC[M] × 1/2 JIC[F] × 90° swivel nut elbow",
+    "raw": "1/2 JIC[M] X 1/2 JIC[F] X 90 DEG SWIVEL NUT ELLBOW",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "12",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[M] X 1/2 JIC[F] X 90 DEG SWIVEL NUT ELLBOW · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 C6X-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2071-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-13",
+    "pn": "",
+    "name": "3/4 JIC[M] × 3/4 BSPP-ORR[M] straight adapter",
+    "raw": "3/4 JIC[M] X 3/4 BSPP-ORR[M] STR ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "12 F40MX-S",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "13",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/4 JIC[M] X 3/4 BSPP-ORR[M] STR ADAPTER · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "12 F40MX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-14",
+    "pn": "",
+    "name": "3/4 JIC[M] × 3/4 JIC[F] × 90° swivel nut elbow",
+    "raw": "3/4 JIC[M] X 3/4 JIC[F] X 90 DEG SWIVEL NUT ELLBOW",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "14",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "3/4 JIC[M] X 3/4 JIC[F] X 90 DEG SWIVEL NUT ELLBOW · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "12 C6X-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2071-12-12S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-15",
+    "pn": "",
+    "name": "1/2 JIC[M] × 3/4 SAE-ORB straight adapter",
+    "raw": "1/2 JIC[M] X 3/4 SAE-ORB STR ADAPTER",
+    "qty": 8,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "15",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[M] X 3/4 SAE-ORB STR ADAPTER · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-12 F50X-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "202702-8-12S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-16",
+    "pn": "",
+    "name": "1/2 JIC[F] × 1/2 JIC[M] × 90° swivel nut elbow",
+    "raw": "1/2 JIC[F] X 1/2 JIC[M] X 90 DEG SWIVEL NUT ELBOW",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "16",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[F] X 1/2 JIC[M] X 90 DEG SWIVEL NUT ELBOW · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 C6X-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2071-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-17",
+    "pn": "",
+    "name": "1/2 JIC[F] × 1/2 JIC[M] × 45° swivel nut elbow",
+    "raw": "1/2 JIC[F] X 1/2 JIC[M] X 45 DEG SWIVEL NUT ELBOW",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "17",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[F] X 1/2 JIC[M] X 45 DEG SWIVEL NUT ELBOW · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 V6X-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2070-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-18",
+    "pn": "",
+    "name": "1/2 NPT[M] × 1/2 NPT[F] × 90° adapter",
+    "raw": "1/2 NPT[M] X 1/2 NPT[F] X 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "18",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 NPT[M] X 1/2 NPT[F] X 90 DEG ADAPTER · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 CD-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2089-8-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-19",
+    "pn": "",
+    "name": "1/2 JIC[M] × 1 NPT[M] × 90° adapter",
+    "raw": "1/2 JIC[M] X 1 NPT[M] X 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "19",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "The Parker and Aeroquip size suffixes appear in different orders. Confirm the 1/2 in JIC and 1 in NPT ends. Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2 JIC[M] X 1 NPT[M] X 90 DEG ADAPTER · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-16 CTX-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2024-16-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-20",
+    "pn": "",
+    "name": "3-WAY ball valve high pressure",
+    "raw": "3-WAY BALL VALVE HIGH PRESSURE [GEMELS: 530 11A000]",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Gemels",
+    "mpn": "530 11A000",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "20",
+    "figure": "1-13",
+    "drawing": 30,
+    "verified": false,
+    "note": "The manufacturer reference is embedded in the description only. Confirm the exact Gemels code and selector configuration.",
+    "mesh": "",
+    "spec": "3-WAY BALL VALVE HIGH PRESSURE [GEMELS: 530 11A000] · 1800 psi",
+    "options": [
+      {
+        "mfr": "Gemels",
+        "mpn": "530 11A000"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-21",
+    "pn": "",
+    "name": "3/8 check valve, steel, high pressure",
+    "raw": "3/8 CHECK VALVE, STEEL, HIGH PRESSURE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "C600S",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "21",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/8 CHECK VALVE, STEEL, HIGH PRESSURE · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "C600S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-22",
+    "pn": "",
+    "name": "1/2 check valve, steel, high pressure",
+    "raw": "1/2 CHECK VALVE, STEEL, HIGH PRESSURE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "C800S",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "22",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2 CHECK VALVE, STEEL, HIGH PRESSURE · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "C800S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-23",
+    "pn": "",
+    "name": "Pressure gauge · 0–3000 psi, 2.5 in",
+    "raw": "0-3000 PSI PRESSURE GAUGE [WIKA: 23X.53/2.5”/0-3000 PSI/LM]",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "WIKA",
+    "mpn": "23X.53/2.5”/0-3000 PSI/LM",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "23",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": false,
+    "note": "The WIKA description gives a family and configuration. Confirm a complete order code for the 0–3000 psi gauge.",
+    "mesh": "",
+    "spec": "0-3000 PSI PRESSURE GAUGE [WIKA: 23X.53/2.5”/0-3000 PSI/LM] · 1800 psi",
+    "options": [
+      {
+        "mfr": "WIKA",
+        "mpn": "23X.53/2.5”/0-3000 PSI/LM"
+      }
+    ]
+  },
+  {
+    "id": "FIT-H-24",
+    "pn": "",
+    "name": "1/2 ball valve, brass",
+    "raw": "1/2 BALL VALVE, BRASS",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "XV500P-8",
+    "group": "12",
+    "parent": "100567909",
+    "table": "",
+    "page": 32,
+    "item": "24",
+    "figure": "1-13",
+    "drawing": 31,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2 BALL VALVE, BRASS · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "XV500P-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-P-01",
+    "pn": "",
+    "name": "1/4\" MJIC × 1/4\" MNPT × 90° adapter",
+    "raw": "1/4\" MJIC X 1/4\" MNPT X 90 DEG ADAPTER",
+    "qty": 30,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "1",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "",
+    "spec": "1/4\" MJIC X 1/4\" MNPT X 90 DEG ADAPTER · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 CTX-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2024-4-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-P-02",
+    "pn": "",
+    "name": "3/8\" MNPT × 1/8\" MNPT straight reducing nipple",
+    "raw": "3/8\" MNPT X 1/8\" MNPT STR REDUCING NIPPLE",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "2",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "The description specifies 3/8 × 1/8 in. Parker specifies 3/8 × 1/4 in. Confirm the reducer sizes. Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "",
+    "spec": "3/8\" MNPT X 1/8\" MNPT STR REDUCING NIPPLE · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/8 X 1/4 FF-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2083-6-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-P-03",
+    "pn": "",
+    "name": "3/8\" MNPT × 3/8\" MNPT straight reducing nipple",
+    "raw": "3/8\" MNPT X 3/8\" MNPT STR REDUCING NIPPLE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "3",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Both ends read 3/8 in despite the reducing nipple description. Confirm thread sizes. Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "",
+    "spec": "3/8\" MNPT X 3/8\" MNPT STR REDUCING NIPPLE · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/8 FF-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2083-6-6B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-P-04",
+    "pn": "",
+    "name": "90° adapter · 1/4 in MNPT to unresolved female thread",
+    "raw": "1/4\" MNPT X A/4\" FNPT X 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "4",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "The female end is printed A/4 in. Confirm the thread size. Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "",
+    "spec": "1/4\" MNPT X A/4\" FNPT X 90 DEG ADAPTER · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4 CD-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2089-4-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-P-05",
+    "pn": "",
+    "name": "1/4\" MJIC × 1/4\" FNPT straight bulkhead adapter",
+    "raw": "1/4\" MJIC X 1/4\" FNPT STR BULKHEAD ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "5",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "",
+    "spec": "1/4\" MJIC X 1/4\" FNPT STR BULKHEAD ADAPTER · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 WGTX-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2239-4-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-P-06",
+    "pn": "",
+    "name": "3/4\" MNPT × 1/4\" FNPT reducing bushing",
+    "raw": "3/4\" MNPT X 1/4\" FNPT REDUCING BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "13",
+    "parent": "00596966D",
+    "table": "",
+    "page": 37,
+    "item": "6",
+    "figure": "1-16",
+    "drawing": 36,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options. The figure caption and R06 use 00596966D. Table 1-9, item 070 on PDF p. 35 gives 100596966 and the drawing gives 100596966D.",
+    "mesh": "",
+    "spec": "3/4\" MNPT X 1/4\" FNPT REDUCING BUSHING · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/4 X 1/4 PTR-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2081-12-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-01",
+    "pn": "",
+    "name": "3/4 NPT[M] × 3/4 NPT[M] × 90° adapter",
+    "raw": "3/4 NPT[M] X 3/4 NPT[M] X 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "1",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "3/4 NPT[M] X 3/4 NPT[M] X 90 DEG ADAPTER · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/4 CR-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2085-12-12S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-02",
+    "pn": "",
+    "name": "3/4 JIC[M] × 3/4 NPT[M] × straight adapter",
+    "raw": "3/4 JIC[M] X 3/4 NPT[M] X STR ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "2",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "3/4 JIC[M] X 3/4 NPT[M] X STR ADAPTER · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "12 FTX-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2021-12-12S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-03",
+    "pn": "",
+    "name": "3/4 JIC[F] cap",
+    "raw": "3/4 JIC[F] CAP",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "3",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "3/4 JIC[F] CAP · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "12 FNTX-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "210292-12S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-04",
+    "pn": "",
+    "name": "1\" × 1/4\" NPT bushing",
+    "raw": "1\" X 1/4\" NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1 X 1/4 PTR-S",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "4",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" X 1/4\" NPT BUSHING · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1 X 1/4 PTR-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-05",
+    "pn": "",
+    "name": "1/4\" NPT[M] nipple",
+    "raw": "1/4\" NPT[M] NIPPLE",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "5",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/4\" NPT[M] NIPPLE · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4 FF-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2083-4-4S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-06",
+    "pn": "",
+    "name": "1/4\" NPT branch tee",
+    "raw": "1/4\" NPT BRANCH TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "6",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/4\" NPT BRANCH TEE · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4 MMS-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2091-4-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-07",
+    "pn": "",
+    "name": "1/4\" JIC[M] × 1/4\" NPT[M] × straight adapter",
+    "raw": "1/4\" JIC[M] X 1/4\" NPT[M] X STR ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "7",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/4\" JIC[M] X 1/4\" NPT[M] X STR ADAPTER · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 FTX-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2021-4-4S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-08",
+    "pn": "",
+    "name": "1/4\" JIC[M] × 1/4\" NPT[M] × 90° adapter",
+    "raw": "1/4\" JIC[M] X 1/4\" NPT[M] X 90 DEG ADAPTER",
+    "qty": 6,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "8",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/4\" JIC[M] X 1/4\" NPT[M] X 90 DEG ADAPTER · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 CTX-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2024-4-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-09",
+    "pn": "",
+    "name": "1/4\" JIC[F] × 1/4\" NPT[M] × straight adapter",
+    "raw": "1/4\" JIC[F] X 1/4\" NPT[M] X STR ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "9",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/4\" JIC[F] X 1/4\" NPT[M] X STR ADAPTER · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 F6X-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2018-4-4S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-10",
+    "pn": "",
+    "name": "1/4\" MNPT × 1/4\" FNPT × 90° adapter",
+    "raw": "1/4\" MNPT X 1/4\" FNPT X 90 DEG ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "10",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/4\" MNPT X 1/4\" FNPT X 90 DEG ADAPTER · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4 CD-B"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2089-4-4B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-11",
+    "pn": "",
+    "name": "1\" NPT[M] plug",
+    "raw": "1\" NPT[M] PLUG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "11",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1\" NPT[M] PLUG · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1 HP-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2082-16S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-PL-12",
+    "pn": "",
+    "name": "1/2\" NPT[M] plug",
+    "raw": "1/2\" NPT[M] PLUG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "06",
+    "parent": "100594789",
+    "table": "",
+    "page": 62,
+    "item": "12",
+    "figure": "1-30",
+    "drawing": 62,
+    "verified": false,
+    "note": "Select and confirm one of the two listed manufacturer options.",
+    "mesh": "",
+    "spec": "1/2\" NPT[M] PLUG · 100 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 HP-S"
+      },
+      {
+        "mfr": "Aeroquip / Eaton",
+        "mpn": "2082-8S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-01",
+    "pn": "",
+    "name": "3/4\" × 1/2\" bushing",
+    "raw": "3/4\" x 1/2\" BUSHING",
+    "qty": 3,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "3/4 x 1/2 PTR-B",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "1",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/4\" x 1/2\" BUSHING · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/4 x 1/2 PTR-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-02",
+    "pn": "",
+    "name": "1/2\" NPT nipple",
+    "raw": "1/2\" NPT NIPPLE",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1/2 FF-B",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "2",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" NPT NIPPLE · 3900 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 FF-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-03",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° elbow",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8 CTX-B",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "3",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ELBOW · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-04",
+    "pn": "",
+    "name": "1/2\" MJIC × 5/8\" MORB × 90° elbow",
+    "raw": "1/2\" MJIC x 5/8\" MORB x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-10 C50X-S",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "4",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 5/8\" MORB x 90 DEG ELBOW · 5000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-10 C50X-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-05",
+    "pn": "",
+    "name": "3/4\" FNPT × 3/4\" MNPT × 90° elbow",
+    "raw": "3/4\" FNPT x 3/4\" MNPT x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "3/4 CD-B",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "5",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/4\" FNPT x 3/4\" MNPT x 90 DEG ELBOW · 1900 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/4 CD-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-06",
+    "pn": "",
+    "name": "3/4\" MJIC × 3/4\" MNPT straight adapter",
+    "raw": "3/4\" MJIC x 3/4\" MNPT STR ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "12 FTX-B",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "6",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/4\" MJIC x 3/4\" MNPT STR ADAPTER · 2600 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "12 FTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-07",
+    "pn": "",
+    "name": "3/4\" FJIC cap",
+    "raw": "3/4\" FJIC CAP",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "12 FNTX-B",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "7",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/4\" FJIC CAP · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "12 FNTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-08",
+    "pn": "",
+    "name": "3/8\" MJIC × 5/8\" MORB × 90° elbow",
+    "raw": "3/8\" MJIC x 5/8\" MORB x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "6-10 C50X-S",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "8",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/8\" MJIC x 5/8\" MORB x 90 DEG ELBOW · 5000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "6-10 C50X-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-09",
+    "pn": "",
+    "name": "3/8\" MJIC × 1/2\" MNPT × 90° elbow",
+    "raw": "3/8\" MJIC x 1/2\" MNPT x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "6-8 CTX-B",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "9",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/8\" MJIC x 1/2\" MNPT x 90 DEG ELBOW · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "6-8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-10",
+    "pn": "",
+    "name": "1/2\" MNPT breather",
+    "raw": "1/2\" MNPT BREATHER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Lenz",
+    "mpn": "BF-8",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "10",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MNPT BREATHER",
+    "options": [
+      {
+        "mfr": "Lenz",
+        "mpn": "BF-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-11",
+    "pn": "",
+    "name": "3/4\" ball valve",
+    "raw": "3/4\" BALL VALVE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "XVP500P-12",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "11",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "3/4\" BALL VALVE · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "XVP500P-12"
+      }
+    ]
+  },
+  {
+    "id": "FIT-FL-12",
+    "pn": "",
+    "name": "Stainless fuel suction pipe · 1/2 in, schedule 10",
+    "raw": "1/2\" SCH 10 SS PIPE 770 MM LONG TO BE WELDED TO ITEM NO:- 1 FOR FUEL SUCTION [AS SHOWN]",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "",
+    "mpn": "",
+    "group": "08",
+    "parent": "100558500",
+    "table": "",
+    "page": 90,
+    "item": "12",
+    "figure": "3-6",
+    "drawing": 90,
+    "verified": false,
+    "note": "A separate drawing note specifies this fabricated pipe. One position is shown. There is no individual manufacturer code or explicit quantity.",
+    "mesh": "",
+    "spec": "1/2\" SCH 10 SS PIPE 770 MM LONG TO BE WELDED TO ITEM NO:- 1 FOR FUEL SUCTION [AS SHOWN]",
+    "options": []
+  },
+  {
+    "id": "FIT-AL-01",
+    "pn": "",
+    "name": "3/4\" × 1/2\" NPT bushing",
+    "raw": "3/4\" x 1/2\" NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "209P-12-8",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "1",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "3/4\" x 1/2\" NPT BUSHING · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "209P-12-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-02",
+    "pn": "",
+    "name": "1/2\" MNPT (one end) relief valve brass",
+    "raw": "1/2\" MNPT (ONE END) RELIEF VALVE BRASS",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Sunrise",
+    "mpn": "SV-04",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "2",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" MNPT (ONE END) RELIEF VALVE BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Sunrise",
+        "mpn": "SV-04"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-03",
+    "pn": "",
+    "name": "1\" × 3/8\" NPT bushing",
+    "raw": "1\" x 3/8\" NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "209P-16-6",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "3",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1\" x 3/8\" NPT BUSHING · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "209P-16-6"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-04",
+    "pn": "",
+    "name": "3/8\" drain cock brass",
+    "raw": "3/8\" DRAIN COCK BRASS",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "DC601-6",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "4",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "3/8\" DRAIN COCK BRASS · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "DC601-6"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-05",
+    "pn": "",
+    "name": "3/4 in plug · thread to confirm",
+    "raw": "3/4\" NTP PLUG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "218P-12",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "5",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing reads NTP. Confirm the thread standard.",
+    "mesh": "",
+    "spec": "3/4\" NTP PLUG · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "218P-12"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-06",
+    "pn": "",
+    "name": "1/2\" NPT plug",
+    "raw": "1/2\" NPT PLUG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "218P-8",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "6",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" NPT PLUG · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "218P-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-07",
+    "pn": "",
+    "name": "3/8\" MJIC × 1/2\" MNPT adapter",
+    "raw": "3/8\" MJIC x 1/2\" MNPT ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "6-8 CTX-B",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "7",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "3/8\" MJIC x 1/2\" MNPT ADAPTER · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "6-8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-08",
+    "pn": "",
+    "name": "3/4\" × 1/4\" NPT bushing",
+    "raw": "3/4\" x 1/4\" NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "209P-12-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "8",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "3/4\" x 1/4\" NPT BUSHING · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "209P-12-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-09",
+    "pn": "",
+    "name": "1/4\" MNPT × 1/4\" FNPT × 1/4\" FNPT branch tee",
+    "raw": "1/4\" MNPT x 1/4\" FNPT x 1/4\" FNPT BRANCH TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "2224P-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "9",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/4\" MNPT x 1/4\" FNPT x 1/4\" FNPT BRANCH TEE · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "2224P-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-10",
+    "pn": "",
+    "name": "1/4\" MJIC(SAE flare) × 1/4 MNPT × 90° adapter",
+    "raw": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "10",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing combines MJIC and SAE flare wording. Confirm the seat angle.",
+    "mesh": "",
+    "spec": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-4-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-11",
+    "pn": "",
+    "name": "1/4\" MJIC(SAE flare) × 1/4 MNPT × 90° adapter",
+    "raw": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "11",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing combines MJIC and SAE flare wording. Confirm the seat angle.",
+    "mesh": "",
+    "spec": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-4-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-12",
+    "pn": "",
+    "name": "3/4\" MNPT × 1/2\" MNPT nipple",
+    "raw": "3/4\" MNPT x 1/2\" MNPT NIPPLE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "3/4 x 1/2FF",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "12",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "3/4\" MNPT x 1/2\" MNPT NIPPLE · 3500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "3/4 x 1/2FF"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-13",
+    "pn": "",
+    "name": "1/2\" swing check valve brass (1/2\" FNPT × 1/2\" FNPT)",
+    "raw": "1/2\" SWING CHECK VALVE BRASS (1/2\" FNPT x 1/2\" FNPT)",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "McMaster",
+    "mpn": "4708K53",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "13",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" SWING CHECK VALVE BRASS (1/2\" FNPT x 1/2\" FNPT) · 125 psi",
+    "options": [
+      {
+        "mfr": "McMaster",
+        "mpn": "4708K53"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-14",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° adapter",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 CTX-B",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "14",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-15",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° adapter",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 CTX-B",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "15",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-16",
+    "pn": "",
+    "name": "1\" × 1/2\" NPT bushing",
+    "raw": "1\" x 1/2\" NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "209P-16-8",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "16",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1\" x 1/2\" NPT BUSHING · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "209P-16-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-17",
+    "pn": "",
+    "name": "1\" × 1/2\" NPT bushing",
+    "raw": "1\" x 1/2\" NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "209P-16-8",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "17",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1\" x 1/2\" NPT BUSHING · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "209P-16-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-18",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° adapter",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 CTX-B",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "18",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-19",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° adapter",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 CTX-B",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "19",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-20",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° adapter",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 CTX-B",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "20",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-21",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MORB × 90° adapter",
+    "raw": "1/2\" MJIC x 1/2\" MORB x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8 C50X-S",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "21",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MORB x 90 DEG ADAPTER · 6000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 C50X-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-22",
+    "pn": "",
+    "name": "1/4 MJIC(SAE flare) × 1/8\" MNPT adapter",
+    "raw": "1/4 MJIC(SAE FLARE) x 1/8\" MNPT ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "48F-4-2",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "22",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing combines MJIC and SAE flare wording. Confirm the seat angle.",
+    "mesh": "",
+    "spec": "1/4 MJIC(SAE FLARE) x 1/8\" MNPT ADAPTER · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "48F-4-2"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-23",
+    "pn": "",
+    "name": "1/4 MJIC(SAE flare) × 1/4\" MNPT adapter",
+    "raw": "1/4 MJIC(SAE FLARE) x 1/4\" MNPT ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "48F-4-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "23",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing combines MJIC and SAE flare wording. Confirm the seat angle.",
+    "mesh": "",
+    "spec": "1/4 MJIC(SAE FLARE) x 1/4\" MNPT ADAPTER · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "48F-4-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-24",
+    "pn": "",
+    "name": "1/4\" MNPT × 1/4\" FNPT × 1/4\" FNPT run tee",
+    "raw": "1/4\" MNPT x 1/4\" FNPT x 1/4\" FNPT RUN TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "2225P-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "24",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/4\" MNPT x 1/4\" FNPT x 1/4\" FNPT RUN TEE · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "2225P-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-25",
+    "pn": "",
+    "name": "1/4\" MJIC(SAE flare) × 1/4 MNPT × 90° adapter",
+    "raw": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "25",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing combines MJIC and SAE flare wording. Confirm the seat angle.",
+    "mesh": "",
+    "spec": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-4-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-26",
+    "pn": "",
+    "name": "1/4\" MJIC × 1/4\" FNPT × 90° adapter",
+    "raw": "1/4\" MJIC x 1/4\" FNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "4-4 DTX-B",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "26",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity.",
+    "mesh": "",
+    "spec": "1/4\" MJIC x 1/4\" FNPT x 90 DEG ADAPTER · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 DTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-27",
+    "pn": "",
+    "name": "1/4\" MJIC(SAE flare) × 1/4 MNPT × 90° adapter",
+    "raw": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-4-4",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "27",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing combines MJIC and SAE flare wording. Confirm the seat angle.",
+    "mesh": "",
+    "spec": "1/4\" MJIC(SAE FLARE) x 1/4 MNPT x 90 DEG ADAPTER · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-4-4"
+      }
+    ]
+  },
+  {
+    "id": "FIT-AL-28",
+    "pn": "",
+    "name": "1/4\" MJIC(SAE flare) × 1/8 MNPT × 90° adapter",
+    "raw": "1/4\" MJIC(SAE FLARE) x 1/8 MNPT x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "149F-4-2",
+    "group": "08",
+    "parent": "100519278",
+    "table": "",
+    "page": 106,
+    "item": "28",
+    "figure": "3-15",
+    "drawing": 106,
+    "verified": false,
+    "note": "One illustrated position. No fitting quantities are printed in Fig. 3-15. Confirm quantity. The drawing combines MJIC and SAE flare wording. Confirm the seat angle.",
+    "mesh": "",
+    "spec": "1/4\" MJIC(SAE FLARE) x 1/8 MNPT x 90 DEG ADAPTER · 1000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "149F-4-2"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-01",
+    "pn": "",
+    "name": "1-1/4\" MNPT nipple",
+    "raw": "1-1/4\" MNPT NIPPLE",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1-1/4 FF-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "1",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1-1/4\" MNPT NIPPLE · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1-1/4 FF-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-02",
+    "pn": "",
+    "name": "1-1/4\" FNPT × 1-1/4\" FNPT × 1-1/4\" FNPT tee",
+    "raw": "1-1/4\" FNPT x 1-1/4\" FNPT x 1-1/4\" FNPT TEE",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1-1/4 MMO-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "2",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1-1/4\" FNPT x 1-1/4\" FNPT x 1-1/4\" FNPT TEE · 1500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1-1/4 MMO-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-03",
+    "pn": "",
+    "name": "1-1/4\" MJIC × 1-1/4\" MNPT × 90° adapter",
+    "raw": "1-1/4\" MJIC x 1-1/4\" MNPT x 90 DEG ADAPTER",
+    "qty": 15,
+    "uom": "EA",
+    "mfr": "Aeroquip",
+    "mpn": "2024-20-20S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "3",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1-1/4\" MJIC x 1-1/4\" MNPT x 90 DEG ADAPTER · 3000 psi",
+    "options": [
+      {
+        "mfr": "Aeroquip",
+        "mpn": "2024-20-20S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-04",
+    "pn": "",
+    "name": "1-1/4\" MJIC × 1-1/4\" MNPT straight adapter",
+    "raw": "1-1/4\" MJIC x 1-1/4\" MNPT STR ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "20 FTX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "4",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1-1/4\" MJIC x 1-1/4\" MNPT STR ADAPTER · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "20 FTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-05",
+    "pn": "",
+    "name": "1/4\" FBSPP-ORR × 1/4\" FNPT",
+    "raw": "1/4\" FBSPP-ORR x 1/4\" FNPT",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1/4x1/4F40HG-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "5",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" FBSPP-ORR x 1/4\" FNPT · 5000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4x1/4F40HG-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-06",
+    "pn": "",
+    "name": "1/4\" MNPT × 1/4\" FNPT × 1/4\" FNPT run tee",
+    "raw": "1/4\" MNPT x 1/4\" FNPT x 1/4\" FNPT RUN TEE",
+    "qty": 3,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1/4MRO-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "6",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" MNPT x 1/4\" FNPT x 1/4\" FNPT RUN TEE · 5000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4MRO-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-07",
+    "pn": "",
+    "name": "1/4\" male QD SAE-J1502 × 1/4\" MNPT STL coupling",
+    "raw": "1/4\" MALE QD SAE-J1502 x 1/4\" MNPT STL COUPLING",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "PD343",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "7",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" MALE QD SAE-J1502 x 1/4\" MNPT STL COUPLING · 6000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "PD343"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-08",
+    "pn": "",
+    "name": "Dust cap",
+    "raw": "DUST CAP",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "PD6-285",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "8",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "DUST CAP",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "PD6-285"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-09",
+    "pn": "",
+    "name": "1/4\" MJIC × 1/4\" MNPT × 90° adapter",
+    "raw": "1/4\" MJIC x 1/4\" MNPT x 90 DEG ADAPTER",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "4-4 CTX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "9",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" MJIC x 1/4\" MNPT x 90 DEG ADAPTER · 6000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 CTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-10",
+    "pn": "",
+    "name": "1/4\" FNPT × 1/4\" MNPT × 1/4\" FNPT branch tee",
+    "raw": "1/4\" FNPT x 1/4\" MNPT x 1/4\" FNPT BRANCH TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1/4 MMS-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "10",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" FNPT x 1/4\" MNPT x 1/4\" FNPT BRANCH TEE · 5000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/4 MMS-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-11",
+    "pn": "",
+    "name": "1\" MJIC × 1\" MNPT × 90° adapter",
+    "raw": "1\" MJIC x 1\" MNPT x 90 DEG ADAPTER",
+    "qty": 5,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "16 CTX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "11",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MJIC x 1\" MNPT x 90 DEG ADAPTER · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "16 CTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-12",
+    "pn": "",
+    "name": "1\" MJIC × 1\" MNPT straight adapter",
+    "raw": "1\" MJIC x 1\" MNPT STR ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "16 FTX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "12",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MJIC x 1\" MNPT STR ADAPTER · 4500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "16 FTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-13",
+    "pn": "",
+    "name": "1\" MNPT × 1\" FNPT × 1\" FNPT run tee",
+    "raw": "1\" MNPT x 1\" FNPT x 1\" FNPT RUN TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1 MRO-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "13",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MNPT x 1\" FNPT x 1\" FNPT RUN TEE · 1800 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1 MRO-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-14",
+    "pn": "",
+    "name": "1/2\" MNPT × 1/2\" FNPT × 1/2\" FNPT run tee",
+    "raw": "1/2\" MNPT x 1/2\" FNPT x 1/2\" FNPT RUN TEE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1/2 MRO-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "14",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MNPT x 1/2\" FNPT x 1/2\" FNPT RUN TEE · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 MRO-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-15",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° adapter",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 CTX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "15",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ADAPTER · 6000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 CTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-16",
+    "pn": "",
+    "name": "1-1/4\" × 1\" NPT bushing",
+    "raw": "1-1/4\" x 1\" NPT BUSHING",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1-1/4 x 1 PTR-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "16",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1-1/4\" x 1\" NPT BUSHING · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1-1/4 x 1 PTR-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-17",
+    "pn": "",
+    "name": "1-1/4\" × 1/2\" NPT bushing",
+    "raw": "1-1/4\" x 1/2\" NPT BUSHING",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1-1/4 x 1/2 PTR-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "17",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1-1/4\" x 1/2\" NPT BUSHING · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1-1/4 x 1/2 PTR-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-18",
+    "pn": "",
+    "name": "2\" × 1-1/4\" NPT bushing",
+    "raw": "2\" x 1-1/4\" NPT BUSHING",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "2 x 1-1/4 PTR-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "18",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "2\" x 1-1/4\" NPT BUSHING · 2000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "2 x 1-1/4 PTR-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-19",
+    "pn": "",
+    "name": "1\" MJIC × 1-1/4\" MNPT straight adapter",
+    "raw": "1\" MJIC x 1-1/4\" MNPT STR ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "16-20 FTX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "19",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MJIC x 1-1/4\" MNPT STR ADAPTER · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "16-20 FTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-20",
+    "pn": "",
+    "name": "1-1/4\" MNPT plug",
+    "raw": "1-1/4\" MNPT PLUG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1-1/4 HP-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "20",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1-1/4\" MNPT PLUG · 3000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1-1/4 HP-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-21",
+    "pn": "",
+    "name": "1\" MNPT plug",
+    "raw": "1\" MNPT PLUG",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1 HP-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "21",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MNPT PLUG · 4500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1 HP-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-22",
+    "pn": "",
+    "name": "1/4 MNPT × female thermocouple connector",
+    "raw": "1/4 MNPT x FEMALE THERMOCOUPLE CONNECTOR",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Letlok",
+    "mpn": "768LSSx1/8x1/4 TC",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "22",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4 MNPT x FEMALE THERMOCOUPLE CONNECTOR",
+    "options": [
+      {
+        "mfr": "Letlok",
+        "mpn": "768LSSx1/8x1/4 TC"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-23",
+    "pn": "",
+    "name": "Cap",
+    "raw": "CAP",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Letlok",
+    "mpn": "7121LSS x 1/8",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "23",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "CAP",
+    "options": [
+      {
+        "mfr": "Letlok",
+        "mpn": "7121LSS x 1/8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-24",
+    "pn": "",
+    "name": "1\" MNPT nipple",
+    "raw": "1\" MNPT NIPPLE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1 FF-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "24",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MNPT NIPPLE · 4500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1 FF-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-25",
+    "pn": "",
+    "name": "1\" steel ball valve, WOG",
+    "raw": "1\" STEEL BALL VALVE, WOG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "XV500CS-16",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "25",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" STEEL BALL VALVE, WOG · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "XV500CS-16"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-26",
+    "pn": "",
+    "name": "1/2\"MJIC × 1/2\" MORB straight adapter",
+    "raw": "1/2\"MJIC x 1/2\" MORB STR ADAPTER",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8 F50X-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "26",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\"MJIC x 1/2\" MORB STR ADAPTER · 6000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 F50X-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-27",
+    "pn": "",
+    "name": "1\" MJIC × 3/4\" MNPT × 45° adapter",
+    "raw": "1\" MJIC x 3/4\" MNPT x 45 DEG ADAPTER",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "16-12VTX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "27",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MJIC x 3/4\" MNPT x 45 DEG ADAPTER · 4000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "16-12VTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-28",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" M BSPP-ORR",
+    "raw": "1/2\" MJIC x 1/2\" M BSPP-ORR",
+    "qty": 2,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-8 F40MX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "28",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" M BSPP-ORR · 5000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-8 F40MX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-29",
+    "pn": "",
+    "name": "1/4\" BSPP-ORR × 1/4\" MJIC × 90° adapter",
+    "raw": "1/4\" BSPP-ORR x 1/4\" MJIC x 90 DEG ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "4-4C40MX-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "29",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" BSPP-ORR x 1/4\" MJIC x 90 DEG ADAPTER · 3600 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4C40MX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-RL-30",
+    "pn": "",
+    "name": "1/4\" FJIC × 1/4\" FNPT straight adapter",
+    "raw": "1/4\" FJIC x 1/4\" FNPT STR ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "4-4G6X-S",
+    "group": "08",
+    "parent": "100514040",
+    "table": "",
+    "page": 111,
+    "item": "30",
+    "figure": "3-17",
+    "drawing": 111,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" FJIC x 1/4\" FNPT STR ADAPTER · 6000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4G6X-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-01",
+    "pn": "",
+    "name": "5/8\" MORB × 1/2\" FNPT",
+    "raw": "5/8\" MORB x 1/2\" FNPT",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "6-1/2 F50G-S",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "1",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": false,
+    "note": "Confirm the 5/8 in MORB size and the printed Parker 6-1/2 F50G-S code.",
+    "mesh": "",
+    "spec": "5/8\" MORB x 1/2\" FNPT · 5000 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "6-1/2 F50G-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-02",
+    "pn": "",
+    "name": "1/2\" MNPT × 1/2\" FNPT × 90° elbow",
+    "raw": "1/2\" MNPT x 1/2\" FNPT x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1/2 CD-B",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "2",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MNPT x 1/2\" FNPT x 90 DEG ELBOW · 1900 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 CD-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-03",
+    "pn": "",
+    "name": "1/2\" MNPT nipple",
+    "raw": "1/2\" MNPT NIPPLE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1/2 FF-B",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "3",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MNPT NIPPLE · 3900 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1/2 FF-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-04",
+    "pn": "",
+    "name": "1/2\" brass ball valve",
+    "raw": "1/2\" BRASS BALL VALVE",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "XVP500P-8",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "4",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" BRASS BALL VALVE · 150 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "XVP500P-8"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-05",
+    "pn": "",
+    "name": "1/2\" MJIC × 1/2\" MNPT × 90° elbow",
+    "raw": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8 CTX-B",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "5",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1/2\" MNPT x 90 DEG ELBOW · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8 CTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-06",
+    "pn": "",
+    "name": "1/2\" MJIC × 1\" MNPT straight adapter",
+    "raw": "1/2\" MJIC x 1\" MNPT STR ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "8-16 FTX-S",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "6",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/2\" MJIC x 1\" MNPT STR ADAPTER · 4500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "8-16 FTX-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-07",
+    "pn": "",
+    "name": "1\" MNPT plug",
+    "raw": "1\" MNPT PLUG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "1 SHP-S",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "7",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1\" MNPT PLUG · 5500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "1 SHP-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-08",
+    "pn": "",
+    "name": "1/4\" MJIC × 1/4\" MORB straight adapter",
+    "raw": "1/4\" MJIC x 1/4\" MORB STR ADAPTER",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "4 F50X-S",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "8",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" MJIC x 1/4\" MORB STR ADAPTER · 7500 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4 F50X-S"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-09",
+    "pn": "",
+    "name": "1/4\" MJIC × 1/4\" FNPT × 90° elbow",
+    "raw": "1/4\" MJIC x 1/4\" FNPT x 90 DEG ELBOW",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "4-4 DTX-B",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "9",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "1/4\" MJIC x 1/4\" FNPT x 90 DEG ELBOW · 3300 psi",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "4-4 DTX-B"
+      }
+    ]
+  },
+  {
+    "id": "FIT-LL-10",
+    "pn": "",
+    "name": "1/4\" MNPT CBM pressure gauge (0-100PSI)",
+    "raw": "1/4\" MNPT CBM PRESSURE GAUGE (0-100PSI)",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "WIKA",
+    "mpn": "213.53",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "10",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": false,
+    "note": "The drawing gives WIKA 213.53 and a range. Confirm the precise order code, connection and dial size.",
+    "mesh": "",
+    "spec": "1/4\" MNPT CBM PRESSURE GAUGE (0-100PSI)",
+    "options": [
+      {
+        "mfr": "WIKA",
+        "mpn": "213.53"
+      }
+    ]
+  },
+  {
+    "id": "LL1",
+    "pn": "",
+    "name": "Engine oil drain hose · LL1",
+    "raw": "LL1 | PARKER | R225-0606-080808B-48 | 1 | 48 | 2000",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-080808B-48",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "LL1",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "48 in long · 2000 psi · engine lubricating oil",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-080808B-48"
+      }
+    ]
+  },
+  {
+    "id": "LL2",
+    "pn": "",
+    "name": "Engine oil pressure gauge hose · LL2",
+    "raw": "LL2 | PARKER | R225-0606-040404B-120 | 1 | 120 | 3000",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "R225-0606-040404B-120",
+    "group": "08",
+    "parent": "100433048",
+    "table": "",
+    "page": 86,
+    "item": "LL2",
+    "figure": "3-4",
+    "drawing": 86,
+    "verified": true,
+    "note": "",
+    "mesh": "",
+    "spec": "120 in long · 3000 psi · engine lubricating oil",
+    "options": [
+      {
+        "mfr": "Parker",
+        "mpn": "R225-0606-040404B-120"
+      }
+    ]
+  },
+  {
+    "id": "CP-HOSE-01",
+    "pn": "",
+    "name": "Microbore pressure hose · 18 in",
+    "raw": "HOSE,HYD MICROBORE 450BAR BOE STR 1/4JICF 18IN LG",
+    "qty": 4,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "1",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration.",
+    "mesh": "",
+    "spec": "HOSE,HYD MICROBORE 450BAR BOE STR 1/4JICF 18IN LG",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-02",
+    "pn": "",
+    "name": "Control panel hose · 225-4 · 32 in",
+    "raw": "HOSE,ASSY PARKER 225-4 X 32\" LG BOE STL JIC",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "2",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration.",
+    "mesh": "",
+    "spec": "HOSE,ASSY PARKER 225-4 X 32\" LG BOE STL JIC",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-03",
+    "pn": "",
+    "name": "Control panel hose · 225-4 · 34 in",
+    "raw": "HOSE,ASSY PARKER 225-4 X 34\" LG ONE END 90 DEG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "3",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration.",
+    "mesh": "",
+    "spec": "HOSE,ASSY PARKER 225-4 X 34\" LG ONE END 90 DEG",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-04",
+    "pn": "",
+    "name": "Control panel hose · 225-4 · 36 in",
+    "raw": "HOSE,ASSY PARKER 225-4 X 36\" LG BOE STL JIC",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "4",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration.",
+    "mesh": "",
+    "spec": "HOSE,ASSY PARKER 225-4 X 36\" LG BOE STL JIC",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-05",
+    "pn": "",
+    "name": "Control panel hose · 225-4 · 38 in",
+    "raw": "HOSE,ASSY PARKER 225-4 X 38\" LG ONE END 90 DEG",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "5",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration.",
+    "mesh": "",
+    "spec": "HOSE,ASSY PARKER 225-4 X 38\" LG ONE END 90 DEG",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-06",
+    "pn": "",
+    "name": "Control panel hose · 381-4 · 38 in",
+    "raw": "HOSE,ASSY 381-4 X 38\" LG BPE STL JIC",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "6",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration. End description is printed BPE.",
+    "mesh": "",
+    "spec": "HOSE,ASSY 381-4 X 38\" LG BPE STL JIC",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-07",
+    "pn": "",
+    "name": "Control panel hose · 381-4 · 36 in",
+    "raw": "HOSE,ASSY 381-4 X 36\" LG BPE STL JIC",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "7",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration. End description is printed BPE.",
+    "mesh": "",
+    "spec": "HOSE,ASSY 381-4 X 36\" LG BPE STL JIC",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-08",
+    "pn": "",
+    "name": "Control panel hose · 381-4 · 34 in",
+    "raw": "HOSE,ASSY 381-4 X 34\" LG BPE STL JIC",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "8",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration. End description is printed BPE.",
+    "mesh": "",
+    "spec": "HOSE,ASSY 381-4 X 34\" LG BPE STL JIC",
+    "options": []
+  },
+  {
+    "id": "CP-HOSE-09",
+    "pn": "",
+    "name": "Control panel hose · 381-4 · 32 in",
+    "raw": "HOSE,ASSY 381-4 X 32\" LG BPE STL JIC",
+    "qty": 1,
+    "uom": "EA",
+    "mfr": "Parker",
+    "mpn": "",
+    "group": "10",
+    "parent": "100356278",
+    "table": "",
+    "page": 124,
+    "item": "9",
+    "figure": "3-24",
+    "drawing": 124,
+    "verified": false,
+    "note": "Figure 3-24 identifies Parker but gives no complete assembly order code. Verify end fittings and configuration. End description is printed BPE.",
+    "mesh": "",
+    "spec": "HOSE,ASSY 381-4 X 32\" LG BPE STL JIC",
+    "options": []
+  }
+]

@@ -1,0 +1,423 @@
+[
+  {
+    "id": "H01",
+    "reason": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-4-480 C/W BOE 1AA4FJ4",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H01 | 1/4 | 3000 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H01 to both installed ends, the 480 in nominal length and 3000 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H02",
+    "reason": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-4-480 C/W BOE 1AA4FJ4",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H02 | 1/4 | 1800 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H02 to both installed ends, the 480 in nominal length and 1800 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H03",
+    "reason": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-4-480 C/W BOE 1AA4FJ4",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H03 | 1/4 | 3000 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H03 to both installed ends, the 480 in nominal length and 3000 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H04",
+    "reason": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-4-480 C/W BOE 1AA4FJ4",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-4 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H04 | 1/4 | 1800 | HYD. OIL | STR / JIC[F] | 480 | P-381-0606-040404-480 | GH793-4-480 C/W BOE 1AA4FJ4",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H04 to both installed ends, the 480 in nominal length and 1800 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H05",
+    "reason": "Assembly rating not demonstrated for the 3,000 psi circuit. Obtain written qualification for both ends and mates.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, Table 4-1, PDF p. 44"
+      },
+      {
+        "title": "Parker Catalog 4400 US, pp. 7, 151 (catalog copy)",
+        "url": "https://irp.cdn-website.com/a854805f/files/uploaded/Parker_HPD_4400_Catalog_2025.pdf"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 66, 342–343",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Obtain assembly-specific proof of 3,000 psi for both -20 JIC ends and their mates. Danfoss pp. 342–343 give typical 2,000 psi and all-Danfoss 2,500 psi, with exceptions. Page 66 lists 1W/4S for GH506-20, without the scheduled 1EA20FJ20. Parker lists a 5,000 psi 10677 family on p. 151, but the printed P-prefix does not establish this family or mating adapters. Hold pending verification. Parts PDF 32. H05 | 1-1/4 | 3000 | HYD. OIL | STR / JIC[F] | 480 | P-731-0606-202020-480 | GH506-20-480 C/W BOE 1EA20FJ20",
+    "verdict": "hold",
+    "check": "Record H05 hose and end markings, both mating adapter IDs and the complete assembly rating certificate. Escalate to engineering if 3,000 psi is not expressly covered.",
+    "adjacent": true
+  },
+  {
+    "id": "H09",
+    "reason": "Parker US flags 381-16 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-16-440 C/W BOE 1AA16FJ16",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-16 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-16"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-16 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H09 | 1 | 1800 | HYD. OIL | STR / JIC[F] | 440 | P-381-0606-161616-440 | GH793-16-440 C/W BOE 1AA16FJ16",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H09 to both installed ends, the 440 in nominal length and 1800 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H11",
+    "reason": "Parker US flags 381-16 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-16-648 C/W BOE 1AA16FJ16",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-16 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-16"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-16 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H11 | 1 | 1800 | HYD. OIL | STR / JIC[F] | 648 | P-381-0606-161616-648 | GH793-16-648 C/W BOE 1AA16FJ16",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H11 to both installed ends, the 648 in nominal length and 1800 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H21",
+    "reason": "Parker US flags 381-8 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-200 C/W BOE 1AA8FJ8",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-8 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H21 | 1/2 | 1800 | HYD. OIL | STR / JIC[F] | 200 | P-381-0606-080808-200 | GH793-8-200 C/W BOE 1AA8FJ8",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H21 to both installed ends, the 200 in nominal length and 1800 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H22",
+    "reason": "Parker US flags 381-8 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-48 C/W BOE 1AA8FJ8",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-8 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H22 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 48 | P-381-0606-080808-48 | GH793-8-48 C/W BOE 1AA8FJ8",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H22 to both installed ends, the 48 in nominal length and 2600 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "H23",
+    "reason": "Parker US flags 381-8 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly.",
+    "mfr": "Aeroquip",
+    "mpn": "GH793-8-300 C/W BOE 1AA8FJ8",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-13, PDF p. 32"
+      },
+      {
+        "title": "Parker US, 381-8 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-8"
+      },
+      {
+        "title": "Aeroquip by Danfoss Rubber Hydraulic Hose & Fitting Catalog, pp. 59, 87, 94–95, 342",
+        "url": "https://assets.danfoss.com/documents/latest/407914/AF447562429531en-010106.pdf"
+      }
+    ],
+    "evidence": "Parker US flags 381-8 obsolete. Preserve the listed Aeroquip configuration only, subject to supplier confirmation of the complete assembly. Parts PDF 32. H23 | 1/2 | 2600 | HYD. OIL | STR / JIC[F] | 300 | P-381-0606-080808-300 | GH793-8-300 C/W BOE 1AA8FJ8",
+    "verdict": "confirm",
+    "prompt": "Documented hose assembly identification and manufacturer approval reference",
+    "check": "Match H23 to both installed ends, the 300 in nominal length and 2600 psi duty. Record the approved complete assembly ID and supplier qualification reference.",
+    "adjacent": true,
+    "proofKind": "record"
+  },
+  {
+    "id": "PL1",
+    "reason": "Parker US lists the 381-4 hose as obsolete. Qualification of the listed alternative for this assembly remains unconfirmed.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-30, PDF p. 62"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      }
+    ],
+    "evidence": "Parker US lists 381-4 obsolete. Review the legacy R381 option. No approval of the other option follows from this notice. Parts PDF 62. PL1 | 1/4 | 3000 | HYD OIL | STR / JIC[F] | 360 | R381-0606-040404B-360 | 2681-4-360 C/W BOE 1SA4FJ4",
+    "verdict": "hold",
+    "check": "Record both end IDs, tag, 360 in length and evidence of a supplier-qualified 3,000 psi assembly. Obtain an approved current assembly code.",
+    "adjacent": true
+  },
+  {
+    "id": "PL2",
+    "reason": "Parker US lists the 381-4 hose as obsolete. Qualification of the listed alternative for this assembly remains unconfirmed.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 1-30, PDF p. 62"
+      },
+      {
+        "title": "Parker US, 381-4 product status and specifications",
+        "url": "https://ph.parker.com/us/en/product/2-wire-braid-reinforcement-hydraulic-hose-series-381/381-4"
+      }
+    ],
+    "evidence": "Parker US lists 381-4 obsolete. Review the legacy R381 option. No approval of the other option follows from this notice. Parts PDF 62. PL2 | 1/4 | 3000 | HYD OIL | STR / JIC[F] | 360 | R381-0606-040404B-360 | 2681-4-360 C/W BOE 1SA4FJ4",
+    "verdict": "hold",
+    "check": "Record both end IDs, tag, 360 in length and evidence of a supplier-qualified 3,000 psi assembly. Obtain an approved current assembly code.",
+    "adjacent": true
+  },
+  {
+    "id": "AL4",
+    "verdict": "hold",
+    "check": "Record both female end markings and seat types at mating items 10 and 22. Obtain an approved assembly specification for both interfaces. Do not mate 37°-only and 45° seats.",
+    "reason": "The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.",
+    "evidence": "Parts PDF 106 pairs item 10 at the receiver tee with AL4 (R225-0606-040404B-146). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 10 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "adjacent": true
+  },
+  {
+    "id": "AL5",
+    "verdict": "hold",
+    "check": "Record both female end markings and seat types at mating items 11 and 23. Obtain an approved assembly specification for both interfaces. Do not mate 37°-only and 45° seats.",
+    "reason": "The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.",
+    "evidence": "Parts PDF 106 pairs item 11 at the receiver tee with AL5 (R225-0606-040404B-168). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 11 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "adjacent": true
+  },
+  {
+    "id": "AL6",
+    "verdict": "hold",
+    "check": "Record both female end markings and seat types at mating items 27 and 28. Obtain an approved assembly specification for both interfaces. Do not mate 37°-only and 45° seats.",
+    "reason": "The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.",
+    "evidence": "Parts PDF 106 pairs item 27 at the solenoid outlet with AL6 (R225-0606-040404B-60). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 27 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      }
+    ],
+    "adjacent": true
+  },
+  {
+    "id": "AL7",
+    "verdict": "hold",
+    "check": "Record both female end markings and seat types at mating items 25 and 26. Obtain an approved assembly specification for both interfaces. Do not mate 37°-only and 45° seats.",
+    "reason": "The 0606 hose code implies two 37° JIC females. At least one scheduled male connection is SAE 45°. The equipment drawing needs a verified end configuration.",
+    "evidence": "Parts PDF 106 pairs item 25 at the tee 24 with AL7 (R225-0606-040404B-234). Parker 3501E lists the 1/4 in flare and 1/4 in pipe end. Parker 4400 pp. 8, 462 and 467 distinguish 06 (37°), 08 (45°) and 68 (dual). Both angles use 7/16-20 here. Maintenance PDF 133 gives no seat correction. AL7 terminates at 4-4 DTX-B, a 37° gauge elbow at item 26. Check each end separately.",
+    "sources": [
+      {
+        "title": "CBF-957 Parts Manual v1.1, Fig. 3-15, PDF 106, item 25 and hose schedule"
+      },
+      {
+        "title": "CBF-957 Maintenance Manual v1.3, §8.6.4 and Fig. 8-19, PDF 132–133"
+      },
+      {
+        "title": "Parker 3501E, H6 and H10, PDF 274, 278",
+        "url": "https://www.parker.com/content/dam/parker/lam/catalogs/pdf/4---conectores---mangueiras---v%C3%A1lvulas---instrumentos-para-flu%C3%ADdos/1---baixa-press%C3%A3o/Brass,%20Composite%20and.pdf#page=278"
+      },
+      {
+        "title": "Parker 4400 US, assembly coding and permitted seats, PDF 8, 462, 467",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Hose-Products-Division/Catalog-4400-PDF-Files/HPD_4400_Catalog.pdf#page=462"
+      },
+      {
+        "title": "Parker 4300, S41, Table S29, PDF 537",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=537"
+      },
+      {
+        "title": "Parker 4300 B29, DTX 37° elbow, PDF 81",
+        "url": "https://www.parker.com/content/dam/Parker-com/Literature/Tube-Fittings-Division/4300_Catalog_Cover.pdf#page=81"
+      }
+    ],
+    "adjacent": true
+  },
+  {
+    "id": "B1-17-0120",
+    "verdict": "confirm",
+    "mfr": "Parker",
+    "mpn": "4-4 FTX-B",
+    "prompt": "Mating threads and drawing or photo reference",
+    "reason": "Use Parker only after confirming male 37° JIC to male pipe. Danfoss describes a female swivel at one end of the other listed option.",
+    "evidence": "Tables and drawings on Parts PDF 52–55 and Maintenance PDF 72–73 require 7/16-20 male JIC and 1/4 male NPT. Parker 4-4 FTX-B matches this adapter. This is not a replacement for bulkhead item 0110.",
+    "check": "Check the controlled drawing or accessible markings for both male ends, thread sizes and brass body. Record the mating references and drawing or photo ID.",
+    "sources": [
+      {
+        "title": "Parker Triple-Lok 4-4 FTX-B",
+        "url": "https://ph.parker.com/us/en/product/straight-thread-connectors-triple-lok-37-flare-jic/4-4-ftx-b"
+      },
+      {
+        "title": "Danfoss PowerSource, Aeroquip 2021-4-4B",
+        "url": "https://powersource.danfoss.com/products/hoses-and-fittings/connectors-and-quick-disconnect-couplings/adapters-and-swivel-joints/brass-and-other-adapters/p/2021-4-4B"
+      }
+    ],
+    "adjacent": true,
+    "proofKind": "record"
+  }
+]

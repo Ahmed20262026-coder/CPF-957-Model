@@ -1,0 +1,7007 @@
+{
+  "01 Acrylic lens": {
+    "pn": "601292000",
+    "note": "Amber acrylic reflector, Truck-Lite 98030Y.",
+    "verified": true,
+    "related": []
+  },
+  "01 Acrylic lens.001": {
+    "pn": "601293000",
+    "note": "Red acrylic reflector, Truck-Lite 98030R.",
+    "verified": true,
+    "related": []
+  },
+  "01 Aft deck cheeks": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Air gasket": {
+    "pn": "100601527",
+    "note": "Trailer brake air connection. Identify the fitting in figures 1-3 and 1-4 before ordering the kit.",
+    "verified": false,
+    "related": []
+  },
+  "01 Bezel": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Bulkhead air union": {
+    "pn": "100601527",
+    "note": "Trailer brake air connection. Identify the fitting in figures 1-3 and 1-4 before ordering the kit.",
+    "verified": false,
+    "related": []
+  },
+  "01 Central stringer": {
+    "pn": "100055663",
+    "note": "Main trailer weldment. The beams are supplied under one weldment number.",
+    "verified": true,
+    "related": []
+  },
+  "01 Coupler webs": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Crossmember": {
+    "pn": "100055663",
+    "note": "Main trailer weldment. The beams are supplied under one weldment number.",
+    "verified": true,
+    "related": []
+  },
+  "01 Crossmember flange": {
+    "pn": "100055663",
+    "note": "Main trailer weldment. The beams are supplied under one weldment number.",
+    "verified": true,
+    "related": []
+  },
+  "01 Deck plate": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Deck ribs": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Diffuser": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Diffuser.001": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Diffuser.002": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Fifth wheel skid": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Front reflector": {
+    "pn": "601292000",
+    "note": "Confirm yellow or red acrylic reflector against the trailer position.",
+    "verified": false,
+    "related": [
+      "601293000"
+    ]
+  },
+  "01 Front roller": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Gladhand adapter": {
+    "pn": "100601527",
+    "note": "Trailer brake air connection. Identify the fitting in figures 1-3 and 1-4 before ordering the kit.",
+    "verified": false,
+    "related": []
+  },
+  "01 Grote 40650": {
+    "pn": "597116000",
+    "note": "Grote 40650 conspicuity tape. Table 1-5 specifies feet.",
+    "verified": true,
+    "related": []
+  },
+  "01 Grote 40650.001": {
+    "pn": "597116000",
+    "note": "Grote 40650 conspicuity tape. Table 1-5 specifies feet.",
+    "verified": true,
+    "related": []
+  },
+  "01 Grote 60321": {
+    "pn": "597112000",
+    "note": "Grote 60321 licence plate light with mounting bracket.",
+    "verified": true,
+    "related": []
+  },
+  "01 ISO 7638 EBS cap": {
+    "pn": "100601496",
+    "note": "The trailer EBS kit covers this electrical connection. Confirm the connector before replacement.",
+    "verified": false,
+    "related": []
+  },
+  "01 ISO 7638 EBS flange": {
+    "pn": "100601496",
+    "note": "The trailer EBS kit covers this electrical connection. Confirm the connector before replacement.",
+    "verified": false,
+    "related": []
+  },
+  "01 ISO 7638 EBS socket": {
+    "pn": "100601496",
+    "note": "The trailer EBS kit covers this electrical connection. Confirm the connector before replacement.",
+    "verified": false,
+    "related": []
+  },
+  "01 Kingpin boss": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Landing beam": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Lens": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Lens.001": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Lens.002": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Marker bezel": {
+    "pn": "601289000",
+    "note": "The lamp surrounds serve both colours. Confirm red or yellow.",
+    "verified": false,
+    "related": [
+      "601291000"
+    ]
+  },
+  "01 Nose pin": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Nose plate": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Palm coupling": {
+    "pn": "100601527",
+    "note": "Trailer brake air connection. Identify the fitting in figures 1-3 and 1-4 before ordering the kit.",
+    "verified": false,
+    "related": []
+  },
+  "01 Palm coupling.001": {
+    "pn": "100601527",
+    "note": "Trailer brake air connection. Identify the fitting in figures 1-3 and 1-4 before ordering the kit.",
+    "verified": false,
+    "related": []
+  },
+  "01 Palm lug": {
+    "pn": "100601527",
+    "note": "Trailer brake air connection. Identify the fitting in figures 1-3 and 1-4 before ordering the kit.",
+    "verified": false,
+    "related": []
+  },
+  "01 Plate holder": {
+    "pn": "597112000",
+    "note": "Grote 60321 licence plate light with mounting bracket.",
+    "verified": true,
+    "related": []
+  },
+  "01 Plate lamp": {
+    "pn": "597112000",
+    "note": "Grote 60321 licence plate light with mounting bracket.",
+    "verified": true,
+    "related": []
+  },
+  "01 Rear combination lamps": {
+    "pn": "597114000",
+    "note": "The batch combines rear lamps. Confirm left 597114000 or right 597115000 before selection.",
+    "verified": false,
+    "related": [
+      "597115000"
+    ]
+  },
+  "01 Rear support": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Rear top tape": {
+    "pn": "601295000",
+    "note": "Check the installed tape. White 2 in tape and alternating Grote striping have different numbers.",
+    "verified": false,
+    "related": [
+      "597116000"
+    ]
+  },
+  "01 Rear underride": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Reflector housing": {
+    "pn": "601292000",
+    "note": "Confirm yellow or red acrylic reflector against the trailer position.",
+    "verified": false,
+    "related": [
+      "601293000"
+    ]
+  },
+  "01 Reinforcement angle": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Retroreflector": {
+    "pn": "601295000",
+    "note": "Check the installed tape. White 2 in tape and alternating Grote striping have different numbers.",
+    "verified": false,
+    "related": [
+      "597116000"
+    ]
+  },
+  "01 Roller carrier": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Roller cheek": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 SAE 2 in kingpin": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Saddle subframe": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Service well cap": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Sill web": {
+    "pn": "100055663",
+    "note": "Main trailer weldment. The beams are supplied under one weldment number.",
+    "verified": true,
+    "related": []
+  },
+  "01 Splice": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Stair well web": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Step support": {
+    "pn": "100055663",
+    "note": "Trailer frame or fabricated attachment. Verify the individual detail on the chassis drawing before ordering.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "01 Strip": {
+    "pn": "601295000",
+    "note": "Check the installed tape. White 2 in tape and alternating Grote striping have different numbers.",
+    "verified": false,
+    "related": [
+      "597116000"
+    ]
+  },
+  "01 Strip.001": {
+    "pn": "601295000",
+    "note": "Check the installed tape. White 2 in tape and alternating Grote striping have different numbers.",
+    "verified": false,
+    "related": [
+      "597116000"
+    ]
+  },
+  "01 Transom cheek": {
+    "pn": "100055663",
+    "note": "Main trailer weldment. The beams are supplied under one weldment number.",
+    "verified": true,
+    "related": []
+  },
+  "01 Truck Lite 26": {
+    "pn": "601291000",
+    "note": "Yellow clearance lamp, Truck-Lite 26311Y.",
+    "verified": true,
+    "related": []
+  },
+  "01 Truck Lite 26.001": {
+    "pn": "601289000",
+    "note": "Red clearance lamp, Truck-Lite 26311R.",
+    "verified": true,
+    "related": []
+  },
+  "02 603865000 stabilizer": {
+    "pn": "603865000",
+    "note": "Hydraulic support cylinder, four per machine. See table 1-8.",
+    "verified": true,
+    "related": []
+  },
+  "02 603865000 stabilizer.001": {
+    "pn": "603865000",
+    "note": "Hydraulic support cylinder, four per machine. See table 1-8.",
+    "verified": true,
+    "related": []
+  },
+  "02 603865000 stabilizer.002": {
+    "pn": "603865000",
+    "note": "Hydraulic support cylinder, four per machine. See table 1-8.",
+    "verified": true,
+    "related": []
+  },
+  "02 603865000 stabilizer.003": {
+    "pn": "603865000",
+    "note": "Hydraulic support cylinder, four per machine. See table 1-8.",
+    "verified": true,
+    "related": []
+  },
+  "02 603865000 stabilizer.004": {
+    "pn": "603865000",
+    "note": "Hydraulic support cylinder, four per machine. See table 1-8.",
+    "verified": true,
+    "related": []
+  },
+  "02 Crank grip": {
+    "pn": "606052000",
+    "note": "Part of the HD240T landing gear assembly. Check the cross-shaft and mounting configuration.",
+    "verified": false,
+    "related": [
+      "597486000"
+    ]
+  },
+  "02 Cross shaft": {
+    "pn": "606052000",
+    "note": "Part of the HD240T landing gear assembly. Check the cross-shaft and mounting configuration.",
+    "verified": false,
+    "related": [
+      "597486000"
+    ]
+  },
+  "02 Cylinder band": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Cylinder bolt bosses": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Cylinder bracket ears": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Cylinder gland": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Cylinder guide pin": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Cylinder mounting plate": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Cylinder retainer": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Cylinder top flange": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Guide pin seat": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Guide support": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 HD240T gearbox": {
+    "pn": "597486000",
+    "note": "Integral landing leg detail. Verify the leg side with JOST.",
+    "verified": false,
+    "related": [
+      "606052000"
+    ]
+  },
+  "02 HD240T leg": {
+    "pn": "597486000",
+    "note": "JOST HD240T landing leg, two per trailer. Table 1-3 lists each leg separately.",
+    "verified": true,
+    "related": [
+      "606052000"
+    ]
+  },
+  "02 HD240T shoe cheek": {
+    "pn": "597486000",
+    "note": "Integral landing leg detail. Verify the leg side with JOST.",
+    "verified": false,
+    "related": [
+      "606052000"
+    ]
+  },
+  "02 JOST mounting plate": {
+    "pn": "606052000",
+    "note": "Part of the HD240T landing gear assembly. Check the cross-shaft and mounting configuration.",
+    "verified": false,
+    "related": [
+      "597486000"
+    ]
+  },
+  "02 Landing gear flange": {
+    "pn": "606052000",
+    "note": "Part of the HD240T landing gear assembly. Check the cross-shaft and mounting configuration.",
+    "verified": false,
+    "related": [
+      "597486000"
+    ]
+  },
+  "02 Landing gusset": {
+    "pn": "606052000",
+    "note": "Part of the HD240T landing gear assembly. Check the cross-shaft and mounting configuration.",
+    "verified": false,
+    "related": [
+      "597486000"
+    ]
+  },
+  "02 Pad web": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Pin": {
+    "pn": "597486000",
+    "note": "Integral landing leg detail. Verify the leg side with JOST.",
+    "verified": false,
+    "related": [
+      "606052000"
+    ]
+  },
+  "02 Pivot ear": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Pivot keeper": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Pivot pin": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Rod wiper": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "02 Shoe": {
+    "pn": "597486000",
+    "note": "Integral landing leg detail. Verify the leg side with JOST.",
+    "verified": false,
+    "related": [
+      "606052000"
+    ]
+  },
+  "02 Shoe washer": {
+    "pn": "597486000",
+    "note": "Integral landing leg detail. Verify the leg side with JOST.",
+    "verified": false,
+    "related": [
+      "606052000"
+    ]
+  },
+  "02 Telescopic leg": {
+    "pn": "597486000",
+    "note": "JOST HD240T landing leg, two per trailer. Table 1-3 lists each leg separately.",
+    "verified": true,
+    "related": [
+      "606052000"
+    ]
+  },
+  "02 Two-sided crank": {
+    "pn": "606052000",
+    "note": "Part of the HD240T landing gear assembly. Check the cross-shaft and mounting configuration.",
+    "verified": false,
+    "related": [
+      "597486000"
+    ]
+  },
+  "02 Vertical mounting bracket": {
+    "pn": "603865000",
+    "note": "Cylinder support detail. Verify whether the part is supplied with the hydraulic cylinder or chassis brackets.",
+    "verified": false,
+    "related": [
+      "100567213"
+    ]
+  },
+  "03 1050 U bolt": {
+    "pn": "03.138.44.15.4",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 22.5 x 8.25 rim": {
+    "pn": "553981000",
+    "note": "22.5 × 8.25 steel rim. Check the manufacturer marking on the wheel. Related assembly illustration. Individual items may not have callouts. Three wheel rim alternatives are listed. Check the installed rim.",
+    "verified": false,
+    "related": [
+      "553793000",
+      "553980000"
+    ]
+  },
+  "03 36K air spring": {
+    "pn": "05.429.43.41.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.429.41.01.0",
+      "05.139.39.53.0"
+    ]
+  },
+  "03 36K piston": {
+    "pn": "05.139.39.53.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.429.43.41.0"
+    ]
+  },
+  "03 57 mm monoleaf": {
+    "pn": "05.082.13.75.1",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.082.13.75.0"
+    ]
+  },
+  "03 ABS sensor": {
+    "pn": "02.3317.05.00",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.189.07.58.0",
+      "03.189.07.59.0"
+    ]
+  },
+  "03 Air bag bead": {
+    "pn": "05.429.43.41.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.429.41.01.0",
+      "05.139.39.53.0"
+    ]
+  },
+  "03 Air bag plate": {
+    "pn": "05.429.43.41.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.429.41.01.0",
+      "05.139.39.53.0"
+    ]
+  },
+  "03 Air filter": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Air reservoir": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Axle seat": {
+    "pn": "30.41.744.186",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "100600042"
+    ]
+  },
+  "03 BPW 12010 beam": {
+    "pn": "30.41.744.186",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "100600042"
+    ]
+  },
+  "03 Bellows elbow": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Bellows tees": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Booster bracket": {
+    "pn": "03.182.15.35.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 Booster gusset": {
+    "pn": "03.182.15.35.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 Braided tire line": {
+    "pn": "100024781",
+    "note": "Crossfire assembly reference. Check hose length and mount on the wheel.",
+    "verified": false,
+    "related": []
+  },
+  "03 Brake backing plate": {
+    "pn": "99.00.000.098",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.010.99.63.0",
+      "03.010.99.64.0",
+      "03.010.99.61.0",
+      "03.010.99.62.0"
+    ]
+  },
+  "03 Brake test point": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 CF-110-ST-ABT": {
+    "pn": "100024781",
+    "note": "Crossfire dual tyre pressure equalizer, 110 psi. Check which supplier code applies.",
+    "verified": false,
+    "related": []
+  },
+  "03 Camshaft bushing": {
+    "pn": "03.112.44.34.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.113.03.06.0",
+      "09.801.06.09.1"
+    ]
+  },
+  "03 Carrier stub": {
+    "pn": "597407000",
+    "note": "Spare tyre carrier support. Check the gooseneck orientation against table 1-24.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "03 Chamber clamp": {
+    "pn": "100600042",
+    "note": "Tandem-axle suspension reference. Verify the individual part against the BPW assembly.",
+    "verified": false,
+    "related": [
+      "30.41.744.186"
+    ]
+  },
+  "03 Chamber tees": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Charging valve": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Clevis fork": {
+    "pn": "100600042",
+    "note": "Tandem-axle suspension reference. Verify the individual part against the BPW assembly.",
+    "verified": false,
+    "related": [
+      "30.41.744.186"
+    ]
+  },
+  "03 Cooling band": {
+    "pn": "03.106.77.76.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.109.77.32.0"
+    ]
+  },
+  "03 Crossfire support": {
+    "pn": "100024781",
+    "note": "Crossfire assembly reference. Check hose length and mount on the wheel.",
+    "verified": false,
+    "related": []
+  },
+  "03 Damper eye": {
+    "pn": "02.3722.14.00",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "02.3722.83.00"
+    ]
+  },
+  "03 Damper rod": {
+    "pn": "02.3722.14.00",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "02.3722.83.00"
+    ]
+  },
+  "03 Diaphragm cylinder": {
+    "pn": "100600042",
+    "note": "Tandem-axle suspension reference. Verify the individual part against the BPW assembly.",
+    "verified": false,
+    "related": [
+      "30.41.744.186"
+    ]
+  },
+  "03 Double check valve": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Drain valve": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Dust gaiter": {
+    "pn": "02.3722.14.00",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "02.3722.83.00"
+    ]
+  },
+  "03 E hanger": {
+    "pn": "05.375.68.89.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 EBS bracket": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 ECO cap": {
+    "pn": "03.212.25.08.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 ECO hub": {
+    "pn": "03.272.48.78.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "09.801.06.72.0"
+    ]
+  },
+  "03 Equalizer indicator": {
+    "pn": "100024781",
+    "note": "Crossfire dual tyre pressure equalizer, 110 psi. Check which supplier code applies.",
+    "verified": false,
+    "related": []
+  },
+  "03 Fender brace": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Fender hem": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Fender mount": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Filter bowl": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Hanger bushing": {
+    "pn": "09.801.07.02.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.857.00.24.0"
+    ]
+  },
+  "03 Hanger eccentric": {
+    "pn": "09.801.07.02.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.857.00.24.0"
+    ]
+  },
+  "03 Hanger reinforcement": {
+    "pn": "05.375.68.89.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 Height corrector mount": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Height linkage": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Keeper bar": {
+    "pn": "597407000",
+    "note": "Spare tyre carrier support. Check the gooseneck orientation against table 1-24.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "03 Levelling valve": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 M22 x 1.5 wheel nut": {
+    "pn": "03.260.54.12.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.296.23.17.0"
+    ]
+  },
+  "03 Michelin 11R22.5": {
+    "pn": "553980000",
+    "note": "11R22.5 tyre. The complete wheel assembly is also listed.",
+    "verified": true,
+    "related": [
+      "553793000",
+      "553981000"
+    ]
+  },
+  "03 Mudflap": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Mudguard": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 PREV plunger": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 Parking and release": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 Parking and release.001": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 Pressure control": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Pushrod": {
+    "pn": "100600042",
+    "note": "Tandem-axle suspension reference. Verify the individual part against the BPW assembly.",
+    "verified": false,
+    "related": [
+      "30.41.744.186"
+    ]
+  },
+  "03 Quick release valve": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Receiver test port": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Reinforced base plate": {
+    "pn": "AS0087C",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.429.43.41.0"
+    ]
+  },
+  "03 Relay cover": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 Rib tread": {
+    "pn": "553980000",
+    "note": "11R22.5 tyre. The complete wheel assembly is also listed.",
+    "verified": true,
+    "related": [
+      "553793000",
+      "553981000"
+    ]
+  },
+  "03 Rim lip": {
+    "pn": "553981000",
+    "note": "22.5 × 8.25 steel rim. Check the manufacturer marking on the wheel. Related assembly illustration. Individual items may not have callouts. Three wheel rim alternatives are listed. Check the installed rim.",
+    "verified": false,
+    "related": [
+      "553793000",
+      "553980000"
+    ]
+  },
+  "03 S camshaft": {
+    "pn": "05.097.05.23.4",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "05.097.05.24.4"
+    ]
+  },
+  "03 SN 4220 drum": {
+    "pn": "03.106.77.76.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.109.77.32.0"
+    ]
+  },
+  "03 Shock absorber": {
+    "pn": "02.3722.14.00",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "02.3722.83.00"
+    ]
+  },
+  "03 Shoulder blocks": {
+    "pn": "553980000",
+    "note": "11R22.5 tyre. The complete wheel assembly is also listed.",
+    "verified": true,
+    "related": [
+      "553793000",
+      "553981000"
+    ]
+  },
+  "03 Sidewall": {
+    "pn": "553980000",
+    "note": "11R22.5 tyre. The complete wheel assembly is also listed.",
+    "verified": true,
+    "related": [
+      "553793000",
+      "553981000"
+    ]
+  },
+  "03 Slack adjuster": {
+    "pn": "05.174.65.41.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 Slack adjuster boss": {
+    "pn": "05.174.65.41.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 Spare support": {
+    "pn": "597407000",
+    "note": "Spare tyre carrier support. Check the gooseneck orientation against table 1-24.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "03 Splash hem": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Splash lip": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Splash return": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Splash rib": {
+    "pn": "100567213",
+    "note": "Trailer fabricated items and brackets. Verify side and dimensions.",
+    "verified": false,
+    "related": []
+  },
+  "03 Spring clamp": {
+    "pn": "100600042",
+    "note": "Tandem-axle suspension reference. Verify the individual part against the BPW assembly.",
+    "verified": false,
+    "related": [
+      "30.41.744.186"
+    ]
+  },
+  "03 Spring rail": {
+    "pn": "100600042",
+    "note": "Tandem-axle suspension reference. Verify the individual part against the BPW assembly.",
+    "verified": false,
+    "related": [
+      "30.41.744.186"
+    ]
+  },
+  "03 Stud": {
+    "pn": "03.296.23.17.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.260.54.12.0"
+    ]
+  },
+  "03 Suspension air filter": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Suspension test point": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "03 Tracking plates": {
+    "pn": "05.281.37.19.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": []
+  },
+  "03 Trailer PREV": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 Vent recess": {
+    "pn": "553981000",
+    "note": "22.5 × 8.25 steel rim. Check the manufacturer marking on the wheel. Related assembly illustration. Individual items may not have callouts. Three wheel rim alternatives are listed. Check the installed rim.",
+    "verified": false,
+    "related": [
+      "553793000",
+      "553980000"
+    ]
+  },
+  "03 WABCO 480 102 014 0 modulator": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 Wheel nut collar": {
+    "pn": "03.260.54.12.0",
+    "note": "BPW supplier reference. Check the axle type plate, side and dimensions before use.",
+    "verified": false,
+    "related": [
+      "03.296.23.17.0"
+    ]
+  },
+  "03 Wheel sensor loom": {
+    "pn": "100601496",
+    "note": "Trailer EBS kit reference. Confirm supplier marking and connection type.",
+    "verified": false,
+    "related": []
+  },
+  "03 Yellow line test port": {
+    "pn": "100601527",
+    "note": "Air suspension and brake circuit kit. Check the exact component in figures 1-3 and 1-4.",
+    "verified": false,
+    "related": [
+      "100601496"
+    ]
+  },
+  "04 Agitator | access tread": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Agitator | beam foot": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Agitator | inner anchors": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Agitator | inner stiles": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Agitator | pad": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Agitator | roof beams": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 MS11 | 597518000 radial motor": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "04 MS11 | 597518000 radial motor.001": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "04 MS11 | 597518000 radial motor.002": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "04 MS11 | 597518000 radial motor.003": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "04 MS11 | SAE port pad": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | bolting pad": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | case drain": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | cast tabs": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | casting ribs": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | feet": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | joint": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | maker plate": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | maker plate.001": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | motor tag": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "04 MS11 | port": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | saddle plate": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 MS11 | shaft strakes": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "04 Paddle | 100580010 mounting pipe": {
+    "pn": "100580010",
+    "note": "Paddle mounting bracket. Table 1-7 lists two.",
+    "verified": true,
+    "related": [
+      "100590119"
+    ]
+  },
+  "04 Paddle | 100590119 pitched leaves": {
+    "pn": "100590119",
+    "note": "Paddle leaf fabrication. Table 1-7 lists four.",
+    "verified": true,
+    "related": [
+      "100580010"
+    ]
+  },
+  "04 Paddle | bracket": {
+    "pn": "100580010",
+    "note": "Paddle mounting bracket. Table 1-7 lists two.",
+    "verified": true,
+    "related": [
+      "100590119"
+    ]
+  },
+  "04 Paddle | clamp returns": {
+    "pn": "100580010",
+    "note": "Check the paddle bracket and leaf interface.",
+    "verified": false,
+    "related": [
+      "100590119"
+    ]
+  },
+  "04 Paddle | sleeves": {
+    "pn": "100580010",
+    "note": "Check the paddle bracket and leaf interface.",
+    "verified": false,
+    "related": [
+      "100590119"
+    ]
+  },
+  "04 Paddle | welded rib": {
+    "pn": "100590119",
+    "note": "Paddle leaf fabrication. Table 1-7 lists four.",
+    "verified": true,
+    "related": [
+      "100580010"
+    ]
+  },
+  "04 Roof | T bar": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | chain anchor": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | chain eye": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | clamp fork": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | dog": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | grip": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | handle nut": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | hatch": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | hatch.001": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | head seam": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | hinge clevis": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | hinge knuckle": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | hinge seat": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | lid strap": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | pierced head": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | retainer chain": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | support tabs": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Roof | toggle pin": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Saddle | 541112 adapters": {
+    "pn": "903626000",
+    "note": "Check position. The Batra 541112 bottom ring is 903626000 and top ring is 909499000.",
+    "verified": false,
+    "related": [
+      "909499000",
+      "603211000"
+    ]
+  },
+  "04 Saddle | 541112 base": {
+    "pn": "903626000",
+    "note": "Check position. The Batra 541112 bottom ring is 903626000 and top ring is 909499000.",
+    "verified": false,
+    "related": [
+      "909499000",
+      "603211000"
+    ]
+  },
+  "04 Saddle | 603211000 isolators": {
+    "pn": "603211000",
+    "note": "Tank support shock absorber, Paulstra 514202.",
+    "verified": true,
+    "related": [
+      "903626000",
+      "909499000",
+      "903589000"
+    ]
+  },
+  "04 Saddle | 903589000 spacer": {
+    "pn": "903589000",
+    "note": "Support spacer, 115/33 × 16 mm.",
+    "verified": true,
+    "related": [
+      "603211000"
+    ]
+  },
+  "04 Saddle | bed": {
+    "pn": "100567213",
+    "note": "Verify saddle bracket fabrication against the trailer and tank drawings.",
+    "verified": false,
+    "related": [
+      "605258000"
+    ]
+  },
+  "04 Saddle | carrier": {
+    "pn": "100567213",
+    "note": "Verify saddle bracket fabrication against the trailer and tank drawings.",
+    "verified": false,
+    "related": [
+      "605258000"
+    ]
+  },
+  "04 Saddle | rib": {
+    "pn": "100567213",
+    "note": "Verify saddle bracket fabrication against the trailer and tank drawings.",
+    "verified": false,
+    "related": [
+      "605258000"
+    ]
+  },
+  "04 Shell | 605258000 spun body": {
+    "pn": "605258000",
+    "note": "Tank fabrication for the twin 100 bbl assembly. Confirm scope as a pair.",
+    "verified": true,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Shell | clamp tabs": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Shell | guardrail": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Shell | rail post": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Shell | rail socket": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Shell | rolled collar": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Shell | socket backing": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Shell | vertical strip": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "04 Sump | drain": {
+    "pn": "605258000",
+    "note": "Welded tank outlet. Check the separately listed 2 in drain valve.",
+    "verified": false,
+    "related": [
+      "515247000"
+    ]
+  },
+  "04 Sump | drain boss": {
+    "pn": "605258000",
+    "note": "Welded tank outlet. Check the separately listed 2 in drain valve.",
+    "verified": false,
+    "related": [
+      "515247000"
+    ]
+  },
+  "05 Agitator | access tread": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Agitator | beam foot": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Agitator | inner anchors": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Agitator | inner stiles": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Agitator | pad": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Agitator | roof beams": {
+    "pn": "605258000",
+    "note": "Tank internal structure. Refer to the fabricated tank drawing before ordering.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 MS11 | 597518000 radial motor": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "05 MS11 | 597518000 radial motor.001": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "05 MS11 | 597518000 radial motor.002": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "05 MS11 | 597518000 radial motor.003": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "05 MS11 | SAE port pad": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | bolting pad": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | case drain": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | cast tabs": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | casting ribs": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | feet": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | joint": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | maker plate": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | maker plate.001": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | motor tag": {
+    "pn": "597518000",
+    "note": "Poclain MS11 radial motor for the agitator. Confirm the motor nameplate.",
+    "verified": true,
+    "related": []
+  },
+  "05 MS11 | port": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | saddle plate": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 MS11 | shaft strakes": {
+    "pn": "597518000",
+    "note": "MS11 motor interface. Check the mounting and port hardware against the motor drawing.",
+    "verified": false,
+    "related": [
+      "422129000"
+    ]
+  },
+  "05 Paddle | 100580010 mounting pipe": {
+    "pn": "100580010",
+    "note": "Paddle mounting bracket. Table 1-7 lists two.",
+    "verified": true,
+    "related": [
+      "100590119"
+    ]
+  },
+  "05 Paddle | 100590119 pitched leaves": {
+    "pn": "100590119",
+    "note": "Paddle leaf fabrication. Table 1-7 lists four.",
+    "verified": true,
+    "related": [
+      "100580010"
+    ]
+  },
+  "05 Paddle | bracket": {
+    "pn": "100580010",
+    "note": "Paddle mounting bracket. Table 1-7 lists two.",
+    "verified": true,
+    "related": [
+      "100590119"
+    ]
+  },
+  "05 Paddle | clamp returns": {
+    "pn": "100580010",
+    "note": "Check the paddle bracket and leaf interface.",
+    "verified": false,
+    "related": [
+      "100590119"
+    ]
+  },
+  "05 Paddle | sleeves": {
+    "pn": "100580010",
+    "note": "Check the paddle bracket and leaf interface.",
+    "verified": false,
+    "related": [
+      "100590119"
+    ]
+  },
+  "05 Paddle | welded rib": {
+    "pn": "100590119",
+    "note": "Paddle leaf fabrication. Table 1-7 lists four.",
+    "verified": true,
+    "related": [
+      "100580010"
+    ]
+  },
+  "05 Roof | T bar": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | chain anchor": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | chain eye": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | clamp fork": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | dog": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | grip": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | handle nut": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | hatch": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | hatch.001": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | head seam": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | hinge clevis": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | hinge knuckle": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | hinge seat": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | lid strap": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | pierced head": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | retainer chain": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | support tabs": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Roof | toggle pin": {
+    "pn": "605258000",
+    "note": "Tank roof and access hardware. Confirm hatch configuration on the installed tank.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Saddle | 541112 adapters": {
+    "pn": "903626000",
+    "note": "Check position. The Batra 541112 bottom ring is 903626000 and top ring is 909499000.",
+    "verified": false,
+    "related": [
+      "909499000",
+      "603211000"
+    ]
+  },
+  "05 Saddle | 541112 base": {
+    "pn": "903626000",
+    "note": "Check position. The Batra 541112 bottom ring is 903626000 and top ring is 909499000.",
+    "verified": false,
+    "related": [
+      "909499000",
+      "603211000"
+    ]
+  },
+  "05 Saddle | 603211000 isolators": {
+    "pn": "603211000",
+    "note": "Tank support shock absorber, Paulstra 514202.",
+    "verified": true,
+    "related": [
+      "903626000",
+      "909499000",
+      "903589000"
+    ]
+  },
+  "05 Saddle | 903589000 spacer": {
+    "pn": "903589000",
+    "note": "Support spacer, 115/33 × 16 mm.",
+    "verified": true,
+    "related": [
+      "603211000"
+    ]
+  },
+  "05 Saddle | bed": {
+    "pn": "100567213",
+    "note": "Verify saddle bracket fabrication against the trailer and tank drawings.",
+    "verified": false,
+    "related": [
+      "605258000"
+    ]
+  },
+  "05 Saddle | carrier": {
+    "pn": "100567213",
+    "note": "Verify saddle bracket fabrication against the trailer and tank drawings.",
+    "verified": false,
+    "related": [
+      "605258000"
+    ]
+  },
+  "05 Saddle | rib": {
+    "pn": "100567213",
+    "note": "Verify saddle bracket fabrication against the trailer and tank drawings.",
+    "verified": false,
+    "related": [
+      "605258000"
+    ]
+  },
+  "05 Shell | 605258000 spun body": {
+    "pn": "605258000",
+    "note": "Tank fabrication for the twin 100 bbl assembly. Confirm scope as a pair.",
+    "verified": true,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Shell | clamp tabs": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Shell | guardrail": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Shell | rail post": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Shell | rail socket": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Shell | rolled collar": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Shell | socket backing": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Shell | vertical strip": {
+    "pn": "605258000",
+    "note": "Tank fabrication detail. Verify the weldment drawing for individual components.",
+    "verified": false,
+    "related": [
+      "605213000"
+    ]
+  },
+  "05 Sump | drain": {
+    "pn": "605258000",
+    "note": "Welded tank outlet. Check the separately listed 2 in drain valve.",
+    "verified": false,
+    "related": [
+      "515247000"
+    ]
+  },
+  "05 Sump | drain boss": {
+    "pn": "605258000",
+    "note": "Welded tank outlet. Check the separately listed 2 in drain valve.",
+    "verified": false,
+    "related": [
+      "515247000"
+    ]
+  },
+  "06 12N 2in 01": {
+    "pn": "515247000",
+    "note": "Forward · Tank drain · 2 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429842000"
+    ],
+    "tag": "M2-01"
+  },
+  "06 12N 2in 02": {
+    "pn": "515247000",
+    "note": "Aft · Tank drain · 2 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429842000"
+    ],
+    "tag": "M2-02"
+  },
+  "06 12N 4in 01": {
+    "pn": "528808000",
+    "note": "Forward · Discharge service · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-01"
+  },
+  "06 12N 4in 02": {
+    "pn": "528808000",
+    "note": "Forward · Water feed · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-02"
+  },
+  "06 12N 4in 03": {
+    "pn": "528808000",
+    "note": "Forward · Washout · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-03"
+  },
+  "06 12N 4in 04": {
+    "pn": "528808000",
+    "note": "Forward · Suction service · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-04"
+  },
+  "06 12N 4in 05": {
+    "pn": "528808000",
+    "note": "Aft · Discharge service · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-05"
+  },
+  "06 12N 4in 06": {
+    "pn": "528808000",
+    "note": "Aft · Water feed · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-06"
+  },
+  "06 12N 4in 07": {
+    "pn": "528808000",
+    "note": "Aft · Washout · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-07"
+  },
+  "06 12N 4in 08": {
+    "pn": "528808000",
+    "note": "Aft · Suction service · 4 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M4-08"
+  },
+  "06 12N 4in 09": {
+    "pn": "528808000",
+    "note": "Centre auxiliary discharge · 4 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V04"
+  },
+  "06 12N 5in 01": {
+    "pn": "554850000",
+    "note": "Upper crossover · 5 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V09"
+  },
+  "06 12N 5in 02": {
+    "pn": "554850000",
+    "note": "Forward · Return header · 5 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V10"
+  },
+  "06 12N 5in 03": {
+    "pn": "554850000",
+    "note": "Forward · Mixing return · 5 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V11"
+  },
+  "06 12N 5in 04": {
+    "pn": "554850000",
+    "note": "Forward · Riser · 5 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M5-04"
+  },
+  "06 12N 5in 05": {
+    "pn": "554850000",
+    "note": "Forward · Discharge crossover branch · 5 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V07"
+  },
+  "06 12N 5in 06": {
+    "pn": "554850000",
+    "note": "Forward · Pump discharge · 5 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M5-06"
+  },
+  "06 12N 5in 07": {
+    "pn": "554850000",
+    "note": "Aft · Return header · 5 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V13"
+  },
+  "06 12N 5in 08": {
+    "pn": "554850000",
+    "note": "Aft · Mixing return · 5 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V12"
+  },
+  "06 12N 5in 09": {
+    "pn": "554850000",
+    "note": "Aft · Riser · 5 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M5-09"
+  },
+  "06 12N 5in 10": {
+    "pn": "554850000",
+    "note": "Aft · Discharge crossover branch · 5 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V08"
+  },
+  "06 12N 5in 11": {
+    "pn": "554850000",
+    "note": "Aft · Pump discharge · 5 in Model 12N body. Table 1-6 lists the manual handle separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "429843000"
+    ],
+    "tag": "M5-11"
+  },
+  "06 12N 6in 01": {
+    "pn": "554851000",
+    "note": "Forward · Tank suction · 6 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V01"
+  },
+  "06 12N 6in 02": {
+    "pn": "554851000",
+    "note": "Forward · Pump suction · 6 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V02"
+  },
+  "06 12N 6in 03": {
+    "pn": "554851000",
+    "note": "Aft · Tank suction · 6 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V06"
+  },
+  "06 12N 6in 04": {
+    "pn": "554851000",
+    "note": "Aft · Pump suction · 6 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V05"
+  },
+  "06 12N 6in 05": {
+    "pn": "554851000",
+    "note": "Suction crossover · 6 in Model 12N body. Table 1-6 lists the pneumatic actuator separately. Confirm the model tag on the unit.",
+    "verified": true,
+    "related": [
+      "445585000"
+    ],
+    "tag": "V03"
+  },
+  "06 200 HD rotary actuator": {
+    "pn": "445585000",
+    "note": "The 13 air-operated valves use the same actuator. Select the valve body to identify its diameter.",
+    "verified": true,
+    "related": [
+      "554851000",
+      "554850000",
+      "528808000"
+    ]
+  },
+  "06 419830000 volute": {
+    "pn": "419830000",
+    "note": "Serva 4 × 5 return volute on top of a mixing tank.",
+    "verified": true,
+    "related": []
+  },
+  "06 529502000 packing oil vessel": {
+    "pn": "529502000",
+    "note": "324 mm packing lubricator vessel, table 1-20.",
+    "verified": true,
+    "related": [
+      "604132000"
+    ]
+  },
+  "06 604132000 release lid": {
+    "pn": "604132000",
+    "note": "Pressure packing tank union cover.",
+    "verified": true,
+    "related": [
+      "529502000"
+    ]
+  },
+  "06 604132000 release lid.001": {
+    "pn": "604132000",
+    "note": "Pressure packing tank union cover.",
+    "verified": true,
+    "related": [
+      "529502000"
+    ]
+  },
+  "06 604132000 release lid.002": {
+    "pn": "604132000",
+    "note": "Pressure packing tank union cover.",
+    "verified": true,
+    "related": [
+      "529502000"
+    ]
+  },
+  "06 604132000 release lid.003": {
+    "pn": "604132000",
+    "note": "Pressure packing tank union cover.",
+    "verified": true,
+    "related": [
+      "529502000"
+    ]
+  },
+  "06 Actuator lid": {
+    "pn": "445585000",
+    "note": "Part of the air actuator. Table 1-6 gives the complete actuator number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Air bleed boss": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Air port": {
+    "pn": "445585000",
+    "note": "Part of the air actuator. Table 1-6 gives the complete actuator number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Backplate": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Bearing barrel": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Bearing feed nipple": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Bleed cock nipple": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Bulk water feed": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Butterfly stem": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 CKBD pilot check": {
+    "pn": "100506871",
+    "note": "Piloted check cartridge for the C-pump packing system.",
+    "verified": true,
+    "related": []
+  },
+  "06 Casing register": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Casing rib": {
+    "pn": "419830000",
+    "note": "4 × 5 return volute interface. Verify the inlet weldment.",
+    "verified": false,
+    "related": [
+      "605502000"
+    ]
+  },
+  "06 Casing vent cock": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Centre discharge leg": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Cock key": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Cock spindle": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Cover ring": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Delivery takeoff": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Detent": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 Drain lever": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Drain nipple": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Drain spindle": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Five inch slurry header": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Four inch centre discharge": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Head seam": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Hydraulic connection": {
+    "pn": "519077000",
+    "note": "M4SD-102 motor interface. Check the hydraulic port before selecting a flange.",
+    "verified": false,
+    "related": [
+      "100041991"
+    ]
+  },
+  "06 Indicator": {
+    "pn": "445585000",
+    "note": "Part of the air actuator. Table 1-6 gives the complete actuator number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Inlet": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Inlet collar": {
+    "pn": "419830000",
+    "note": "4 × 5 return volute interface. Verify the inlet weldment.",
+    "verified": false,
+    "related": [
+      "605502000"
+    ]
+  },
+  "06 Journal cap": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 Latch catch": {
+    "pn": "429843000",
+    "note": "This mesh groups both manual handle sizes. Use 429843000 for 4–6 in and 429842000 for 2–3 in. Check the valve diameter.",
+    "verified": false,
+    "related": [
+      "429842000"
+    ]
+  },
+  "06 Lever pivot hub": {
+    "pn": "429843000",
+    "note": "This mesh groups both manual handle sizes. Use 429843000 for 4–6 in and 429842000 for 2–3 in. Check the valve diameter.",
+    "verified": false,
+    "related": [
+      "429842000"
+    ]
+  },
+  "06 Lever pivot pin": {
+    "pn": "429843000",
+    "note": "This mesh groups both manual handle sizes. Use 429843000 for 4–6 in and 429842000 for 2–3 in. Check the valve diameter.",
+    "verified": false,
+    "related": [
+      "429842000"
+    ]
+  },
+  "06 Lifting eye": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Limit stops": {
+    "pn": "445585000",
+    "note": "Part of the air actuator. Table 1-6 gives the complete actuator number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Lower shaft boss": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 M4SD SAE port pad": {
+    "pn": "100041991",
+    "note": "3/4 in high-pressure four-bolt flange at the M4SD motor.",
+    "verified": true,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 M4SD-102 vane motor": {
+    "pn": "519077000",
+    "note": "Denison M4SD-102 vane motor driving the centrifugal pump.",
+    "verified": true,
+    "related": [
+      "448300000"
+    ]
+  },
+  "06 Metering knob": {
+    "pn": "553784000",
+    "note": "Metering valve component. Confirm the complete valve number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Mixing return": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Model 12N lever": {
+    "pn": "429843000",
+    "note": "This mesh groups both manual handle sizes. Use 429843000 for 4–6 in and 429842000 for 2–3 in. Check the valve diameter.",
+    "verified": false,
+    "related": [
+      "429842000"
+    ]
+  },
+  "06 Motor data face": {
+    "pn": "519077000",
+    "note": "M4SD-102 motor interface. Check the hydraulic port before selecting a flange.",
+    "verified": false,
+    "related": [
+      "100041991"
+    ]
+  },
+  "06 Motor end cap": {
+    "pn": "519077000",
+    "note": "M4SD-102 motor interface. Check the hydraulic port before selecting a flange.",
+    "verified": false,
+    "related": [
+      "100041991"
+    ]
+  },
+  "06 Motor flange": {
+    "pn": "519077000",
+    "note": "M4SD-102 motor interface. Check the hydraulic port before selecting a flange.",
+    "verified": false,
+    "related": [
+      "100041991"
+    ]
+  },
+  "06 Motor identification plate": {
+    "pn": "519077000",
+    "note": "M4SD-102 motor interface. Check the hydraulic port before selecting a flange.",
+    "verified": false,
+    "related": [
+      "100041991"
+    ]
+  },
+  "06 Motor port boss": {
+    "pn": "519077000",
+    "note": "M4SD-102 motor interface. Check the hydraulic port before selecting a flange.",
+    "verified": false,
+    "related": [
+      "100041991"
+    ]
+  },
+  "06 PH-F400S flow control": {
+    "pn": "553784000",
+    "note": "Parker 1/4 in packing oil metering valve.",
+    "verified": true,
+    "related": []
+  },
+  "06 Packing knob grip": {
+    "pn": "553784000",
+    "note": "Metering valve component. Confirm the complete valve number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Packing oil drain cock": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Pilot adaptor": {
+    "pn": "100506871",
+    "note": "Confirm the cartridge and manifold configuration with the supplier.",
+    "verified": false,
+    "related": []
+  },
+  "06 Pilot block": {
+    "pn": "445585000",
+    "note": "Part of the air actuator. Table 1-6 gives the complete actuator number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Position bezel": {
+    "pn": "445585000",
+    "note": "Part of the air actuator. Table 1-6 gives the complete actuator number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Pressure riser": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Proco joint backing rings": {
+    "pn": "595155000",
+    "note": "Backing rings serve both Proco joints. Confirm 5 in or 6 in.",
+    "verified": false,
+    "related": [
+      "546881000"
+    ]
+  },
+  "06 Proco neoprene DN125": {
+    "pn": "595155000",
+    "note": "5 in Proco expansion joint, table 1-6.",
+    "verified": true,
+    "related": []
+  },
+  "06 Proco neoprene DN150": {
+    "pn": "546881000",
+    "note": "6 in Proco expansion joint, table 1-6.",
+    "verified": true,
+    "related": []
+  },
+  "06 Pump foot": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Pump suction flange": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 RA45 water reducer": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 RA56 delivery neck": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 RA56 snail casing": {
+    "pn": "448300000",
+    "note": "5 × 6 CCW centrifugal pump assembly, two on this unit. Table 1-6.",
+    "verified": true,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 RA56 stuffing box": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Raised return arch": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Reinforced tee": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Reservoir drain": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Roof nozzle": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Shaft seal": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 Six inch equalizer": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Slurry suction inlet": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Split coupling ears": {
+    "pn": "912075000",
+    "note": "Check size and coupling type. Straub-Flex is listed in 5 in and 6 in versions.",
+    "verified": false,
+    "related": [
+      "912076000",
+      "430987000"
+    ]
+  },
+  "06 Split coupling ears.001": {
+    "pn": "912075000",
+    "note": "Check size and coupling type. Straub-Flex is listed in 5 in and 6 in versions.",
+    "verified": false,
+    "related": [
+      "912076000",
+      "430987000"
+    ]
+  },
+  "06 Spring handle": {
+    "pn": "429843000",
+    "note": "This mesh groups both manual handle sizes. Use 429843000 for 4–6 in and 429842000 for 2–3 in. Check the valve diameter.",
+    "verified": false,
+    "related": [
+      "429842000"
+    ]
+  },
+  "06 Spring release": {
+    "pn": "429843000",
+    "note": "This mesh groups both manual handle sizes. Use 429843000 for 4–6 in and 429842000 for 2–3 in. Check the valve diameter.",
+    "verified": false,
+    "related": [
+      "429842000"
+    ]
+  },
+  "06 Stop positions": {
+    "pn": "429843000",
+    "note": "This mesh groups both manual handle sizes. Use 429843000 for 4–6 in and 429842000 for 2–3 in. Check the valve diameter.",
+    "verified": false,
+    "related": [
+      "429842000"
+    ]
+  },
+  "06 Straub Flex sleeve": {
+    "pn": "912075000",
+    "note": "Check size and coupling type. Straub-Flex is listed in 5 in and 6 in versions.",
+    "verified": false,
+    "related": [
+      "912076000",
+      "430987000"
+    ]
+  },
+  "06 Stuffing box webs": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Suction branch": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Suction gasket": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Suction mating flange": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Suction service reducer": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Suction side leg": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Sun JCA cartridge manifold": {
+    "pn": "100506871",
+    "note": "Confirm the cartridge and manifold configuration with the supplier.",
+    "verified": false,
+    "related": []
+  },
+  "06 Tangential casting": {
+    "pn": "419830000",
+    "note": "Serva 4 × 5 return volute on top of a mixing tank.",
+    "verified": true,
+    "related": []
+  },
+  "06 Tangential inlet": {
+    "pn": "419830000",
+    "note": "4 × 5 return volute interface. Verify the inlet weldment.",
+    "verified": false,
+    "related": [
+      "605502000"
+    ]
+  },
+  "06 Tank suction": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Top branch neck": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Two inch drain": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 UCC 2301 check": {
+    "pn": "534470000",
+    "note": "1/4 in UCC packing check valve.",
+    "verified": true,
+    "related": []
+  },
+  "06 Upper shaft boss": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 Valve flange": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 Valve seat": {
+    "pn": "554850000",
+    "note": "Several valve diameters share this mesh. Select a separate 12N body or confirm 2, 4, 5 or 6 in against table 1-6.",
+    "verified": false,
+    "related": [
+      "515247000",
+      "528808000",
+      "554851000"
+    ]
+  },
+  "06 Vane cover lug": {
+    "pn": "445585000",
+    "note": "Part of the air actuator. Table 1-6 gives the complete actuator number.",
+    "verified": false,
+    "related": []
+  },
+  "06 Vent spout": {
+    "pn": "448300000",
+    "note": "Centrifugal pump detail. For separate service spares refer to the pump list cited in table 1-6, InTouch 3015896.",
+    "verified": false,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Vessel lug": {
+    "pn": "529502000",
+    "note": "Packing reservoir attachment. Check individual fitting details against the vessel.",
+    "verified": false,
+    "related": [
+      "100594789"
+    ]
+  },
+  "06 Victaulic Style 75": {
+    "pn": "430987000",
+    "note": "Victaulic Style 75 coupling for 5 in pipe.",
+    "verified": true,
+    "related": []
+  },
+  "06 Volute face": {
+    "pn": "448300000",
+    "note": "5 × 6 CCW centrifugal pump assembly, two on this unit. Table 1-6.",
+    "verified": true,
+    "related": [
+      "519077000"
+    ]
+  },
+  "06 Volute seam": {
+    "pn": "419830000",
+    "note": "4 × 5 return volute interface. Verify the inlet weldment.",
+    "verified": false,
+    "related": [
+      "605502000"
+    ]
+  },
+  "06 Washout service pipe": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Water elbow bore": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Water elbow socket": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "06 Water union thread": {
+    "pn": "605502000",
+    "note": "Fabricated process pipework. Confirm branch, diameter and end preparation on the drawing.",
+    "verified": false,
+    "related": [
+      "100567265"
+    ]
+  },
+  "07 100432130 skid": {
+    "pn": "100432130",
+    "note": "Power pack skid weldment, table 3-2.",
+    "verified": true,
+    "related": []
+  },
+  "07 Door gasket": {
+    "pn": "100452491",
+    "note": "Side door self-gripping seal. Ordered by length.",
+    "verified": true,
+    "related": []
+  },
+  "07 Drip rail": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Fork pocket lip": {
+    "pn": "100432130",
+    "note": "Skid weldment detail. Verify cutout and location.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Fork sill": {
+    "pn": "100432130",
+    "note": "Skid weldment detail. Verify cutout and location.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Fork wear strip": {
+    "pn": "100432130",
+    "note": "Skid weldment detail. Verify cutout and location.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Fuel compartment": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Fuel hatch blades": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Fuel hatch louvres": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Fuel latch": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Grille horizontal": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Grille stiles": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Grille vertical": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Gutter hem": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Hatch hinge": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Hatch pin": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Hinge pin": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Hinge strap": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Hot side shield": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Inner stringers": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Keyway": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Latch inset": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Lift corner": {
+    "pn": "100432130",
+    "note": "Skid weldment detail. Verify cutout and location.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Lock barrel": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Louvre slot": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Lower hose rail": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Pack structure": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Paddle": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Paddle latch": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Panel returns": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Radiator surround": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Rear frame": {
+    "pn": "100432130",
+    "note": "Skid weldment detail. Verify cutout and location.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Recess pull": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Removable side panel": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Roof": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Roof seams": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Skid web": {
+    "pn": "100432130",
+    "note": "Power pack skid weldment, table 3-2.",
+    "verified": true,
+    "related": []
+  },
+  "07 Stamped louvres": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Toggle": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "07 Upper hose rail": {
+    "pn": "100558462",
+    "note": "Enclosure and bracket fabrication. Verify the panel and hardware on the unit.",
+    "verified": false,
+    "related": [
+      "100431683"
+    ]
+  },
+  "08 100161281 dome isolator": {
+    "pn": "100161281",
+    "note": "Vibration isolation mount. The skid has four positions.",
+    "verified": true,
+    "related": [
+      "100583004"
+    ]
+  },
+  "08 100432212 hydraulic tank": {
+    "pn": "100432212",
+    "note": "Stainless 600 L hydraulic reservoir.",
+    "verified": true,
+    "related": [
+      "100002222",
+      "100118321"
+    ]
+  },
+  "08 100440710 radiator": {
+    "pn": "100440710",
+    "note": "Combined jacket, charge air and two hydraulic cores.",
+    "verified": true,
+    "related": [
+      "100578098",
+      "100583436"
+    ]
+  },
+  "08 100495559 subframe": {
+    "pn": "100495559",
+    "note": "Engine and radiator subframe.",
+    "verified": true,
+    "related": []
+  },
+  "08 12V 930CCA battery": {
+    "pn": "100538908",
+    "note": "12 V maintenance-free battery, two fitted.",
+    "verified": true,
+    "related": []
+  },
+  "08 24 V feed": {
+    "pn": "597010000",
+    "note": "Check the cable size and cut length for the 24 V starting system.",
+    "verified": false,
+    "related": [
+      "554237000",
+      "100508905"
+    ]
+  },
+  "08 240 L diesel tank": {
+    "pn": "100576082",
+    "note": "Steel 240 L diesel tank, table 3-4.",
+    "verified": true,
+    "related": []
+  },
+  "08 24V coil": {
+    "pn": "100152341",
+    "note": "Solenoid assembly reference. Confirm coil and mounting details.",
+    "verified": false,
+    "related": []
+  },
+  "08 3 inch valve lever": {
+    "pn": "554849000",
+    "note": "3 in suction isolation valve. The listed body excludes the handle.",
+    "verified": false,
+    "related": []
+  },
+  "08 400 A isolator handle": {
+    "pn": "100508905",
+    "note": "Starting system reference. Confirm isolation switch rating and connection hardware.",
+    "verified": false,
+    "related": [
+      "554749000",
+      "100004420"
+    ]
+  },
+  "08 418177000 vertical lift check": {
+    "pn": "418177000",
+    "note": "Bronze 1/2 in vertical lift fuel check.",
+    "verified": true,
+    "related": []
+  },
+  "08 422128000 SAE 1": {
+    "pn": "422128000",
+    "note": "1 in four-bolt SAE flange.",
+    "verified": true,
+    "related": []
+  },
+  "08 422129000 SAE 1.25": {
+    "pn": "422129000",
+    "note": "1¼ in four-bolt SAE flange.",
+    "verified": true,
+    "related": []
+  },
+  "08 487329000 drain ball valve": {
+    "pn": "487329000",
+    "note": "1 in brass ball valve on the hydraulic reservoir.",
+    "verified": true,
+    "related": []
+  },
+  "08 5 inch outlet": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 5 inch sight tube": {
+    "pn": "100002222",
+    "note": "5 in reservoir oil level indicator.",
+    "verified": true,
+    "related": []
+  },
+  "08 7 gallon receiver": {
+    "pn": "557932000",
+    "note": "7 gallon ASME air receiver, table 3-10.",
+    "verified": true,
+    "related": []
+  },
+  "08 ADEM ECM": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Adjuster plug": {
+    "pn": "598148000",
+    "note": "The relief assemblies are grouped. Check R5V10 versus R5V08 before selection.",
+    "verified": false,
+    "related": [
+      "598149000"
+    ]
+  },
+  "08 Air feed": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Air gauge": {
+    "pn": "535807000",
+    "note": "Receiver pressure gauge, 0–200 psi.",
+    "verified": true,
+    "related": []
+  },
+  "08 Air heads": {
+    "pn": "557932000",
+    "note": "Air receiver end cap. Confirm vessel configuration.",
+    "verified": false,
+    "related": []
+  },
+  "08 Air ports": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Air shutoff": {
+    "pn": "100272608",
+    "note": "4 in charge air shutoff valve.",
+    "verified": true,
+    "related": [
+      "100152341"
+    ]
+  },
+  "08 Air shutoff solenoid": {
+    "pn": "100152341",
+    "note": "Electrical 3/2-way solenoid valve on the air shutoff circuit.",
+    "verified": true,
+    "related": [
+      "100272608"
+    ]
+  },
+  "08 Alternator": {
+    "pn": "256-9754",
+    "note": "CAT alternator reference from table 3-9. Confirm the driven accessories separately.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Alternator drive belts": {
+    "pn": "256-9754",
+    "note": "CAT alternator reference from table 3-9. Confirm the driven accessories separately.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Alternator pulley": {
+    "pn": "256-9754",
+    "note": "CAT alternator reference from table 3-9. Confirm the driven accessories separately.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Alternator shaft": {
+    "pn": "256-9754",
+    "note": "CAT alternator reference from table 3-9. Confirm the driven accessories separately.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Axial fan": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Battery disconnect": {
+    "pn": "100508905",
+    "note": "Starting system reference. Confirm isolation switch rating and connection hardware.",
+    "verified": false,
+    "related": [
+      "554749000",
+      "100004420"
+    ]
+  },
+  "08 Battery lid": {
+    "pn": "100538908",
+    "note": "Battery detail. Check terminal polarity and arrangement.",
+    "verified": false,
+    "related": [
+      "555199000"
+    ]
+  },
+  "08 Battery tray": {
+    "pn": "100508905",
+    "note": "Starting system reference. Confirm isolation switch rating and connection hardware.",
+    "verified": false,
+    "related": [
+      "554749000",
+      "100004420"
+    ]
+  },
+  "08 Battery yokes": {
+    "pn": "100508905",
+    "note": "Starting system reference. Confirm isolation switch rating and connection hardware.",
+    "verified": false,
+    "related": [
+      "554749000",
+      "100004420"
+    ]
+  },
+  "08 Bleeder": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Breather": {
+    "pn": "514681000",
+    "note": "Funk breather cap, 1/2 in NPT.",
+    "verified": true,
+    "related": []
+  },
+  "08 C pump return tee": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 C69 V belts": {
+    "pn": "100583436",
+    "note": "C69 anti-static radiator drive belts. The parts list shows two.",
+    "verified": true,
+    "related": []
+  },
+  "08 C9 engine feet": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 C9 inline six": {
+    "pn": "100508505",
+    "note": "CAT C9 ACERT 350 bhp per table 3-9. Check engine revision and serial number. Engine rating is reproduced from table 3-9. Check the engine plate and arrangement number.",
+    "verified": false,
+    "related": [
+      "256-9754",
+      "206-9661",
+      "102-5836"
+    ]
+  },
+  "08 C9 support webs": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Cartridge bands": {
+    "pn": "602827000",
+    "note": "Return filter assembly. Confirm the cartridge and head configuration.",
+    "verified": false,
+    "related": []
+  },
+  "08 Casting rib": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Charge air": {
+    "pn": "100442384",
+    "note": "Charge air piping interface. Confirm connection and reducer type.",
+    "verified": false,
+    "related": [
+      "600028000",
+      "555138000",
+      "100349382"
+    ]
+  },
+  "08 Charge air fitting 21": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Compressor": {
+    "pn": "206-9661",
+    "note": "CAT compressor reference from table 3-9. Verify the installed version.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Compressor neck": {
+    "pn": "206-9661",
+    "note": "CAT compressor reference from table 3-9. Verify the installed version.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Compressor port block": {
+    "pn": "206-9661",
+    "note": "CAT compressor reference from table 3-9. Verify the installed version.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Core fins": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Cover rib": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Cylinder head": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Denison end plate": {
+    "pn": "100495540",
+    "note": "Two pump suffixes share this mesh. Confirm 3L13 or 3L11 from the nameplate.",
+    "verified": false,
+    "related": [
+      "100495546"
+    ]
+  },
+  "08 Denison tag": {
+    "pn": "100495540",
+    "note": "Two pump suffixes share this mesh. Confirm 3L13 or 3L11 from the nameplate.",
+    "verified": false,
+    "related": [
+      "100495546"
+    ]
+  },
+  "08 Discharge fitting": {
+    "pn": "206-9661",
+    "note": "CAT compressor reference from table 3-9. Verify the installed version.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Disconnect": {
+    "pn": "100508905",
+    "note": "Starting system reference. Confirm isolation switch rating and connection hardware.",
+    "verified": false,
+    "related": [
+      "554749000",
+      "100004420"
+    ]
+  },
+  "08 Distribution tube": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Donaldson cleaner": {
+    "pn": "595173000",
+    "note": "Donaldson air cleaner.",
+    "verified": true,
+    "related": [
+      "595174000"
+    ]
+  },
+  "08 Drain and relief": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Drive adapter": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 ECM inlet socket": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 ECM ribs": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Engine bed": {
+    "pn": "100495559",
+    "note": "Subframe detail. Verify the mounting arrangement.",
+    "verified": false,
+    "related": []
+  },
+  "08 Exhaust riser": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 Fan spindle": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Fill neck": {
+    "pn": "100118321",
+    "note": "Bayonet type filler and breather.",
+    "verified": true,
+    "related": []
+  },
+  "08 Filter bypass cap": {
+    "pn": "602827000",
+    "note": "Return filter assembly. Confirm the cartridge and head configuration.",
+    "verified": false,
+    "related": []
+  },
+  "08 Filter cap": {
+    "pn": "100433048",
+    "note": "Engine lube oil system. Confirm the filter by CAT serial number.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Filter head": {
+    "pn": "602827000",
+    "note": "Return filter assembly. Confirm the cartridge and head configuration.",
+    "verified": false,
+    "related": []
+  },
+  "08 Filter inlet": {
+    "pn": "602827000",
+    "note": "Return filter assembly. Confirm the cartridge and head configuration.",
+    "verified": false,
+    "related": []
+  },
+  "08 Flex bellows": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 Fork webs": {
+    "pn": "100495559",
+    "note": "Subframe detail. Verify the mounting arrangement.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel breather": {
+    "pn": "100558500",
+    "note": "Fuel fittings kit. Identify the required item from figure 3-6.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel cap": {
+    "pn": "100576082",
+    "note": "Diesel tank component. Verify mounting and cap size.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel drain nipple": {
+    "pn": "100558500",
+    "note": "Fuel fittings kit. Identify the required item from figure 3-6.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel return elbow": {
+    "pn": "100558500",
+    "note": "Fuel fittings kit. Identify the required item from figure 3-6.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel return seal": {
+    "pn": "100558500",
+    "note": "Fuel fittings kit. Identify the required item from figure 3-6.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel return union": {
+    "pn": "100558500",
+    "note": "Fuel fittings kit. Identify the required item from figure 3-6.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel saddle": {
+    "pn": "100576082",
+    "note": "Diesel tank component. Verify mounting and cap size.",
+    "verified": false,
+    "related": []
+  },
+  "08 Fuel suction dip pipe": {
+    "pn": "100558500",
+    "note": "Fuel fittings kit. Identify the required item from figure 3-6.",
+    "verified": false,
+    "related": []
+  },
+  "08 Funk 28102AA": {
+    "pn": "100217851",
+    "note": "Funk 28102AA dual-output drive, 1:1 ratio and specification 2697.",
+    "verified": true,
+    "related": [
+      "546003000",
+      "514681000"
+    ]
+  },
+  "08 Funk outputs": {
+    "pn": "100217851",
+    "note": "Funk drive assembly. Consult the supplier breakdown for individual service parts.",
+    "verified": false,
+    "related": []
+  },
+  "08 Funk outputs.001": {
+    "pn": "100217851",
+    "note": "Funk drive assembly. Consult the supplier breakdown for individual service parts.",
+    "verified": false,
+    "related": []
+  },
+  "08 Funk side cover": {
+    "pn": "100217851",
+    "note": "Funk drive assembly. Consult the supplier breakdown for individual service parts.",
+    "verified": false,
+    "related": []
+  },
+  "08 Funk sight glass": {
+    "pn": "546003000",
+    "note": "Funk oil level indicator, SSG-1.",
+    "verified": true,
+    "related": []
+  },
+  "08 Gas manifold": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Gas manifold.001": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Gasket lands": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Gauge tee": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Gravity rain cap": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 Ground": {
+    "pn": "597010000",
+    "note": "Check the cable size and cut length for the 24 V starting system.",
+    "verified": false,
+    "related": [
+      "554237000",
+      "100508905"
+    ]
+  },
+  "08 Guard spokes": {
+    "pn": "100578098",
+    "note": "Radiator fan guard.",
+    "verified": true,
+    "related": []
+  },
+  "08 HYDAC RF return filter": {
+    "pn": "602827000",
+    "note": "Hydac RF hydraulic return filter.",
+    "verified": true,
+    "related": []
+  },
+  "08 Hard lines": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Head": {
+    "pn": "100308544",
+    "note": "Fuel separator service detail. Check the installed filter model.",
+    "verified": false,
+    "related": []
+  },
+  "08 Header ports": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Header ports.001": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Header tank": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Inlet": {
+    "pn": "100442384",
+    "note": "Charge air piping interface. Confirm connection and reducer type.",
+    "verified": false,
+    "related": [
+      "600028000",
+      "555138000",
+      "100349382"
+    ]
+  },
+  "08 Intake": {
+    "pn": "100442384",
+    "note": "Charge air piping interface. Confirm connection and reducer type.",
+    "verified": false,
+    "related": [
+      "600028000",
+      "555138000",
+      "100349382"
+    ]
+  },
+  "08 Isolation washer": {
+    "pn": "100583004",
+    "note": "Isolation mount washer, 100 mm OD.",
+    "verified": true,
+    "related": [
+      "100161281"
+    ]
+  },
+  "08 Isolator key": {
+    "pn": "100508905",
+    "note": "Starting system reference. Confirm isolation switch rating and connection hardware.",
+    "verified": false,
+    "related": [
+      "554749000",
+      "100004420"
+    ]
+  },
+  "08 Jacket coolant": {
+    "pn": "100458112",
+    "note": "Check the fabricated piping and the silicone hose before ordering.",
+    "verified": false,
+    "related": [
+      "595593000"
+    ]
+  },
+  "08 Jacket header port": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Jumper": {
+    "pn": "100004420",
+    "note": "Confirm the disconnect jumper and battery terminal configuration.",
+    "verified": false,
+    "related": [
+      "555199000"
+    ]
+  },
+  "08 LENZ breather": {
+    "pn": "100118321",
+    "note": "Bayonet type filler and breather.",
+    "verified": true,
+    "related": []
+  },
+  "08 Lifting brackets": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Lifting eyes": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Lower cartridge boss": {
+    "pn": "100495540",
+    "note": "Two pump suffixes share this mesh. Confirm 3L13 or 3L11 from the nameplate.",
+    "verified": false,
+    "related": [
+      "100495546"
+    ]
+  },
+  "08 Module fork pockets": {
+    "pn": "100495559",
+    "note": "Subframe detail. Verify the mounting arrangement.",
+    "verified": false,
+    "related": []
+  },
+  "08 Oil cooler": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Oil cooler matrix": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Oil fill": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Oil filter": {
+    "pn": "100433048",
+    "note": "Engine lube oil system. Confirm the filter by CAT serial number.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Oil window bezel": {
+    "pn": "546003000",
+    "note": "Funk oil level indicator, SSG-1.",
+    "verified": true,
+    "related": []
+  },
+  "08 Outlet rim": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 PD343 test coupling": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 PD6-285 dust cap": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 Parker air filter head": {
+    "pn": "595168000",
+    "note": "Parker HN4L6CA air filter assembly.",
+    "verified": true,
+    "related": []
+  },
+  "08 Parker filter": {
+    "pn": "595168000",
+    "note": "Parker HN4L6CA air filter assembly.",
+    "verified": true,
+    "related": []
+  },
+  "08 Pneumatic tee": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Post": {
+    "pn": "100538908",
+    "note": "Battery detail. Check terminal polarity and arrangement.",
+    "verified": false,
+    "related": [
+      "555199000"
+    ]
+  },
+  "08 Post.001": {
+    "pn": "100538908",
+    "note": "Battery detail. Check terminal polarity and arrangement.",
+    "verified": false,
+    "related": [
+      "555199000"
+    ]
+  },
+  "08 Pressed ribs": {
+    "pn": "100432212",
+    "note": "Hydraulic reservoir and mount. Verify the individual fabrication.",
+    "verified": false,
+    "related": []
+  },
+  "08 Pressure tapping": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 Pressure test tee": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 Pump casting lands": {
+    "pn": "100495540",
+    "note": "Two pump suffixes share this mesh. Confirm 3L13 or 3L11 from the nameplate.",
+    "verified": false,
+    "related": [
+      "100495546"
+    ]
+  },
+  "08 R5V08 relief": {
+    "pn": "598149000",
+    "note": "Denison R5V08 relief valve, 1 in port.",
+    "verified": true,
+    "related": []
+  },
+  "08 R5V10 relief": {
+    "pn": "598148000",
+    "note": "Denison R5V10 relief valve, 1¼ in port.",
+    "verified": true,
+    "related": []
+  },
+  "08 Racor separator": {
+    "pn": "100308544",
+    "note": "Turbine fuel filter and separator. The manufacturer field lists both the complete filter and the separate element.",
+    "verified": false,
+    "related": []
+  },
+  "08 Radiator lifting lugs": {
+    "pn": "100440710",
+    "note": "Radiator assembly reference. The component list gives a zero fan quantity. Verify spares separately.",
+    "verified": false,
+    "related": [
+      "100578102"
+    ]
+  },
+  "08 Rain cap hinge": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 Rain hood": {
+    "pn": "595174000",
+    "note": "Air cleaner inlet hood.",
+    "verified": true,
+    "related": []
+  },
+  "08 Receiver inlet check": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Receiver outlet nipple": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Relief adjuster": {
+    "pn": "598148000",
+    "note": "The relief assemblies are grouped. Check R5V10 versus R5V08 before selection.",
+    "verified": false,
+    "related": [
+      "598149000"
+    ]
+  },
+  "08 Relief crossover": {
+    "pn": "598148000",
+    "note": "The relief assemblies are grouped. Check R5V10 versus R5V08 before selection.",
+    "verified": false,
+    "related": [
+      "598149000"
+    ]
+  },
+  "08 Relief spool cap": {
+    "pn": "598148000",
+    "note": "The relief assemblies are grouped. Check R5V10 versus R5V08 before selection.",
+    "verified": false,
+    "related": [
+      "598149000"
+    ]
+  },
+  "08 Relief tee block": {
+    "pn": "598148000",
+    "note": "The relief assemblies are grouped. Check R5V10 versus R5V08 before selection.",
+    "verified": false,
+    "related": [
+      "598149000"
+    ]
+  },
+  "08 Return branch": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 Return combining tee": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 Return tee": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 Rocker cover": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 SAE flywheel bell": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 SAE mount lugs": {
+    "pn": "100217851",
+    "note": "Funk drive assembly. Consult the supplier breakdown for individual service parts.",
+    "verified": false,
+    "related": []
+  },
+  "08 SASS 150 muffler": {
+    "pn": "100504105",
+    "note": "SASS 150 exhaust silencer, 5 in.",
+    "verified": true,
+    "related": []
+  },
+  "08 Safety guard": {
+    "pn": "100578098",
+    "note": "Radiator fan guard.",
+    "verified": true,
+    "related": []
+  },
+  "08 Sediment bowl": {
+    "pn": "100308544",
+    "note": "Fuel separator service detail. Check the installed filter model.",
+    "verified": false,
+    "related": []
+  },
+  "08 Shutoff pilot port": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Silicone": {
+    "pn": "100349382",
+    "note": "Verify the silicone hose diameter and function.",
+    "verified": false,
+    "related": [
+      "555138000",
+      "100017548"
+    ]
+  },
+  "08 Solenoid elbow 27": {
+    "pn": "100519278",
+    "note": "Power pack air kit. Confirm individual fittings against figure 3-15.",
+    "verified": false,
+    "related": []
+  },
+  "08 Stack flange": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 Stainless suction": {
+    "pn": "100432181",
+    "note": "Fabricated hydraulic pump suction pipe.",
+    "verified": true,
+    "related": []
+  },
+  "08 Starter": {
+    "pn": "102-5836",
+    "note": "CAT starter motor reference from table 3-9. Check solenoid and terminal configuration.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Starter positive": {
+    "pn": "597010000",
+    "note": "Check the cable size and cut length for the 24 V starting system.",
+    "verified": false,
+    "related": [
+      "554237000",
+      "100508905"
+    ]
+  },
+  "08 Starter solenoid": {
+    "pn": "102-5836",
+    "note": "CAT starter motor reference from table 3-9. Check solenoid and terminal configuration.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Strap": {
+    "pn": "100576082",
+    "note": "Diesel tank component. Verify mounting and cap size.",
+    "verified": false,
+    "related": []
+  },
+  "08 Straps": {
+    "pn": "100432212",
+    "note": "Hydraulic reservoir and mount. Verify the individual fabrication.",
+    "verified": false,
+    "related": []
+  },
+  "08 Suction isolation": {
+    "pn": "602870000",
+    "note": "The mesh groups the isolator, flanges and suction isolation valve. Confirm the specific component.",
+    "verified": false,
+    "related": [
+      "554849000",
+      "100432181"
+    ]
+  },
+  "08 Suction isolation.001": {
+    "pn": "602870000",
+    "note": "The mesh groups the isolator, flanges and suction isolation valve. Confirm the specific component.",
+    "verified": false,
+    "related": [
+      "554849000",
+      "100432181"
+    ]
+  },
+  "08 Suction isolation.002": {
+    "pn": "602870000",
+    "note": "The mesh groups the isolator, flanges and suction isolation valve. Confirm the specific component.",
+    "verified": false,
+    "related": [
+      "554849000",
+      "100432181"
+    ]
+  },
+  "08 Suction port": {
+    "pn": "100495540",
+    "note": "Two pump suffixes share this mesh. Confirm 3L13 or 3L11 from the nameplate.",
+    "verified": false,
+    "related": [
+      "100495546"
+    ]
+  },
+  "08 T6DC B42 B12 3L11": {
+    "pn": "100495546",
+    "note": "Denison T6DC-B42-B12-3L11-B1. Verify the suffix on the installed pump.",
+    "verified": true,
+    "related": [
+      "100495540"
+    ]
+  },
+  "08 T6DC B42 B12 3L13": {
+    "pn": "100495540",
+    "note": "Denison T6DC-B42-B12-3L13-B1. Verify the suffix on the installed pump.",
+    "verified": true,
+    "related": [
+      "100495546"
+    ]
+  },
+  "08 Tank cradle": {
+    "pn": "100432212",
+    "note": "Hydraulic reservoir and mount. Verify the individual fabrication.",
+    "verified": false,
+    "related": []
+  },
+  "08 Tank post": {
+    "pn": "100432212",
+    "note": "Hydraulic reservoir and mount. Verify the individual fabrication.",
+    "verified": false,
+    "related": []
+  },
+  "08 Tee adapter": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 Terminal insulator": {
+    "pn": "102-5836",
+    "note": "CAT starter motor reference from table 3-9. Check solenoid and terminal configuration.",
+    "verified": false,
+    "related": [
+      "100508505"
+    ]
+  },
+  "08 Turbo": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Unloader cap": {
+    "pn": "418468000",
+    "note": "Air governor reference. Verify the unloader connection on the installed compressor.",
+    "verified": false,
+    "related": [
+      "206-9661"
+    ]
+  },
+  "08 Upturned stack": {
+    "pn": "100442389",
+    "note": "Exhaust fabrication. Check the specific connection on the skid.",
+    "verified": false,
+    "related": [
+      "100433050"
+    ]
+  },
+  "08 Valve mounting plate": {
+    "pn": "100152341",
+    "note": "Solenoid assembly reference. Confirm coil and mounting details.",
+    "verified": false,
+    "related": []
+  },
+  "08 Valve standoff": {
+    "pn": "100152341",
+    "note": "Solenoid assembly reference. Confirm coil and mounting details.",
+    "verified": false,
+    "related": []
+  },
+  "08 Volute": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 Wet sump": {
+    "pn": "100508505",
+    "note": "Engine assembly reference. Match the service component to the installed CAT serial number.",
+    "verified": false,
+    "related": []
+  },
+  "08 XV500CS-16 service ball valve": {
+    "pn": "100514040",
+    "note": "Hydraulic fittings kit. Identify the individual fitting in figure 3-17.",
+    "verified": false,
+    "related": []
+  },
+  "08 XVP500P-12 diesel drain": {
+    "pn": "100558500",
+    "note": "Fuel fittings kit. Identify the required item from figure 3-6.",
+    "verified": false,
+    "related": []
+  },
+  "09 460604000 sliding ladder": {
+    "pn": "460604000",
+    "note": "Rear sliding ladder, table 1-21.",
+    "verified": true,
+    "related": []
+  },
+  "09 Catwalk channel": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Edge strap": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 End rails": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Folding support": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Guardrail": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Knee brace": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Midrail": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Open grate bars": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Operator footing": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Operator grating": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Platform channel": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Punched step": {
+    "pn": "460604000",
+    "note": "Sliding ladder assembly reference. Check the rear access mechanism.",
+    "verified": false,
+    "related": []
+  },
+  "09 Rubber end": {
+    "pn": "460604000",
+    "note": "Sliding ladder assembly reference. Check the rear access mechanism.",
+    "verified": false,
+    "related": []
+  },
+  "09 Slide bracket": {
+    "pn": "460604000",
+    "note": "Sliding ladder assembly reference. Check the rear access mechanism.",
+    "verified": false,
+    "related": []
+  },
+  "09 Slide lock": {
+    "pn": "460604000",
+    "note": "Sliding ladder assembly reference. Check the rear access mechanism.",
+    "verified": false,
+    "related": []
+  },
+  "09 Sliding stair track": {
+    "pn": "460604000",
+    "note": "Sliding ladder assembly reference. Check the rear access mechanism.",
+    "verified": false,
+    "related": []
+  },
+  "09 Stair handhold": {
+    "pn": "460604000",
+    "note": "Sliding ladder assembly reference. Check the rear access mechanism.",
+    "verified": false,
+    "related": []
+  },
+  "09 Stanchion": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Step tread": {
+    "pn": "460604000",
+    "note": "Sliding ladder assembly reference. Check the rear access mechanism.",
+    "verified": false,
+    "related": []
+  },
+  "09 Toe board": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "09 Walkway bearer": {
+    "pn": "100567213",
+    "note": "Trailer fabrication reference. Confirm dimensions and location against the access drawing.",
+    "verified": false,
+    "related": []
+  },
+  "10 100220609 Rear component bracket": {
+    "pn": "100220609",
+    "note": "Rear electrical component mounting bracket.",
+    "verified": true,
+    "related": []
+  },
+  "10 2-core supply": {
+    "pn": "100596674",
+    "note": "Control panel power cable assembly.",
+    "verified": true,
+    "related": []
+  },
+  "10 27E894 relay sockets": {
+    "pn": "501087000",
+    "note": "27E894 relay sockets.",
+    "verified": true,
+    "related": []
+  },
+  "10 40-pin control cable": {
+    "pn": "100596675",
+    "note": "Engine control panel to power pack cable assembly.",
+    "verified": true,
+    "related": [
+      "597043000"
+    ]
+  },
+  "10 Annunciators": {
+    "pn": "100489519",
+    "note": "Red 24 V indicator lamps, four installed.",
+    "verified": true,
+    "related": []
+  },
+  "10 Beaded hinges": {
+    "pn": "100510690",
+    "note": "Control console enclosure assembly. Verify the mounting detail.",
+    "verified": false,
+    "related": [
+      "100510692"
+    ]
+  },
+  "10 Bezel": {
+    "pn": "605555000",
+    "note": "Grouped gauges. Confirm 0–2,200 psi, 0–5,000 psi or 18–32 V at the instrument.",
+    "verified": false,
+    "related": [
+      "554488000",
+      "100159564"
+    ]
+  },
+  "10 Boot": {
+    "pn": "501025000",
+    "note": "Toggle boot seal.",
+    "verified": true,
+    "related": []
+  },
+  "10 CB1 breaker": {
+    "pn": "422366000",
+    "note": "Panel uses one 35 A breaker and two 20 A breakers. Read the rating at the selected position.",
+    "verified": false,
+    "related": [
+      "422367000"
+    ]
+  },
+  "10 CB2 breaker": {
+    "pn": "422366000",
+    "note": "Panel uses one 35 A breaker and two 20 A breakers. Read the rating at the selected position.",
+    "verified": false,
+    "related": [
+      "422367000"
+    ]
+  },
+  "10 CB3 breaker": {
+    "pn": "422366000",
+    "note": "Panel uses one 35 A breaker and two 20 A breakers. Read the rating at the selected position.",
+    "verified": false,
+    "related": [
+      "422367000"
+    ]
+  },
+  "10 Cabinet loom": {
+    "pn": "100508525",
+    "note": "Console contains separate engine and hydraulic control panels.",
+    "verified": false,
+    "related": [
+      "100510695"
+    ]
+  },
+  "10 Case edge": {
+    "pn": "100510690",
+    "note": "Control console enclosure assembly. Verify the mounting detail.",
+    "verified": false,
+    "related": [
+      "100510692"
+    ]
+  },
+  "10 Cast grips": {
+    "pn": "554935000",
+    "note": "Hydraulic panel needle valve with cross handwheel. Four fitted.",
+    "verified": true,
+    "related": []
+  },
+  "10 Chrome spokes": {
+    "pn": "554935000",
+    "note": "Hydraulic panel needle valve with cross handwheel. Four fitted.",
+    "verified": true,
+    "related": []
+  },
+  "10 Console cheeks": {
+    "pn": "100510690",
+    "note": "Control console enclosure assembly. Verify the mounting detail.",
+    "verified": false,
+    "related": [
+      "100510692"
+    ]
+  },
+  "10 Console pedestal": {
+    "pn": "100510690",
+    "note": "Control console enclosure assembly. Verify the mounting detail.",
+    "verified": false,
+    "related": [
+      "100510692"
+    ]
+  },
+  "10 Cross hub": {
+    "pn": "554935000",
+    "note": "Hydraulic panel needle valve with cross handwheel. Four fitted.",
+    "verified": true,
+    "related": []
+  },
+  "10 DRC16-40S latch": {
+    "pn": "597043000",
+    "note": "40-pin Deutsch cable plug assembly.",
+    "verified": true,
+    "related": [
+      "600813000"
+    ]
+  },
+  "10 Display": {
+    "pn": "100100325",
+    "note": "Murphy PV101A engine monitoring module.",
+    "verified": true,
+    "related": []
+  },
+  "10 Display keys": {
+    "pn": "100100325",
+    "note": "Murphy PV101A engine monitoring module.",
+    "verified": true,
+    "related": []
+  },
+  "10 Display trim": {
+    "pn": "100100325",
+    "note": "Murphy PV101A engine monitoring module.",
+    "verified": true,
+    "related": []
+  },
+  "10 Distribution post": {
+    "pn": "100514926",
+    "note": "Circular terminal distribution post.",
+    "verified": true,
+    "related": []
+  },
+  "10 EMR KHS17D1124": {
+    "pn": "501086000",
+    "note": "24 V sealed relay, two in the engine panel.",
+    "verified": true,
+    "related": [
+      "501087000"
+    ]
+  },
+  "10 EXR KHS17D1124": {
+    "pn": "501086000",
+    "note": "24 V sealed relay, two in the engine panel.",
+    "verified": true,
+    "related": [
+      "501087000"
+    ]
+  },
+  "10 GMH-90 24V horn": {
+    "pn": "100140069",
+    "note": "GMH-90 24 V disc horn.",
+    "verified": true,
+    "related": []
+  },
+  "10 Gauge body": {
+    "pn": "605555000",
+    "note": "Grouped gauges. Confirm 0–2,200 psi, 0–5,000 psi or 18–32 V at the instrument.",
+    "verified": false,
+    "related": [
+      "554488000",
+      "100159564"
+    ]
+  },
+  "10 Gauge dial": {
+    "pn": "605555000",
+    "note": "Grouped gauges. Confirm 0–2,200 psi, 0–5,000 psi or 18–32 V at the instrument.",
+    "verified": false,
+    "related": [
+      "554488000",
+      "100159564"
+    ]
+  },
+  "10 Gauge tubing": {
+    "pn": "100356278",
+    "note": "Hydraulic control panel hose set. Confirm the individual connection.",
+    "verified": false,
+    "related": []
+  },
+  "10 Ground switch": {
+    "pn": "100537637",
+    "note": "Ground-level light switch assembly.",
+    "verified": true,
+    "related": [
+      "421346000",
+      "100537983"
+    ]
+  },
+  "10 Ground switch lid": {
+    "pn": "100537983",
+    "note": "Light switch enclosure reference.",
+    "verified": false,
+    "related": [
+      "100537637"
+    ]
+  },
+  "10 Ground switch wire": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Ground toggle": {
+    "pn": "421346000",
+    "note": "Two-position DPDT toggle on the ground switch box.",
+    "verified": true,
+    "related": []
+  },
+  "10 Hella work light": {
+    "pn": "100582475",
+    "note": "24 V Hella work light assembly.",
+    "verified": true,
+    "related": [
+      "100582425",
+      "100582493"
+    ]
+  },
+  "10 Inner scale": {
+    "pn": "605555000",
+    "note": "Select the hydraulic gauge by range. The agitators and C-pumps use different scales.",
+    "verified": false,
+    "related": [
+      "554488000"
+    ]
+  },
+  "10 Instrument bulkheads": {
+    "pn": "100221407",
+    "note": "Check 1/4 in versus 1/2 in panel bulkhead.",
+    "verified": false,
+    "related": [
+      "100221400"
+    ]
+  },
+  "10 Instrument plates": {
+    "pn": "100508525",
+    "note": "Console contains separate engine and hydraulic control panels.",
+    "verified": false,
+    "related": [
+      "100510695"
+    ]
+  },
+  "10 LR starter relay": {
+    "pn": "100106760",
+    "note": "24 V continuous-duty panel relay. Verify the panel position.",
+    "verified": true,
+    "related": []
+  },
+  "10 Lamp bracket": {
+    "pn": "100596657",
+    "note": "Lighting assembly reference. Confirm the mounting location.",
+    "verified": false,
+    "related": [
+      "100582475"
+    ]
+  },
+  "10 Lamp harness X2 C51 L1": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp harness X2 C52 L2": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp harness X2 C53 L3": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp harness X2 C54 L4": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp harness X3 C55 L5": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp harness X3 C56 L6": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp harness X3 C57 L7": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp harness X3 C58 L8": {
+    "pn": "501060000",
+    "note": "Three-conductor lamp circuit. Confirm type and required length.",
+    "verified": false,
+    "related": [
+      "100596657"
+    ]
+  },
+  "10 Lamp support": {
+    "pn": "100596657",
+    "note": "Lighting assembly reference. Confirm the mounting location.",
+    "verified": false,
+    "related": [
+      "100582475"
+    ]
+  },
+  "10 Lens": {
+    "pn": "100582493",
+    "note": "Lamp housing. Check the 70 W bulb separately.",
+    "verified": false,
+    "related": [
+      "100582425",
+      "100582475"
+    ]
+  },
+  "10 Lower housing": {
+    "pn": "100510690",
+    "note": "Control console enclosure assembly. Verify the mounting detail.",
+    "verified": false,
+    "related": [
+      "100510692"
+    ]
+  },
+  "10 MPR starter relay": {
+    "pn": "100106760",
+    "note": "24 V continuous-duty panel relay. Verify the panel position.",
+    "verified": true,
+    "related": []
+  },
+  "10 Needle valve": {
+    "pn": "554935000",
+    "note": "Hydraulic panel needle valve with cross handwheel. Four fitted.",
+    "verified": true,
+    "related": []
+  },
+  "10 Needle valve.001": {
+    "pn": "554935000",
+    "note": "Hydraulic panel needle valve with cross handwheel. Four fitted.",
+    "verified": true,
+    "related": []
+  },
+  "10 PV101A": {
+    "pn": "100100325",
+    "note": "Murphy PV101A engine monitoring module.",
+    "verified": true,
+    "related": []
+  },
+  "10 Panel legend": {
+    "pn": "100508525",
+    "note": "Console contains separate engine and hydraulic control panels.",
+    "verified": false,
+    "related": [
+      "100510695"
+    ]
+  },
+  "10 Pointer": {
+    "pn": "605555000",
+    "note": "Grouped gauges. Confirm 0–2,200 psi, 0–5,000 psi or 18–32 V at the instrument.",
+    "verified": false,
+    "related": [
+      "554488000",
+      "100159564"
+    ]
+  },
+  "10 Power pack connectors": {
+    "pn": "100596675",
+    "note": "Check signal versus power connection before selecting the cable.",
+    "verified": false,
+    "related": [
+      "100596674"
+    ]
+  },
+  "10 Power pack connectors.001": {
+    "pn": "100596675",
+    "note": "Check signal versus power connection before selecting the cable.",
+    "verified": false,
+    "related": [
+      "100596674"
+    ]
+  },
+  "10 Power pack connectors.002": {
+    "pn": "100596675",
+    "note": "Check signal versus power connection before selecting the cable.",
+    "verified": false,
+    "related": [
+      "100596674"
+    ]
+  },
+  "10 Prism": {
+    "pn": "100582493",
+    "note": "Lamp housing. Check the 70 W bulb separately.",
+    "verified": false,
+    "related": [
+      "100582425",
+      "100582475"
+    ]
+  },
+  "10 Rear gauge flange": {
+    "pn": "605555000",
+    "note": "Select the hydraulic gauge by range. The agitators and C-pumps use different scales.",
+    "verified": false,
+    "related": [
+      "554488000"
+    ]
+  },
+  "10 Scale": {
+    "pn": "605555000",
+    "note": "Grouped gauges. Confirm 0–2,200 psi, 0–5,000 psi or 18–32 V at the instrument.",
+    "verified": false,
+    "related": [
+      "554488000",
+      "100159564"
+    ]
+  },
+  "10 Scale.001": {
+    "pn": "605555000",
+    "note": "Grouped gauges. Confirm 0–2,200 psi, 0–5,000 psi or 18–32 V at the instrument.",
+    "verified": false,
+    "related": [
+      "554488000",
+      "100159564"
+    ]
+  },
+  "10 Spigot": {
+    "pn": "100582493",
+    "note": "Lamp housing. Check the 70 W bulb separately.",
+    "verified": false,
+    "related": [
+      "100582425",
+      "100582475"
+    ]
+  },
+  "10 Spindle": {
+    "pn": "605555000",
+    "note": "Grouped gauges. Confirm 0–2,200 psi, 0–5,000 psi or 18–32 V at the instrument.",
+    "verified": false,
+    "related": [
+      "554488000",
+      "100159564"
+    ]
+  },
+  "10 Switch boot": {
+    "pn": "501025000",
+    "note": "Toggle boot seal.",
+    "verified": true,
+    "related": []
+  },
+  "10 Switch guard": {
+    "pn": "422475000",
+    "note": "Red engine panel switch guard.",
+    "verified": true,
+    "related": []
+  },
+  "10 Telescoping mast": {
+    "pn": "100596657",
+    "note": "Lighting assembly reference. Confirm the mounting location.",
+    "verified": false,
+    "related": [
+      "100582475"
+    ]
+  },
+  "10 Throttle": {
+    "pn": "100102101",
+    "note": "Engine throttle position sensor. Verify linkage against the installed unit.",
+    "verified": true,
+    "related": []
+  },
+  "10 Toggle": {
+    "pn": "421346000",
+    "note": "Check switch duty and pole count. The panel uses DPDT and SPDT switches.",
+    "verified": false,
+    "related": [
+      "421347000"
+    ]
+  },
+  "10 Toggle.001": {
+    "pn": "421346000",
+    "note": "Check switch duty and pole count. The panel uses DPDT and SPDT switches.",
+    "verified": false,
+    "related": [
+      "421347000"
+    ]
+  },
+  "10 Trim": {
+    "pn": "100582493",
+    "note": "Lamp housing. Check the 70 W bulb separately.",
+    "verified": false,
+    "related": [
+      "100582425",
+      "100582475"
+    ]
+  },
+  "10 Twin bracket": {
+    "pn": "100596657",
+    "note": "Lighting assembly reference. Confirm the mounting location.",
+    "verified": false,
+    "related": [
+      "100582475"
+    ]
+  },
+  "10 Upper housing": {
+    "pn": "100510690",
+    "note": "Control console enclosure assembly. Verify the mounting detail.",
+    "verified": false,
+    "related": [
+      "100510692"
+    ]
+  },
+  "10 Work lamp feeders": {
+    "pn": "100596657",
+    "note": "Lighting assembly reference. Confirm the mounting location.",
+    "verified": false,
+    "related": [
+      "100582475"
+    ]
+  },
+  "10 X1 DRC12-40P": {
+    "pn": "600813000",
+    "note": "40-pin Deutsch panel receptacle.",
+    "verified": true,
+    "related": [
+      "597043000"
+    ]
+  },
+  "10 X2 HD10-9-96P": {
+    "pn": "100220610",
+    "note": "Nine-pin lighting panel receptacle. Description and manufacturer field give different Deutsch suffixes. Verify the connector.",
+    "verified": false,
+    "related": [
+      "603329000"
+    ]
+  },
+  "10 X3 HD10-9-96P": {
+    "pn": "100220610",
+    "note": "Nine-pin lighting panel receptacle. Description and manufacturer field give different Deutsch suffixes. Verify the connector.",
+    "verified": false,
+    "related": [
+      "603329000"
+    ]
+  },
+  "10 Yoke": {
+    "pn": "100582493",
+    "note": "Lamp housing. Check the 70 W bulb separately.",
+    "verified": false,
+    "related": [
+      "100582425",
+      "100582475"
+    ]
+  },
+  "11 5.5 inch suction elbow": {
+    "pn": "528978000",
+    "note": "Cement batch mixer hopper with 5½ in suction.",
+    "verified": true,
+    "related": [
+      "603595000"
+    ]
+  },
+  "11 528978000 sloping walls": {
+    "pn": "528978000",
+    "note": "Cement batch mixer hopper with 5½ in suction.",
+    "verified": true,
+    "related": [
+      "603595000"
+    ]
+  },
+  "11 603595000 cutting table": {
+    "pn": "603595000",
+    "note": "45.5 in portable cutting table.",
+    "verified": true,
+    "related": [
+      "528978000"
+    ]
+  },
+  "11 Angle": {
+    "pn": "603595000",
+    "note": "Part of the portable cutting table.",
+    "verified": false,
+    "related": []
+  },
+  "11 Brace": {
+    "pn": "603595000",
+    "note": "Part of the portable cutting table.",
+    "verified": false,
+    "related": []
+  },
+  "11 Carrier brace": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Cross rib": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Foot": {
+    "pn": "603595000",
+    "note": "Part of the portable cutting table.",
+    "verified": false,
+    "related": []
+  },
+  "11 Hammer lugs": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Hopper carrier": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Hopper carrier.001": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Hopper carrier.002": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Hopper crossmember": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Inside liner": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Lip": {
+    "pn": "603595000",
+    "note": "Part of the portable cutting table.",
+    "verified": false,
+    "related": []
+  },
+  "11 Portable legs": {
+    "pn": "603595000",
+    "note": "Part of the portable cutting table.",
+    "verified": false,
+    "related": []
+  },
+  "11 Rolled edge": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Sack grate": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Side cheek": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Suction mouth": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Suction union": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Suction union.001": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Suction union.002": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Suction union.003": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "11 Throat": {
+    "pn": "528978000",
+    "note": "Hopper assembly reference. Check the suction connection and frame on site.",
+    "verified": false,
+    "related": []
+  },
+  "12 3 way selector": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 603863000  D45 manual pump": {
+    "pn": "603863000",
+    "note": "Casappa manual hydraulic pump.",
+    "verified": true,
+    "related": [
+      "604121000"
+    ]
+  },
+  "12 604121000  5 L stainless tank": {
+    "pn": "604121000",
+    "note": "5 L manual hydraulic system tank.",
+    "verified": true,
+    "related": [
+      "603863000"
+    ]
+  },
+  "12 Case drain union": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Check cartridge": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Check elbow nipple": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Check hardline": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Check inlet": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Cylinder elbow shoulders": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Cylinder elbow spigots": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Cylinder flare nuts": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 D45 lever": {
+    "pn": "603863000",
+    "note": "Check the manual pump and lever configuration.",
+    "verified": false,
+    "related": []
+  },
+  "12 Directional spool": {
+    "pn": "100595653",
+    "note": "Both Walvoil SD11 valve banks share this mesh. Check AE versus AET.",
+    "verified": false,
+    "related": [
+      "100595655"
+    ]
+  },
+  "12 Dual check block": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Gauge face": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Gauge pointer": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Gauge rim": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Gauge stem": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Lever grip": {
+    "pn": "100595653",
+    "note": "Both Walvoil SD11 valve banks share this mesh. Check AE versus AET.",
+    "verified": false,
+    "related": [
+      "100595655"
+    ]
+  },
+  "12 Lock valve tube nuts": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Manual bypass check": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Manual station mounting": {
+    "pn": "603863000",
+    "note": "Check the manual pump and lever configuration.",
+    "verified": false,
+    "related": []
+  },
+  "12 Manual tank isolation valve": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Pilot crossfeed tee": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Pilot takeoff": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Pressure gauge": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Return tee": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 SD11 AE": {
+    "pn": "100595653",
+    "note": "Walvoil SD11/2 AE control valve. Confirm the suffix on the installed block.",
+    "verified": true,
+    "related": [
+      "100595655"
+    ]
+  },
+  "12 SD11 AET": {
+    "pn": "100595655",
+    "note": "Walvoil SD11/2 AET control valve. Confirm the suffix on the installed block.",
+    "verified": true,
+    "related": [
+      "100595653"
+    ]
+  },
+  "12 Selector outlet nipple": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Spool cap": {
+    "pn": "100595653",
+    "note": "Both Walvoil SD11 valve banks share this mesh. Check AE versus AET.",
+    "verified": false,
+    "related": [
+      "100595655"
+    ]
+  },
+  "12 Spool lever": {
+    "pn": "100595653",
+    "note": "Both Walvoil SD11 valve banks share this mesh. Check AE versus AET.",
+    "verified": false,
+    "related": [
+      "100595655"
+    ]
+  },
+  "12 Spool shaft": {
+    "pn": "100595653",
+    "note": "Both Walvoil SD11 valve banks share this mesh. Check AE versus AET.",
+    "verified": false,
+    "related": [
+      "100595655"
+    ]
+  },
+  "12 Tank filler plug": {
+    "pn": "604121000",
+    "note": "Manual pump reservoir detail. Verify fittings.",
+    "verified": false,
+    "related": [
+      "100567909"
+    ]
+  },
+  "12 Tank isolation handle": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "12 Tank return union": {
+    "pn": "604121000",
+    "note": "Manual pump reservoir detail. Verify fittings.",
+    "verified": false,
+    "related": [
+      "100567909"
+    ]
+  },
+  "12 Tank straps": {
+    "pn": "604121000",
+    "note": "Manual pump reservoir detail. Verify fittings.",
+    "verified": false,
+    "related": [
+      "100567909"
+    ]
+  },
+  "12 Tank valve stem": {
+    "pn": "100567909",
+    "note": "Hydraulic kit reference. Check the individual fitting or valve in figures 1-9 through 1-13.",
+    "verified": false,
+    "related": []
+  },
+  "13 16 port manifold": {
+    "pn": "421125000",
+    "note": "Air supply manifold, table 1-17.",
+    "verified": true,
+    "related": []
+  },
+  "13 Air case": {
+    "pn": "100541144",
+    "note": "Modified air control box.",
+    "verified": true,
+    "related": [
+      "100596564"
+    ]
+  },
+  "13 Air case.001": {
+    "pn": "100541144",
+    "note": "Modified air control box.",
+    "verified": true,
+    "related": [
+      "100596564"
+    ]
+  },
+  "13 Air mimic plate": {
+    "pn": "100596566",
+    "note": "Engraved air valve control panel.",
+    "verified": true,
+    "related": [
+      "100596564"
+    ]
+  },
+  "13 Air preparation heads": {
+    "pn": "100158583",
+    "note": "Air filter and lubricator assembly.",
+    "verified": true,
+    "related": [
+      "909765000",
+      "909764000"
+    ]
+  },
+  "13 Air tee": {
+    "pn": "423111000",
+    "note": "Service block tee. Confirm with the air preparation drawing.",
+    "verified": false,
+    "related": [
+      "100158583"
+    ]
+  },
+  "13 Ball valve": {
+    "pn": "535054000",
+    "note": "3/8 in stainless ball valve.",
+    "verified": true,
+    "related": []
+  },
+  "13 Bezel": {
+    "pn": "534114000",
+    "note": "Two gauges share this mesh. Check 0–150 psi panel air versus 0–100 psi packing air.",
+    "verified": false,
+    "related": [
+      "545533000"
+    ]
+  },
+  "13 Boot": {
+    "pn": "501025000",
+    "note": "Toggle valve boot.",
+    "verified": true,
+    "related": []
+  },
+  "13 Bowl guard": {
+    "pn": "100158583",
+    "note": "Check the filter and lubricator separately.",
+    "verified": false,
+    "related": [
+      "909765000",
+      "909764000"
+    ]
+  },
+  "13 Bowls": {
+    "pn": "100158583",
+    "note": "Check the filter and lubricator separately.",
+    "verified": false,
+    "related": [
+      "909765000",
+      "909764000"
+    ]
+  },
+  "13 Branch elbow for P29": {
+    "pn": "100596966",
+    "note": "Pneumatic fittings kit. Confirm the connection in the schematic.",
+    "verified": false,
+    "related": []
+  },
+  "13 Bulkhead": {
+    "pn": "546001000",
+    "note": "6 mm tube bulkhead. Verify hose adapter at the opposite end.",
+    "verified": false,
+    "related": [
+      "422708000"
+    ]
+  },
+  "13 Bulkhead return flanges": {
+    "pn": "546001000",
+    "note": "6 mm tube bulkhead. Verify hose adapter at the opposite end.",
+    "verified": false,
+    "related": [
+      "422708000"
+    ]
+  },
+  "13 Bulkheads": {
+    "pn": "546001000",
+    "note": "6 mm tube bulkhead. Verify hose adapter at the opposite end.",
+    "verified": false,
+    "related": [
+      "422708000"
+    ]
+  },
+  "13 Check valve": {
+    "pn": "554765000",
+    "note": "3/8 in swing check in the packing air supply.",
+    "verified": true,
+    "related": []
+  },
+  "13 Control tubing": {
+    "pn": "534353000",
+    "note": "Blue 6 mm polyurethane control tubing. Confirm cut length. Table 1-17 lists 130 ft. The panel drawing on PDF 52 lists 60 ft. Verify the actual run.",
+    "verified": false,
+    "related": []
+  },
+  "13 Drain": {
+    "pn": "100158583",
+    "note": "Check the filter and lubricator separately.",
+    "verified": false,
+    "related": [
+      "909765000",
+      "909764000"
+    ]
+  },
+  "13 Filter and oil bowls": {
+    "pn": "100158583",
+    "note": "Air filter and lubricator assembly.",
+    "verified": true,
+    "related": [
+      "909765000",
+      "909764000"
+    ]
+  },
+  "13 Gauge body": {
+    "pn": "534114000",
+    "note": "Two gauges share this mesh. Check 0–150 psi panel air versus 0–100 psi packing air.",
+    "verified": false,
+    "related": [
+      "545533000"
+    ]
+  },
+  "13 Gauge dial": {
+    "pn": "534114000",
+    "note": "Two gauges share this mesh. Check 0–150 psi panel air versus 0–100 psi packing air.",
+    "verified": false,
+    "related": [
+      "545533000"
+    ]
+  },
+  "13 Isolation spindle": {
+    "pn": "545852000",
+    "note": "Legris 3/8 in three-way ball valve.",
+    "verified": true,
+    "related": []
+  },
+  "13 JIC coupler": {
+    "pn": "100596966",
+    "note": "Pneumatic fittings kit. Confirm the connection in the schematic.",
+    "verified": false,
+    "related": []
+  },
+  "13 JIC supply nuts": {
+    "pn": "100596966",
+    "note": "Pneumatic fittings kit. Confirm the connection in the schematic.",
+    "verified": false,
+    "related": []
+  },
+  "13 JIC swivel": {
+    "pn": "100596966",
+    "note": "Pneumatic fittings kit. Confirm the connection in the schematic.",
+    "verified": false,
+    "related": []
+  },
+  "13 Legris elbows": {
+    "pn": "534332000",
+    "note": "90° elbow from 1/8 in NPT to 6 mm tube.",
+    "verified": true,
+    "related": []
+  },
+  "13 MJTV-5 valves": {
+    "pn": "100034286",
+    "note": "Clippard MJTV-5 pilot valve assembly. Thirteen fitted.",
+    "verified": true,
+    "related": [
+      "501025000"
+    ]
+  },
+  "13 Manifold feed": {
+    "pn": "100596966",
+    "note": "Pneumatic fittings kit. Confirm the connection in the schematic.",
+    "verified": false,
+    "related": []
+  },
+  "13 Packer air entry": {
+    "pn": "100596966",
+    "note": "Pneumatic fittings kit. Confirm the connection in the schematic.",
+    "verified": false,
+    "related": []
+  },
+  "13 Plunger": {
+    "pn": "604482000",
+    "note": "Plunger air valve.",
+    "verified": true,
+    "related": []
+  },
+  "13 Plunger body": {
+    "pn": "604482000",
+    "note": "Plunger air valve.",
+    "verified": true,
+    "related": []
+  },
+  "13 Pointer": {
+    "pn": "534114000",
+    "note": "Two gauges share this mesh. Check 0–150 psi panel air versus 0–100 psi packing air.",
+    "verified": false,
+    "related": [
+      "545533000"
+    ]
+  },
+  "13 Regulator": {
+    "pn": "515971000",
+    "note": "Packing air pressure regulator.",
+    "verified": true,
+    "related": []
+  },
+  "13 Regulator cap": {
+    "pn": "515971000",
+    "note": "Packing air pressure regulator.",
+    "verified": true,
+    "related": []
+  },
+  "13 Relief": {
+    "pn": "529640000",
+    "note": "3/8 in safety relief valve.",
+    "verified": true,
+    "related": []
+  },
+  "13 Scale": {
+    "pn": "534114000",
+    "note": "Two gauges share this mesh. Check 0–150 psi panel air versus 0–100 psi packing air.",
+    "verified": false,
+    "related": [
+      "545533000"
+    ]
+  },
+  "13 Scale.001": {
+    "pn": "534114000",
+    "note": "Two gauges share this mesh. Check 0–150 psi panel air versus 0–100 psi packing air.",
+    "verified": false,
+    "related": [
+      "545533000"
+    ]
+  },
+  "13 Shutoff": {
+    "pn": "535054000",
+    "note": "3/8 in stainless ball valve.",
+    "verified": true,
+    "related": []
+  },
+  "13 Sight glasses": {
+    "pn": "100158583",
+    "note": "Check the filter and lubricator separately.",
+    "verified": false,
+    "related": [
+      "909765000",
+      "909764000"
+    ]
+  },
+  "13 Sight glasses.001": {
+    "pn": "100158583",
+    "note": "Check the filter and lubricator separately.",
+    "verified": false,
+    "related": [
+      "909765000",
+      "909764000"
+    ]
+  },
+  "13 Spindle": {
+    "pn": "534114000",
+    "note": "Two gauges share this mesh. Check 0–150 psi panel air versus 0–100 psi packing air.",
+    "verified": false,
+    "related": [
+      "545533000"
+    ]
+  },
+  "13 Three way": {
+    "pn": "545852000",
+    "note": "Legris 3/8 in three-way ball valve.",
+    "verified": true,
+    "related": []
+  },
+  "13 Toggle": {
+    "pn": "100034286",
+    "note": "Clippard MJTV-5 pilot valve assembly. Thirteen fitted.",
+    "verified": true,
+    "related": [
+      "501025000"
+    ]
+  },
+  "13 Toggle.001": {
+    "pn": "100034286",
+    "note": "Clippard MJTV-5 pilot valve assembly. Thirteen fitted.",
+    "verified": true,
+    "related": [
+      "501025000"
+    ]
+  },
+  "14 100012908 discharge 1": {
+    "pn": "100012908",
+    "note": "4 in discharge hose assembly, 15 ft. Check male and female end fittings.",
+    "verified": true,
+    "related": [
+      "534918000",
+      "467788000",
+      "467789000"
+    ]
+  },
+  "14 100012908 discharge 2": {
+    "pn": "100012908",
+    "note": "4 in discharge hose assembly, 15 ft. Check male and female end fittings.",
+    "verified": true,
+    "related": [
+      "534918000",
+      "467788000",
+      "467789000"
+    ]
+  },
+  "14 100012908 discharge 3": {
+    "pn": "100012908",
+    "note": "4 in discharge hose assembly, 15 ft. Check male and female end fittings.",
+    "verified": true,
+    "related": [
+      "534918000",
+      "467788000",
+      "467789000"
+    ]
+  },
+  "14 100616933 carrier": {
+    "pn": "100616933",
+    "note": "Hand fuel transfer kit. Verify included parts against the kit list.",
+    "verified": false,
+    "related": [
+      "SB-25",
+      "402",
+      "501025N"
+    ]
+  },
+  "14 534610000 double-bolt saddle": {
+    "pn": "534610000",
+    "note": "4 in double-bolt hose clamp.",
+    "verified": true,
+    "related": [
+      "100012908",
+      "601494000"
+    ]
+  },
+  "14 601494000 suction 1": {
+    "pn": "601494000",
+    "note": "4 in suction hose assembly. Check male and female end fittings.",
+    "verified": true,
+    "related": [
+      "534915000",
+      "500101000",
+      "500102000"
+    ]
+  },
+  "14 601494000 suction 2": {
+    "pn": "601494000",
+    "note": "4 in suction hose assembly. Check male and female end fittings.",
+    "verified": true,
+    "related": [
+      "534915000",
+      "500101000",
+      "500102000"
+    ]
+  },
+  "14 601494000 suction 3": {
+    "pn": "601494000",
+    "note": "4 in suction hose assembly. Check male and female end fittings.",
+    "verified": true,
+    "related": [
+      "534915000",
+      "500101000",
+      "500102000"
+    ]
+  },
+  "14 Breeze clamp": {
+    "pn": "62024",
+    "note": "Fuel transfer hose clamp. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 Crank": {
+    "pn": "SB-25",
+    "note": "Koshin hand pump with suction tube. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 EBW 402 handle": {
+    "pn": "402",
+    "note": "EBW fuel transfer nozzle. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 EBW 402 trigger guard": {
+    "pn": "402",
+    "note": "EBW fuel transfer nozzle. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 Fig 206 machined seat": {
+    "pn": "100012908",
+    "note": "Select the hose and end configuration first.",
+    "verified": false,
+    "related": [
+      "601494000"
+    ]
+  },
+  "14 Fig 206 thread crests": {
+    "pn": "100012908",
+    "note": "Select the hose and end configuration first.",
+    "verified": false,
+    "related": [
+      "601494000"
+    ]
+  },
+  "14 Flex ribs": {
+    "pn": "100012908",
+    "note": "Select the hose and end configuration first.",
+    "verified": false,
+    "related": [
+      "601494000"
+    ]
+  },
+  "14 Hand grip": {
+    "pn": "SB-25",
+    "note": "Koshin hand pump with suction tube. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 Hose barb": {
+    "pn": "100012908",
+    "note": "Select the hose and end configuration first.",
+    "verified": false,
+    "related": [
+      "601494000"
+    ]
+  },
+  "14 Koshin suction wand": {
+    "pn": "SB-25",
+    "note": "Koshin hand pump with suction tube. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 Nozzle": {
+    "pn": "402",
+    "note": "EBW fuel transfer nozzle. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 Nozzle holster": {
+    "pn": "100616933",
+    "note": "Hand fuel transfer kit. Verify included parts against the kit list.",
+    "verified": false,
+    "related": [
+      "SB-25",
+      "402",
+      "501025N"
+    ]
+  },
+  "14 Nozzle keeper": {
+    "pn": "100616933",
+    "note": "Hand fuel transfer kit. Verify included parts against the kit list.",
+    "verified": false,
+    "related": [
+      "SB-25",
+      "402",
+      "501025N"
+    ]
+  },
+  "14 Pickup cage": {
+    "pn": "SB-25",
+    "note": "Koshin hand pump with suction tube. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 Pump cover seam": {
+    "pn": "SB-25",
+    "note": "Koshin hand pump with suction tube. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 SB-25 hand pump": {
+    "pn": "SB-25",
+    "note": "Koshin hand pump with suction tube. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 SUNFLEX coil": {
+    "pn": "501025N",
+    "note": "Clear fuel transfer hose, 6 m. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 Suction tube mount": {
+    "pn": "100616933",
+    "note": "Hand fuel transfer kit. Verify included parts against the kit list.",
+    "verified": false,
+    "related": [
+      "SB-25",
+      "402",
+      "501025N"
+    ]
+  },
+  "14 Trigger": {
+    "pn": "402",
+    "note": "EBW fuel transfer nozzle. Confirm supplier code.",
+    "verified": false,
+    "related": [
+      "100616933"
+    ]
+  },
+  "14 WECO 200 female": {
+    "pn": "467789000",
+    "note": "Female end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500101000"
+    ]
+  },
+  "14 WECO 200 female.001": {
+    "pn": "467789000",
+    "note": "Female end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500101000"
+    ]
+  },
+  "14 WECO 200 female.002": {
+    "pn": "467789000",
+    "note": "Female end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500101000"
+    ]
+  },
+  "14 WECO 200 female.003": {
+    "pn": "467789000",
+    "note": "Female end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500101000"
+    ]
+  },
+  "14 WECO 200 male": {
+    "pn": "467788000",
+    "note": "Male end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500102000"
+    ]
+  },
+  "14 WECO 200 male.001": {
+    "pn": "467788000",
+    "note": "Male end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500102000"
+    ]
+  },
+  "14 WECO 200 male.002": {
+    "pn": "467788000",
+    "note": "Male end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500102000"
+    ]
+  },
+  "14 WECO 200 male.003": {
+    "pn": "467788000",
+    "note": "Male end. Check double-clamp discharge versus single-clamp suction.",
+    "verified": false,
+    "related": [
+      "500102000"
+    ]
+  },
+  "14 WECO nut": {
+    "pn": "415409000",
+    "note": "4 in Fig. 200 series union nut.",
+    "verified": true,
+    "related": []
+  },
+  "15 100003626 chocks": {
+    "pn": "100003626",
+    "note": "Large tyre rubber wheel chock. Two listed.",
+    "verified": true,
+    "related": []
+  },
+  "15 5-16 wire rope": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 554104000 bracket": {
+    "pn": "554104000",
+    "note": "Fire extinguisher mounting bracket.",
+    "verified": true,
+    "related": [
+      "604080000"
+    ]
+  },
+  "15 596918000 post": {
+    "pn": "596918000",
+    "note": "Spare tyre jib. Confirm support and winch separately.",
+    "verified": true,
+    "related": [
+      "597406000",
+      "597407000",
+      "545984000"
+    ]
+  },
+  "15 596918000 post.001": {
+    "pn": "596918000",
+    "note": "Spare tyre jib. Confirm support and winch separately.",
+    "verified": true,
+    "related": [
+      "597406000",
+      "597407000",
+      "545984000"
+    ]
+  },
+  "15 596918000 post.002": {
+    "pn": "596918000",
+    "note": "Spare tyre jib. Confirm support and winch separately.",
+    "verified": true,
+    "related": [
+      "597406000",
+      "597407000",
+      "545984000"
+    ]
+  },
+  "15 597407000 base": {
+    "pn": "597407000",
+    "note": "Spare tyre support.",
+    "verified": true,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 604080000 ABC 9 kg": {
+    "pn": "604080000",
+    "note": "9 kg ABC dry powder extinguisher.",
+    "verified": true,
+    "related": [
+      "554104000"
+    ]
+  },
+  "15 Bottle stem": {
+    "pn": "604080000",
+    "note": "Extinguisher detail. Verify the bottle model and service certification.",
+    "verified": false,
+    "related": [
+      "554104000"
+    ]
+  },
+  "15 Bracket shoe": {
+    "pn": "554104000",
+    "note": "Fire extinguisher mounting bracket.",
+    "verified": true,
+    "related": [
+      "604080000"
+    ]
+  },
+  "15 Chock grip": {
+    "pn": "100003626",
+    "note": "Large tyre rubber wheel chock. Two listed.",
+    "verified": true,
+    "related": []
+  },
+  "15 Dial": {
+    "pn": "604080000",
+    "note": "Extinguisher detail. Verify the bottle model and service certification.",
+    "verified": false,
+    "related": [
+      "554104000"
+    ]
+  },
+  "15 Extinguisher hose": {
+    "pn": "604080000",
+    "note": "Extinguisher detail. Verify the bottle model and service certification.",
+    "verified": false,
+    "related": [
+      "554104000"
+    ]
+  },
+  "15 Grip": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Hook": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Hook keeper": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Hose nozzle": {
+    "pn": "604080000",
+    "note": "Extinguisher detail. Verify the bottle model and service certification.",
+    "verified": false,
+    "related": [
+      "554104000"
+    ]
+  },
+  "15 Jib boom": {
+    "pn": "596918000",
+    "note": "Spare tyre jib. Confirm support and winch separately.",
+    "verified": true,
+    "related": [
+      "597406000",
+      "597407000",
+      "545984000"
+    ]
+  },
+  "15 Lever": {
+    "pn": "604080000",
+    "note": "Extinguisher detail. Verify the bottle model and service certification.",
+    "verified": false,
+    "related": [
+      "554104000"
+    ]
+  },
+  "15 Lock pin": {
+    "pn": "596918000",
+    "note": "Spare tyre jib component.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 PW-1000 support": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Pressure indicator": {
+    "pn": "604080000",
+    "note": "Extinguisher detail. Verify the bottle model and service certification.",
+    "verified": false,
+    "related": [
+      "554104000"
+    ]
+  },
+  "15 Sheave": {
+    "pn": "596918000",
+    "note": "Spare tyre jib component.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Sheave plate": {
+    "pn": "596918000",
+    "note": "Spare tyre jib component.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Strut": {
+    "pn": "596918000",
+    "note": "Spare tyre jib component.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Winch": {
+    "pn": "545984000",
+    "note": "PW-1000 one-ton winch with 5/16 in rope.",
+    "verified": true,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Winch bearing": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Winch drum flange": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Winch handle": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  },
+  "15 Winch rope": {
+    "pn": "545984000",
+    "note": "Winch accessory. Check whether supplied with the PW-1000.",
+    "verified": false,
+    "related": [
+      "597406000"
+    ]
+  }
+}

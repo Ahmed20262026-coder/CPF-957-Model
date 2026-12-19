@@ -1,0 +1,51 @@
+CBF-957   /   Twin 100-bbl cement blender trailer
+Revision 06   /   Deployed catwalk and raised rails   /   Visual reconstruction
+
+EXPLORE
+Extract the whole archive to one folder. Open Viewer.html in a browser with WebGL 2. The viewer embeds the 3D model and circuit data. Keep the PNGs, PDF and other files next to it. The viewer can take longer to load without graphics acceleration.
+
+Choose Explore 3D. Drag to orbit, right-drag to pan, and scroll or pinch to zoom. Fit restores framing. Reset returns to the full trailer. Open covers exposes both mixer shafts and the power train. Hide kits removes groups 11 and 14 so the aft deck can be compared with maintenance figures 4-1 and 4-2. These figures omit the portable equipment.
+
+Use Assembly or system for 15 individual assemblies and five connection views. In Stabilizer lines, select H25 or H27 to compare the cross-frame and control-side runs. Select Back to connections to return. The All tagged hoses colors distinguish service families.
+
+Use Trace a hose or valve to find 106 hoses and 27 butterfly valves. Orange highlights the selected line or valve. Two blue hoses show the pilot pair for an air-operated valve. Select either P tag to inspect its complete route. Select a hose to see its nominal and modeled lengths. For any of the 25 hoses involved in the 32 corrections, select Inspect correction or choose a measurement to see the affected area. Select Show whole machine to restore the context. Some names group several fittings. Viewer codes and positions belong to the reconstruction.
+
+EDIT
+CBF-957.blend uses Blender 5.3.1. It has 15 numbered model collections plus a studio with lights, a shadow floor and five cameras. The operator-side camera is active. Press Numpad 0 to leave camera view. Hide collection 07 for the power train. In collections 04 and 05 hide objects whose names contain Shell or Roof for the internal mixers.
+
+CBF-957.glb contains the equipment and basic materials without the studio. Each name starts with a two-digit group number. A mesh can contain repeated hardware. Blender units are metres, Z is up and X increases toward the rear. The operator side is negative Y. The front datum is X −7.5615 m. The GLB uses glTF Y up. All five PNGs are Blender renders. Pumps.png isolates group 06 and Drive.png isolates group 08. Source/README.txt covers optional regeneration.
+
+CHECKS AND REFERENCES
+Assembly-audit.pdf compares the CBF-957 Maintenance Manual 4936695 v1.3, released 19 October 2015, with the Parts Manual 4936695 v1.1, released 1 December 2009. The review covers all 15 groups. The package excludes the original manuals.
+Assembly-register.csv gives the references, changes, mesh totals and field checks by group.
+Hose-review.html filters the 106 routes by ID, stabilizer circuits, changed routes and the earlier contact, bend and gap findings.
+Retest.csv gives the before and after measurements for all 32 findings. The last three columns locate each check in the Blender coordinate frame, in metres. Part clearances are signed. A negative value means the tube profile overlaps a surface. A positive value means the profiles are separated.
+Hose-register.csv compares both revisions with the scheduled inch lengths from Parts v1.1, converted at 25.4 mm per inch. Positive differences indicate a longer path. Keep the leading zeros in the IDs.
+Pair-checks.csv covers all 5,565 pairs. Values above 50 mm are grouped. Bend-screen.csv gives sampled radii and self-contact checks for each hose.
+Contact-register.csv records each hose and mechanical mesh that still touch. The XYZ position and distance from the start refer to the deepest overlap. Another column gives the furthest contact from the nearer end. The overlap equals the tube radius minus the nearest triangle distance.
+Valve-register.csv identifies the 27 Model 12N valves, part numbers, branch assignments, coordinates and 13 pilot pairs.
+Mesh-index.csv lists 1,630 meshes, their materials and 1,831,313 triangles.
+Stabilizers.pdf compares the eight H25–H32 runs in two plan views.
+Revision-brief.txt contains a reusable version of the modeling request.
+
+WHAT CHANGED
+Fifteen hose paths changed. Eleven received smoother transitions. H12, H13 and H16 have local offsets. The ends of H14 now seat on the pilot takeoff faces. The modeled outside diameters and manual schedules were retained. Mechanical changes include reorienting saddle liners, adjusting mounts and refining housing and port recesses. These adjustments represent inferred installation geometry. They are not field modification instructions.
+
+The smallest gap among the 18 repaired part contacts is 1.115 mm between RL2 and its saddle liner. The 2 mm criterion applies between hoses. The smallest hose pair gap is 2.202 mm between H02 and H13. There are 62 pairs between 2 and 4 mm. Check nearby clips, sleeving and relative motion on the installed unit.
+
+Every sampled three-point centerline bend radius is at least one modeled hose outside diameter. The smallest ratio is 1.017 on H31, with a 22.379 mm radius and 22 mm outside diameter. This is a geometric screen only. Obtain the minimum bend radius for each installed hose type from its supplier. No separated sections of one run overlapped at arc separations of at least pi times tube radius. The triangle test found no transverse crossings and excludes tangencies and coplanar faces.
+
+Across 1,524 other mechanical meshes, the screen detected 775 hose-to-mesh contacts. The same criteria used for Revision 05 classify all 775 as apparent connections based on part function and proximity to an end. Most lie within 61 mm or 6.3 tube radii of an end, whichever is larger. Named collars, ferrules and other end hardware can extend up to 135 mm. These classifications require verification against actual fittings. Contact-register.csv retains every finding.
+
+The separate tank profile check (testclear.py) finds the same ten locations as in Revision 05. Each tank has three process pipe connections (mixing return, suction and two-inch drain) and two access interfaces (roof ladder and ladder mount). These are fixed equipment interfaces on an approximate tank profile. None involves a tagged hose. Verify opening and weld details against fabrication drawings.
+
+CONFIGURATION AND LIMITS
+The operating envelope is 15.123 × 3.617 × 5.342 m per maintenance figure 4-2. The transport dimensions of 15.123 × 3.137 × 4.908 m are a reference only. This model follows the C9 ACERT configuration in the maintenance and parts books. The June 2025 sheet describes a C9.3B. Confirm the installed engine and production number on any individual trailer.
+
+All 106 centerlines are within 4.55% of nominal. There were 83 differences above 10% in Revision 04 and zero in this model. The 5% goal is a visual modeling criterion. Verify whether each scheduled length includes end fittings and allowance for movement.
+
+Parts 1-12 and 1-13 conflict. H25/26 and H29/30 cross the frame at the forward and rear supports. H27/28 and H31/32 remain at the valve side. These provisional sides reverse the illustrated assignments and preserve the nominal lengths and A/B functions. See page 10 of the audit and verify the tags at both ends on the installed machine.
+
+The primary geometry screen uses segment-to-triangle distances on the full GLB and the nominal visual radius of each segment. The smaller web GLB is quantized for viewing. Checks exclude wholly enclosed volumes without a surface crossing, contact between hard parts, motion, abrasion, heat, fitting interiors and supplier bend limits.
+
+This is a visual reference. Port and bracket locations, spool lengths, cable routes, tank centers, hatch warnings and portable equipment stowage are partly inferred. The model lacks a serial-specific survey, functional validation and a full interference study. Use approved drawings and the installed unit for engineering, purchasing, fabrication, installation, lifting and operation.

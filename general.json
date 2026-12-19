@@ -1,0 +1,699 @@
+[
+  {
+    "id": "B1-2-040",
+    "decision": "confirm",
+    "reason": "Use internal kit 100601496 only. BPW Asia and WABCO-Auto have no separate kit numbers here. Confirm the trailer configuration with BPW or WABCO.",
+    "parts": "Table 1-2 item 040 (PDF 16) lists 100601496. The twin-axle 24 V kit has one internal number and two listed suppliers.",
+    "maintenance": "Figs 4-4 to 4-6 (PDF 34–36) show a 24 V modulator and an example EBS configuration. WABCO 480 102 014 0 is a protocol reference only.",
+    "mpages": [
+      34,
+      35,
+      36
+    ],
+    "prompt": "Trailer ID and BPW/WABCO configuration reference",
+    "change": {
+      "mfr": ""
+    }
+  },
+  {
+    "id": "B1-2-080",
+    "decision": "choice",
+    "reason": "Select the listed supplier code for a 110 psi Crossfire equalizer. Check the hose and mounting arrangement on the wheel.",
+    "parts": "Table 1-2 item 080 (PDF 16) lists 100024781. Four units with two numbered supplier references.",
+    "maintenance": "Section 4.1.3 and the note below Fig 4-6 (PDF 33, 36) confirm dual tyres and the 110 psi setting. Neither specifies a supplier.",
+    "mpages": [
+      33,
+      36
+    ],
+    "options": [
+      {
+        "mfr": "DUAL DYNAMICS",
+        "mpn": "CF-110-ST-ABT"
+      },
+      {
+        "mfr": "MYERS TIRE SUPPLY CO.",
+        "mpn": "54755"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-4-0020",
+    "decision": "choice",
+    "reason": "Match the rim stamp to a listed 22.5 × 8.25 steel rim. Check fitment before selection.",
+    "parts": "Table 1-4 item 0020 (PDF 20) lists 553981000. The three numbered rim references belong to wheel assembly 553793000 for 11R22.5 tyres.",
+    "maintenance": "Section 4.1.3 (PDF 33) describes the dual-wheel arrangement without a rim code.",
+    "mpages": [
+      33
+    ],
+    "prompt": "Installed rim maker, stamp and dimensions",
+    "options": [
+      {
+        "mfr": "JANTAS",
+        "mpn": "228382"
+      },
+      {
+        "mfr": "GIANETTI",
+        "mpn": "14908"
+      },
+      {
+        "mfr": "LEMMERZ",
+        "mpn": "2920159"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-10-0050",
+    "decision": "hold",
+    "reason": "Reference only at zero quantity here. Request the same electrical system under the power pack in Table 3-1 item 4.",
+    "parts": "Table 1-10 item 0050 (PDF 40) lists 100432060. Fig 1-17 (PDF 39) marks 0050 REF. Table 3-1 (PDF 81) assigns one system to the power pack. Table 3-12 (PDF 114) lists its parts.",
+    "maintenance": "Section 4.2.9 (PDF 49) describes the power pack 24 V supply without a separate electrical-system order number.",
+    "mpages": [
+      49
+    ],
+    "relatedId": "B3-1-4"
+  },
+  {
+    "id": "B1-11-0020",
+    "decision": "release",
+    "reason": "Request CAT 186-3736 only. The Deutsch references 460-202-16141 and 0462-201-16141 disagree. The CAT socket identity is consistent.",
+    "parts": "Table 1-11 item 0020 (PDF 42) lists 501046000. CAT C9 SEBP4132-03 PDF 752 identifies 186-3736 as a 16–18 AWG socket.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501046000 with CAT 186-3736 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "mfr": "CATERPILLAR",
+      "mpn": "186-3736",
+      "name": "Socket contact, 16–18 AWG"
+    }
+  },
+  {
+    "id": "B1-11-0040",
+    "decision": "release",
+    "reason": "Request CAT 155-2270 only. The Deutsch values 460-202-1614 and 460-202-16141 differ between Tables 1-11 and 1-13. The CAT kit is consistent.",
+    "parts": "Table 1-11 item 0040 (PDF 42) lists 501044000. CAT C9 SEBP4132-03 PDF 752 identifies 155-2270 as a 2-pin plug kit with wedge.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501044000 with CAT 155-2270 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "mfr": "CATERPILLAR",
+      "mpn": "155-2270",
+      "name": "2-pin plug kit with wedge"
+    }
+  },
+  {
+    "id": "B1-11-0050",
+    "decision": "choice",
+    "reason": "Select the 3-pin receptacle by supplier. CAT 3E3369 also appears as 3E-3369. Exclude the DT04-3P-P006 resistor plug.",
+    "parts": "Table 1-11 item 0050 (PDF 42) lists 100072114. Tables 1-11, 1-15 and 3-17 (PDF 42, 51, 130) agree on DT04-3P and CAT 3E3369.",
+    "maintenance": "Fig 5-10 item 0050 (PDF 76) lists 100072114, DT04-3P and CAT 3E3369 together.",
+    "mpages": [
+      76
+    ],
+    "options": [
+      {
+        "mfr": "DEUTSCH",
+        "mpn": "DT04-3P"
+      },
+      {
+        "mfr": "CATERPILLAR",
+        "mpn": "3E3369"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-12-0030",
+    "decision": "hold",
+    "reason": "Resolve the C48 length in the controlled cable drawing before requesting bulk stock. Table 1-12 gives zero feet while Fig 1-19 gives 45 ft.",
+    "parts": "Table 1-12 item 0030 (PDF 44) lists 599252000. The reference drawing (PDF 43) dimensions total 1 + 41 + 3 ft for the 2-core 6 AWG cable.",
+    "maintenance": "Section 4.2.9 (PDF 49) covers 24 V controls. Fig 5-10 (PDF 76) covers a different signal cable assembly and cannot settle the power-cable length.",
+    "mpages": [
+      49,
+      76
+    ]
+  },
+  {
+    "id": "B1-13-0040",
+    "decision": "choice",
+    "reason": "Match the 9-pin HD16-9-96S plug to one of the two listed supplier references.",
+    "parts": "Table 1-13 item 0040 (PDF 46) lists 603329000. Both supplier codes are printed for the lighting assembly.",
+    "maintenance": "Fig 5-11 item 0040 (PDF 78) confirms 603329000 and 8T8735, two plugs. It gives no Detroit Diesel number.",
+    "mpages": [
+      78
+    ],
+    "options": [
+      {
+        "mfr": "DETROIT DIESEL",
+        "mpn": "23507010"
+      },
+      {
+        "mfr": "CATERPILLAR",
+        "mpn": "8T8735"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-13-0050",
+    "decision": "release",
+    "reason": "Request CAT 186-3736 only. The Deutsch references 460-202-16141 and 0462-201-16141 disagree. The CAT socket identity is consistent.",
+    "parts": "Table 1-13 item 0050 (PDF 46) lists 501046000. CAT C9 SEBP4132-03 PDF 752 identifies 186-3736 as a 16–18 AWG socket.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501046000 with CAT 186-3736 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "mfr": "CATERPILLAR",
+      "mpn": "186-3736",
+      "name": "Socket contact, 16–18 AWG"
+    }
+  },
+  {
+    "id": "B1-13-0060",
+    "decision": "release",
+    "reason": "Request CAT 155-2270 only. The Deutsch values 460-202-1614 and 460-202-16141 differ between Tables 1-11 and 1-13. The CAT kit is consistent.",
+    "parts": "Table 1-13 item 0060 (PDF 46) lists 501044000. CAT C9 SEBP4132-03 PDF 752 identifies 155-2270 as a 2-pin plug kit with wedge.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501044000 with CAT 155-2270 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "mfr": "CATERPILLAR",
+      "mpn": "155-2270",
+      "name": "2-pin plug kit with wedge"
+    }
+  },
+  {
+    "id": "B1-14-0030",
+    "decision": "hold",
+    "reason": "The lamp counts zero plugs. Request CAT 155-2270 via the wiring assembly. Avoid the conflicting Deutsch codes 460-202-1614 and 460-202-16141.",
+    "parts": "Table 1-14 item 0030 (PDF 48) lists 501044000. Fig 1-21 (PDF 47) marks the plug 0030 REF and specifies two pins. CAT C9 SEBP4132-03 PDF 752 identifies 155-2270 as a 2-pin plug kit with wedge.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501044000 with CAT 155-2270 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "relatedId": "B1-13-0060"
+  },
+  {
+    "id": "B1-15-0060",
+    "decision": "release",
+    "reason": "Request CAT 186-3736 only. The Deutsch references 460-202-16141 and 0462-201-16141 disagree. The CAT socket identity is consistent.",
+    "parts": "Table 1-15 item 0060 (PDF 51) lists 501046000. CAT C9 SEBP4132-03 PDF 752 identifies 186-3736 as a 16–18 AWG socket.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501046000 with CAT 186-3736 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "mfr": "CATERPILLAR",
+      "mpn": "186-3736",
+      "name": "Socket contact, 16–18 AWG"
+    }
+  },
+  {
+    "id": "B1-15-0080",
+    "decision": "choice",
+    "reason": "Select the 3-pin receptacle by supplier. CAT 3E3369 also appears as 3E-3369. Exclude the DT04-3P-P006 resistor plug.",
+    "parts": "Table 1-15 item 0080 (PDF 51) lists 100072114. Tables 1-11, 1-15 and 3-17 (PDF 42, 51, 130) agree on DT04-3P and CAT 3E3369.",
+    "maintenance": "Fig 5-10 item 0050 (PDF 76) lists 100072114, DT04-3P and CAT 3E3369 together.",
+    "mpages": [
+      76
+    ],
+    "options": [
+      {
+        "mfr": "DEUTSCH",
+        "mpn": "DT04-3P"
+      },
+      {
+        "mfr": "CATERPILLAR",
+        "mpn": "3E3369"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-17-0060",
+    "decision": "hold",
+    "reason": "Obtain the current panel tubing requirement before selecting a length. The source quantities differ by 70 ft.",
+    "parts": "Table 1-17 item 0060 (PDF 55) lists 534353000. The table lists 130 ft of 6 × 4 mm tube. Fig 1-24 (PDF 52) shows 60 ft. Both show 130 psi.",
+    "maintenance": "Fig 5-7 item 0060 (PDF 72) repeats 60 ft on a reference bill of materials. The issue quantity remains unresolved.",
+    "mpages": [
+      72
+    ]
+  },
+  {
+    "id": "B1-17-0090",
+    "decision": "choice",
+    "reason": "Match the 90° brass elbow with 3/8 in JIC and 3/8 in NPT ends.",
+    "parts": "Table 1-17 item 0090 (PDF 55) lists 518645000. Fig 1-24 (PDF 52) confirms the panel item. The table pairs each supplier with a code.",
+    "maintenance": "Fig 5-7 item 0090 (PDF 72) confirms 518645000, 2 EA. The supplier pairs come from Parts.",
+    "mpages": [
+      72
+    ],
+    "options": [
+      {
+        "mfr": "PARKER",
+        "mpn": "6-6CTX-B"
+      },
+      {
+        "mfr": "AEROQUIP",
+        "mpn": "2024-6-6B"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-17-0110",
+    "decision": "hold",
+    "reason": "Get a corrected bulkhead reference. The description names SMC KQE06-02, but the Parker 4-4-FTX-B and Aeroquip 2021-4-4B fields duplicate adapter 0120.",
+    "parts": "Table 1-17 item 0110 (PDF 55) lists 546001000. Fig 1-24 (PDF 52) separates the 6 mm bulkhead from the 1/4 in adapter.",
+    "maintenance": "Figs 5-7 and 5-8 (PDF 72–73) identify SMC KQE06-02 and show 0110 and 0120 as different pieces. No manufacturer correction is supplied.",
+    "mpages": [
+      72,
+      73
+    ]
+  },
+  {
+    "id": "B1-17-0120",
+    "decision": "choice",
+    "reason": "Choose the straight 1/4 in JIC to 1/4 in NPT adapter for 0120 only. The same codes also appear against the disputed bulkhead 0110.",
+    "parts": "Table 1-17 item 0120 (PDF 55) lists 422708000. Figs 1-24 and 1-25 (PDF 52–53) separate adapter 0120 from bulkhead 0110.",
+    "maintenance": "Fig 5-7 item 0120 (PDF 72) confirms 422708000, 26 EA. The supplier pairs come from Parts.",
+    "mpages": [
+      72
+    ],
+    "options": [
+      {
+        "mfr": "PARKER",
+        "mpn": "4-4-FTX-B"
+      },
+      {
+        "mfr": "AEROQUIP",
+        "mpn": "2021-4-4B"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-17-0160",
+    "decision": "choice",
+    "reason": "Select the slip-on female swivel matching the 3/8 in hose and 9/16-18 JIC thread.",
+    "parts": "Table 1-17 item 0160 (PDF 55) lists 514784000. Fig 1-24 (PDF 52) confirms the panel item. The table pairs each supplier with a code.",
+    "maintenance": "Fig 5-7 item 0160 (PDF 72) confirms 514784000, 2 EA. The supplier pairs come from Parts.",
+    "mpages": [
+      72
+    ],
+    "options": [
+      {
+        "mfr": "PARKER",
+        "mpn": "30682-6-6B"
+      },
+      {
+        "mfr": "AEROQUIP",
+        "mpn": "4741-6B"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-17-0170",
+    "decision": "choice",
+    "reason": "Choose the hose reference compatible with the installed ends. Request bulk hose in feet.",
+    "parts": "Table 1-17 item 0170 (PDF 55) lists 465635000. Fig 1-24 (PDF 52) confirms the panel item. The table pairs each supplier with a code.",
+    "maintenance": "Fig 5-7 item 0170 (PDF 72) confirms 465635000, 6.5 FT. The supplier pairs come from Parts.",
+    "mpages": [
+      72
+    ],
+    "options": [
+      {
+        "mfr": "FLUID SPECIALTIES",
+        "mpn": "DAYCO-6L3"
+      },
+      {
+        "mfr": "AEROQUIP",
+        "mpn": "2556-6"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-19-0060",
+    "decision": "choice",
+    "reason": "Match the 3/8 in JIC to NPT brass elbow on the filter-lubricator. Check the assembly location before counting another pair.",
+    "parts": "Table 1-19 item 0060 (PDF 59) lists 518645000. Fig 1-28 (PDF 58) locates item 0060. Table 1-19 pairs two suppliers with their codes.",
+    "maintenance": "Fig 5-7 (PDF 72) shows the filter-lubricator as assembly 0130. Its internal fittings have no separate supplier list there.",
+    "mpages": [
+      72
+    ],
+    "options": [
+      {
+        "mfr": "PARKER",
+        "mpn": "6-6CTX-B"
+      },
+      {
+        "mfr": "AEROQUIP",
+        "mpn": "2024-6-6B"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-19-0070",
+    "decision": "choice",
+    "reason": "Select the straight brass adapter by supplier. Verify both end sizes against the installed adapter.",
+    "parts": "Table 1-19 item 0070 (PDF 59) lists 534903000. Fig 1-28 (PDF 58) locates item 0070. Table 1-19 pairs two suppliers with their codes.",
+    "maintenance": "Fig 5-7 (PDF 72) shows the filter-lubricator as assembly 0130. Its internal fittings have no separate supplier list there.",
+    "mpages": [
+      72
+    ],
+    "options": [
+      {
+        "mfr": "PARKER",
+        "mpn": "4-6FTX-B"
+      },
+      {
+        "mfr": "AEROQUIP",
+        "mpn": "2021-6-4B"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B1-19-0080",
+    "decision": "choice",
+    "reason": "Match the straight 3/8 in JIC to 3/8 in NPT male adapter on the air valve.",
+    "parts": "Table 1-19 item 0080 (PDF 59) lists 432361000. Fig 1-28 (PDF 58) locates item 0080. Table 1-19 pairs two suppliers with their codes.",
+    "maintenance": "Fig 5-7 (PDF 72) shows the filter-lubricator as assembly 0130. Its internal fittings have no separate supplier list there.",
+    "mpages": [
+      72
+    ],
+    "options": [
+      {
+        "mfr": "PARKER",
+        "mpn": "6-6FTX-B"
+      },
+      {
+        "mfr": "AEROQUIP",
+        "mpn": "2021-6-6B"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B100616933D-1",
+    "decision": "confirm",
+    "reason": "Use the KOSHIN SB-25 pump with suction tube only after matching the current controlled fuel kit list. Each means one pump with suction tube.",
+    "parts": "PDM 100616933D rev AA item 1 (PDF 66) lists SB-25. Table 1-21 item 130 (PDF 63) identifies kit 100616933. The list counts 1 and requires a revision check. No internal component number or unit column is printed.",
+    "maintenance": "Section 8.3 (PDF 114) identifies the diesel system without supplier codes for the hand-transfer kit.",
+    "mpages": [
+      114
+    ],
+    "prompt": "Matching fuel kit number and controlled list revision"
+  },
+  {
+    "id": "B100616933D-2",
+    "decision": "confirm",
+    "reason": "Use the BREEZE 62024 clamp only after matching the current controlled fuel kit list. Each means one clamp.",
+    "parts": "PDM 100616933D rev AA item 2 (PDF 66) lists 62024. Table 1-21 item 130 (PDF 63) identifies kit 100616933. The list counts 2 and requires a revision check. No internal component number or unit column is printed.",
+    "maintenance": "Section 8.3 (PDF 114) identifies the diesel system without supplier codes for the hand-transfer kit.",
+    "mpages": [
+      114
+    ],
+    "prompt": "Matching fuel kit number and controlled list revision"
+  },
+  {
+    "id": "B100616933D-3",
+    "decision": "confirm",
+    "reason": "Use the SUNFLEX 501025N 6 m hose only after matching the current controlled fuel kit list. Each means one 6 m hose.",
+    "parts": "PDM 100616933D rev AA item 3 (PDF 66) lists 501025N. Table 1-21 item 130 (PDF 63) identifies kit 100616933. The list counts 1 and requires a revision check. No internal component number or unit column is printed.",
+    "maintenance": "Section 8.3 (PDF 114) identifies the diesel system without supplier codes for the hand-transfer kit.",
+    "mpages": [
+      114
+    ],
+    "prompt": "Matching fuel kit number and controlled list revision"
+  },
+  {
+    "id": "B100616933D-4",
+    "decision": "confirm",
+    "reason": "Use the EBW 402 nozzle only after matching the current controlled fuel kit list. Each means one nozzle.",
+    "parts": "PDM 100616933D rev AA item 4 (PDF 66) lists 402. Table 1-21 item 130 (PDF 63) identifies kit 100616933. The list counts 1 and requires a revision check. No internal component number or unit column is printed.",
+    "maintenance": "Section 8.3 (PDF 114) identifies the diesel system without supplier codes for the hand-transfer kit.",
+    "mpages": [
+      114
+    ],
+    "prompt": "Matching fuel kit number and controlled list revision"
+  },
+  {
+    "id": "B3-4-3",
+    "decision": "release",
+    "reason": "Request the complete Racor 1000MA-10. The separate 2020PM-OR element is excluded from this order code.",
+    "parts": "Table 3-4 item 3 (PDF 89) lists 100308544. The manufacturer field labels 1000MA-10 as filter and 2020PM-OR as element. Table 3-20 (PDF 131) cross-checks the element.",
+    "maintenance": "Tables 8-7 and A-2 (PDF 142, 187) identify Racor 2020PM-OR as the primary fuel filter service reference.",
+    "mpages": [
+      142,
+      187
+    ],
+    "change": {
+      "mpn": "1000MA-10",
+      "name": "Marine turbine fuel filter assembly"
+    }
+  },
+  {
+    "id": "B3-7-1",
+    "decision": "hold",
+    "reason": "The radiator table counts zero separate fans. For a replacement, use the identical fan listed as a recommended spare in Table 3-21 item 13.",
+    "parts": "Table 3-7 item 1 (PDF 99) lists 100578102. Figs 3-9 to 3-11 (PDF 96–98) show the full model and a fan within the radiator. Table 3-21 (PDF 132) lists one spare.",
+    "maintenance": "Sections 7.2 and 8.7.2 (PDF 90, 138) identify the radiator and fan guard without a replacement fan number.",
+    "mpages": [
+      90,
+      138
+    ],
+    "relatedId": "B3-21-13"
+  },
+  {
+    "id": "B3-7-2",
+    "decision": "confirm",
+    "reason": "Confirm the installed radiator and charge-air water drain before requesting CAT 108-1478. The radiator table counts zero separate valves.",
+    "parts": "Table 3-7 item 2 (PDF 99) lists 554900000. Fig 3-10 accessory 2 (PDF 97) identifies 108-1478 as the water drain on the charge-air circuit of CA353965-OC-F.",
+    "maintenance": "Fig 4-20 and section 8.4 (PDF 49, 115) cover the radiator and charge air without a valve order number.",
+    "mpages": [
+      49,
+      115
+    ],
+    "prompt": "Radiator model and installed drain valve reference",
+    "change": {
+      "name": "Charge-air manifold water drain valve"
+    }
+  },
+  {
+    "id": "B3-9-1",
+    "decision": "confirm",
+    "reason": "Use internal 100508505 only for the C9 ACERT 350 bhp configuration. Check the engine plate and arrangement. The June 2025 sheet (PDF 2) describes a different C9.3B 335 bhp build.",
+    "parts": "Table 3-9 item 1 (PDF 103) lists 100508505. Fig 3-13 (PDF 102) also gives the 350 bhp engine at 2200 rpm. The CAT field is a description.",
+    "maintenance": "Figs 4-8 and 8-3 (PDF 38, 117) confirm the 350 bhp engine and 2000 rpm operating limit. Table 8-1 (PDF 113) rates the power pack at 325 hp.",
+    "mpages": [
+      38,
+      113,
+      117
+    ],
+    "prompt": "C9 ACERT serial, arrangement and plate rating",
+    "change": {
+      "mpn": "",
+      "name": "CAT C9 ACERT industrial engine, 350 bhp at 2200 rpm"
+    }
+  },
+  {
+    "id": "B3-9-1-A",
+    "decision": "hold",
+    "reason": "CAT C9 SEBP4132-03 PDF 374 identifies 256-9754 as a 230 mm crankshaft pulley group. Obtain the alternator plate and a serial-specific CAT lookup before ordering.",
+    "parts": "Table 3-9, alternator under item 1 (PDF 103) lists 256-9754. The alternator line gives this number without an internal code.",
+    "maintenance": "Figs 4-8 and 8-3 (PDF 38, 117) repeat 256-9754 for the alternator. Section 4.2.9 (PDF 49) specifies 90 A. The CAT identity conflict remains.",
+    "mpages": [
+      38,
+      49,
+      117
+    ]
+  },
+  {
+    "id": "B3-9-1-B",
+    "decision": "confirm",
+    "reason": "CAT C9 SEBP4132-03 PDF 138 confirms the complete top-inlet compressor group. Check the engine arrangement. One EA means one group.",
+    "parts": "Table 3-9, compressor under item 1 (PDF 103) lists 206-9661. One compressor is listed by CAT code only. The unit column is blank.",
+    "maintenance": "Figs 4-8 and 8-3 (PDF 38, 117) repeat CAT 206-9661 and identify the gear-driven compressor.",
+    "mpages": [
+      38,
+      117
+    ],
+    "prompt": "C9 serial, arrangement and compressor group",
+    "change": {
+      "name": "Top-inlet air compressor group",
+      "uom": "EA"
+    }
+  },
+  {
+    "id": "B3-9-1-C",
+    "decision": "confirm",
+    "reason": "CAT C9 SEBP4132-03 PDF 707 confirms the 24 V starting group for the left-hand mount and SAE No. 1 housing. Check fitment. One EA means one complete group.",
+    "parts": "Table 3-9, starter motor under item 1 (PDF 103) lists 102-5836. One starter is listed by CAT code only. The unit column is blank.",
+    "maintenance": "Fig 4-8 (PDF 38) specifies an electric 24 V starter. Fig 4-18 (PDF 47) describes rotation without a CAT number.",
+    "mpages": [
+      38,
+      47
+    ],
+    "prompt": "C9 arrangement, starter mount and housing",
+    "change": {
+      "name": "Electric starting motor group, 24 V",
+      "uom": "EA"
+    }
+  },
+  {
+    "id": "B3-14-17",
+    "decision": "release",
+    "reason": "Use CAT 9W-1951 only. Deutsch HD10-9-96P-B009 and HD10-9-16P-B009 differ. CAT C9 SEBP4132-03 PDF 771 confirms the 9-pin receptacle.",
+    "parts": "Table 3-14 item 17 (PDF 120) lists 100220610. Fig 3-22 (PDF 119) agrees with the table on CAT 9W-1951. The C9 electrical schematic (PDF 4) shows its pin pattern.",
+    "maintenance": "Section 8.6.1 (PDF 118–119) references the CAT schematic and shows the engine panel without a Deutsch ordering suffix.",
+    "mpages": [
+      118,
+      119
+    ],
+    "change": {
+      "name": "9-pin connector receptacle",
+      "mfr": "CATERPILLAR",
+      "mpn": "9W-1951"
+    }
+  },
+  {
+    "id": "B3-14-20",
+    "decision": "release",
+    "reason": "Request CAT 186-3736 only. The Deutsch references 460-202-16141 and 0462-201-16141 disagree. The CAT socket identity is consistent.",
+    "parts": "Table 3-14 item 20 (PDF 120) lists 501046000. CAT C9 SEBP4132-03 PDF 752 identifies 186-3736 as a 16–18 AWG socket.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501046000 with CAT 186-3736 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "name": "Socket contact, 16–18 AWG"
+    }
+  },
+  {
+    "id": "B3-16-5",
+    "decision": "release",
+    "reason": "Request CAT 186-3736 only. The Deutsch references 460-202-16141 and 0462-201-16141 disagree. The CAT socket identity is consistent.",
+    "parts": "Table 3-16 item 5 (PDF 127) lists 501046000. CAT C9 SEBP4132-03 PDF 752 identifies 186-3736 as a 16–18 AWG socket.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501046000 with CAT 186-3736 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "name": "Socket contact, 16–18 AWG"
+    }
+  },
+  {
+    "id": "B3-16-17",
+    "decision": "release",
+    "reason": "Request CAT 155-2270 only. The Deutsch values 460-202-1614 and 460-202-16141 differ between Tables 1-11 and 1-13. The CAT kit is consistent.",
+    "parts": "Table 3-16 item 17 (PDF 127) lists 501044000. CAT C9 SEBP4132-03 PDF 752 identifies 155-2270 as a 2-pin plug kit with wedge.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501044000 with CAT 155-2270 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "change": {
+      "name": "2-pin plug kit with wedge"
+    }
+  },
+  {
+    "id": "B3-17-13",
+    "decision": "choice",
+    "reason": "Select the 3-pin receptacle by supplier. CAT 3E3369 also appears as 3E-3369. Exclude the DT04-3P-P006 resistor plug.",
+    "parts": "Table 3-17 item 13 (PDF 130) lists 100072114. Tables 1-11, 1-15 and 3-17 (PDF 42, 51, 130) agree on DT04-3P and CAT 3E3369.",
+    "maintenance": "Fig 5-10 item 0050 (PDF 76) lists 100072114, DT04-3P and CAT 3E3369 together.",
+    "mpages": [
+      76
+    ],
+    "options": [
+      {
+        "mfr": "DEUTSCH",
+        "mpn": "DT04-3P"
+      },
+      {
+        "mfr": "CATERPILLAR",
+        "mpn": "3E-3369"
+      }
+    ],
+    "change": {
+      "mfr": "",
+      "mpn": ""
+    }
+  },
+  {
+    "id": "B3-18-3",
+    "decision": "hold",
+    "reason": "The lamp counts zero plugs. Request CAT 155-2270 via the wiring assembly. Avoid the conflicting Deutsch codes 460-202-1614 and 460-202-16141.",
+    "parts": "Table 3-18 item 3 (PDF 130) lists 501044000. Fig 1-21 (PDF 47) marks the plug 0030 REF and specifies two pins. CAT C9 SEBP4132-03 PDF 752 identifies 155-2270 as a 2-pin plug kit with wedge.",
+    "maintenance": "Figs 5-10 and 5-11 (PDF 76, 78) pair 501044000 with CAT 155-2270 in the control and lighting harnesses.",
+    "mpages": [
+      76,
+      78
+    ],
+    "relatedId": "B3-16-17"
+  },
+  {
+    "id": "B3-21-13",
+    "decision": "release",
+    "reason": "Request the full Multiwing fan as a spare. Exclude the zero-quantity reference in Table 3-7 from counts.",
+    "parts": "Table 3-21 item 13 (PDF 132) lists 100578102. Fig 3-9 (PDF 96) prints the full fan model without a line break. Fig 3-10 (PDF 97) confirms accessory 1. The spare list specifies one.",
+    "maintenance": "Sections 7.2 and 8.7.2 (PDF 90, 138) identify the radiator and fan guard without a replacement fan number.",
+    "mpages": [
+      90,
+      138
+    ]
+  }
+]
